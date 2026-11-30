@@ -174,14 +174,6 @@
  "log": [
   {
    "time": "2026-11-11T15:01+00:00",
-   "text": "Added TTEC to today's list at 10:01 New York: 0.5x a normal day's volume in the last 30 min; news: to be read: 8-K TTEC Holdings, Inc.: 2.02 results"
-  },
-  {
-   "time": "2026-11-11T15:01+00:00",
-   "text": "Added REZI to today's list at 10:01 New York: 0.5x a normal day's volume in the last 30 min; news: to be read: 8-K RESIDEO TECHNOLOGIES, INC.: 2.02 results"
-  },
-  {
-   "time": "2026-11-11T15:01+00:00",
    "text": "Watch list sent: CARL, FOSL, RSKD, TTEC, REZI"
   },
   {
@@ -491,6 +483,14 @@
   {
    "time": "2026-11-27T20:50+00:00",
    "text": "Day trading finished: 0 trade(s), total +\u00a30."
+  },
+  {
+   "time": "2026-11-30T15:01+00:00",
+   "text": "Added TARA to today's list at 10:01 New York: 0.9x a normal day's volume in the last 30 min; news: Protara Reports Updated Interim ADVANCED-2 Results: TARA-002 Demonstrates a Land"
+  },
+  {
+   "time": "2026-11-30T15:01+00:00",
+   "text": "Watch list sent: TARA"
   }
  ],
  "done": {},
@@ -507,14 +507,16 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-11-27T20:50:55+00:00",
+ "updated": "2026-11-30T15:01:41+00:00",
  "day": {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "buys": 0,
   "sold": {},
   "skip": {},
-  "finished": true,
-  "list": [],
+  "finished": false,
+  "list": [
+   "TARA"
+  ],
   "watch_sent": true
  }
 }
