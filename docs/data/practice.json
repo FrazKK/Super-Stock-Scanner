@@ -173,10 +173,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-11T15:04+00:00",
-   "text": "Bought 75 CARL at 17.82 (cost \u00a31,007)."
-  },
-  {
    "time": "2026-11-12T15:01+00:00",
    "text": "Watch list sent: none"
   },
@@ -491,6 +487,10 @@
   {
    "time": "2026-12-01T15:01+00:00",
    "text": "Watch list sent: none"
+  },
+  {
+   "time": "2026-12-01T20:50+00:00",
+   "text": "Day trading finished: 0 trade(s), total +\u00a30."
   }
  ],
  "done": {},
@@ -500,20 +500,20 @@
   "cash": 4807.77,
   "realised": -168.48,
   "unrealised": 0.0,
-  "time": "2026-12-01T20:37+00:00"
+  "time": "2026-12-01T20:50+00:00"
  },
  "rules": {
   "trade_gbp": 1000.0,
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-01T20:48:32+00:00",
+ "updated": "2026-12-01T20:50:35+00:00",
  "day": {
   "date": "2026-12-01",
   "buys": 0,
   "sold": {},
   "skip": {},
-  "finished": false,
+  "finished": true,
   "list": [],
   "watch_sent": true
  }
