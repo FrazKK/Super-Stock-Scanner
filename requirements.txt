@@ -1,4 +1,4 @@
-tradingview-screener>=2.5
+tradingview-screener @ git+https://github.com/shner-elmo/TradingView-Screener
 yfinance>=0.2.50
 pandas>=2.0
 numpy
