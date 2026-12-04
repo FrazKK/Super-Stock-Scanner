@@ -173,10 +173,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-12T15:15+00:00",
-   "text": "Added ENGN to today's list at 10:15 New York: 1.7x a normal day's volume in the last 30 min; news: to be read: 8-K enGene Therapeutics Inc.: 2.02 results, 7.01 Reg FD release, 8.0"
-  },
-  {
    "time": "2026-11-12T15:19+00:00",
    "text": "ENGN: Claude: catalyst (strength 3/5): (reply cut short)"
   },
@@ -491,6 +487,10 @@
   {
    "time": "2026-12-04T15:34+00:00",
    "text": "Added DOCU to today's list at 10:34 New York: 0.5x a normal day's volume in the last 30 min; news: to be read: 8-K DOCUSIGN, INC.: 2.02 results"
+  },
+  {
+   "time": "2026-12-04T20:51+00:00",
+   "text": "Day trading finished: 0 trade(s), total +\u00a30."
   }
  ],
  "done": {},
@@ -500,20 +500,20 @@
   "cash": 4807.77,
   "realised": -168.48,
   "unrealised": 0.0,
-  "time": "2026-12-04T20:38+00:00"
+  "time": "2026-12-04T20:51+00:00"
  },
  "rules": {
   "trade_gbp": 1000.0,
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-04T20:49:15+00:00",
+ "updated": "2026-12-04T20:51:17+00:00",
  "day": {
   "date": "2026-12-04",
   "buys": 0,
   "sold": {},
   "skip": {},
-  "finished": false,
+  "finished": true,
   "list": [
    "CHPT",
    "S",
