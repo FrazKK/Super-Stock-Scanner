@@ -173,14 +173,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-12T15:01+00:00",
-   "text": "CARL: stop raised from 16.93 to 17.93."
-  },
-  {
-   "time": "2026-11-12T15:15+00:00",
-   "text": "CARL: stop-loss order filled, P&L +\u00a30."
-  },
-  {
    "time": "2026-11-12T15:15+00:00",
    "text": "Added CURI to today's list at 10:15 New York: 1.4x a normal day's volume in the last 30 min; news: CuriosityStream Delivers Strong Third Quarter 2026 Results and Raises Outlook; R"
   },
@@ -491,6 +483,14 @@
   {
    "time": "2026-12-04T15:01+00:00",
    "text": "Watch list sent: none"
+  },
+  {
+   "time": "2026-12-04T15:17+00:00",
+   "text": "Added CHPT to today's list at 10:17 New York: 1.6x a normal day's volume in the last 30 min; news: to be read: 8-K ChargePoint Holdings, Inc.: 2.02 results"
+  },
+  {
+   "time": "2026-12-04T15:17+00:00",
+   "text": "Added RDWR to today's list at 10:17 New York: 0.3x a normal day's volume in the last 30 min; news: to be read: Radware (NASDAQ:RDWR) Stock Sees Heavy Trading Activity: Third Quart"
   }
  ],
  "done": {},
@@ -507,14 +507,17 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-04T15:11:42+00:00",
+ "updated": "2026-12-04T15:21:52+00:00",
  "day": {
   "date": "2026-12-04",
   "buys": 0,
   "sold": {},
   "skip": {},
   "finished": false,
-  "list": [],
+  "list": [
+   "CHPT",
+   "RDWR"
+  ],
   "watch_sent": true
  }
 }
