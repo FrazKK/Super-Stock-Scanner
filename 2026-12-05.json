@@ -1,0 +1,471 @@
+{
+"date": "2026-12-05",
+"count": 30,
+"items": [
+{
+"source": "prnewswire",
+"title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of EagleRock Land, LLC (NYSE: EROK)",
+"url": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-eaglerock-land-llc-nyse-erok-302958562.html",
+"time": "2026-12-06T03:37:00Z",
+"tickers": [
+"EROK"
+],
+"t212": [
+"EROK"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-06T04:11:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Amdocs Investor News: If You Have Suffered Losses in Amdocs",
+"url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPblp4WnJEblFSRFhwbXJLWTZGZzBCV2NXVnlxWVdoTmFuZkdFcXlZSkU5RDA4YlF5S25lcC1LTVhjWjc4S0lQci1Yd1hIMGtFeDFEREZfVVpnTlFQcUhMWlBGaXF1QjFudm5tWlgwcHYwUTZvbWFISng1VGNuSHVmQ1I0WUtpVzJEZHR6VXN1aG43bHNEamowX3ZIQ1poT2M4S1hlbGJndzBVSy1lWFlVLURNUjNaOHV0blR5TjlMY3MtMVRRZGxwMFNzZktzTUJad1JiVlZXOEhsb1hpN1lOcW5HREdyRDJKZDRjTFZjMHRDZ0hhQTJ5dWp3a1NDb3NOVGlIS0dsb1BfM002N3l4b3NFVXpnc0I5RzlCMzFYRlpDeS1iV05JZUhSOHltekNCakRmZUZxX3hxV0d3SVNJ?oc=5",
+"time": "2026-12-06T02:06:00Z",
+"via": "google-news",
+"tickers": [
+"DOX"
+],
+"t212": [
+"DOX"
+],
+"flags": [],
+"first_seen": "2026-12-06T04:11:26Z"
+},
+{
+"source": "prnewswire",
+"title": "Abbott and Big Ten's We Give Blood competition helps save up to 384,369 lives, as Wisconsin claims repeat title Abbott (NYSE: ABT) and the Big Ten Conference announced today that the third annual We Give Blood competition delivered its biggest impact yet,...",
+"url": "https://www.prnewswire.com/news-releases/abbott-and-big-tens-we-give-blood-competition-helps-save-up-to-384-369-lives-as-wisconsin-claims-repeat-title-302958552.html",
+"time": "2026-12-06T01:53:00Z",
+"tickers": [
+"ABT"
+],
+"t212": [
+"ABT"
+],
+"flags": [],
+"first_seen": "2026-12-06T04:11:26Z"
+},
+{
+"source": "globenewswire",
+"title": "nasdaq: frhc - GlobeNewswire",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEbkVPeFRYVW51R0YzMnJTcU9uSGtvV0VRcVpTUUtrSmM4SkZxYjl2dDRFcEVsdVE0NHB0eTV6MDZQWS1TOVpzeWpiYVJEa3NaR1R0dGZ2bmRNc0V1dUIzR01vQWxLMHA5T3dPSA?oc=5",
+"time": "2026-12-06T00:13:38Z",
+"via": "google-news",
+"tickers": [
+"NDAQ"
+],
+"t212": [
+"NDAQ"
+],
+"flags": [],
+"first_seen": "2026-12-06T04:11:26Z"
+},
+{
+"source": "prnewswire",
+"title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Zscaler, Inc. (NASDAQ: ZS)",
+"url": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-zscaler-inc-nasdaq-zs-302958547.html",
+"time": "2026-12-05T23:00:00Z",
+"tickers": [
+"ZS"
+],
+"t212": [
+"ZS"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T23:26:20Z"
+},
+{
+"source": "prnewswire",
+"title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop ...",
+"url": "https://www.prnewswire.com/news-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing-302958548.html",
+"time": "2026-12-05T22:12:00Z",
+"tickers": [
+"QNT"
+],
+"t212": [
+"QNT"
+],
+"flags": [],
+"first_seen": "2026-12-05T23:26:20Z"
+},
+{
+"source": "prnewswire",
+"title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Insmed Incorporated (NASDAQ: INSM)",
+"url": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-insmed-incorporated-nasdaq-insm-302958540.html",
+"time": "2026-12-05T21:30:00Z",
+"tickers": [
+"INSM"
+],
+"t212": [
+"INSM"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T23:26:20Z"
+},
+{
+"source": "prnewswire",
+"title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop ...",
+"url": "https://www.prnewswire.com/news-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing-302958532.html",
+"time": "2026-12-05T20:24:00Z",
+"tickers": [
+"QNT"
+],
+"t212": [
+"QNT"
+],
+"flags": [],
+"first_seen": "2026-12-05T23:26:20Z"
+},
+{
+"source": "globenewswire",
+"title": "nasdaq: tsgb - GlobeNewswire",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ldkpaYmhPUVU2aGNPWGhiMDczeW5fQmtxdWpUelk5ZHdpcnJWRDdtVlF2TkJabjIxa2I1SGk3Q2lYUS1feWR5TFR3dTR2ckZKNVVqaGNLYWlkYjloOU8tLU1SVHlFODVtSHlMeg?oc=5",
+"time": "2026-12-05T16:14:52Z",
+"via": "google-news",
+"tickers": [
+"NDAQ"
+],
+"t212": [
+"NDAQ"
+],
+"flags": [],
+"first_seen": "2026-12-05T23:26:20Z"
+},
+{
+"source": "businesswire",
+"title": "Alibaba's Qwen4-35B-A3B Is the Cheapest Model on the DualEntry Accounting AI Benchmark, Matching Claude Sonnet 5.5 at 1/167th of the Cost",
+"url": "http://www.businesswire.com/news/home/20261205294460/en/Alibabas-Qwen4-35B-A3B-Is-the-Cheapest-Model-on-the-DualEntry-Accounting-AI-Benchmark-Matching-Claude-Sonnet-5.5-at-1167th-of-the-Cost/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+"time": "2026-12-05T15:45:00Z",
+"tickers": [
+"BABA"
+],
+"t212": [
+"BABA"
+],
+"flags": [],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "SHAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Texas Pacific Land Corporation (NYSE: TPL)",
+"url": "https://www.prnewswire.com/news-releases/shareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-texas-pacific-land-corporation-nyse-tpl-302958507.html",
+"time": "2026-12-05T15:38:00Z",
+"tickers": [
+"TPL"
+],
+"t212": [
+"TPL"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "FRHC INVESTIGATION ALERT: Hagens Berman Investigates Freedom Holding Corp. (NASDAQ: FRHC) Over SEC Fraud Charges and Alleged $4 Billion in Unrecorded Share Liabilities",
+"url": "https://www.prnewswire.com/news-releases/frhc-investigation-alert-hagens-berman-investigates-freedom-holding-corp-nasdaq-frhc-over-sec-fraud-charges-and-alleged-4-billion-in-unrecorded-share-liabilities-302958360.html",
+"time": "2026-12-05T14:20:00Z",
+"tickers": [
+"FRHC"
+],
+"t212": [
+"FRHC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "GIL 9-DAY DEADLINE ALERT: Hagens Berman Urges Gildan Activewear Inc. (NYSE: GIL) Investors with Substantial Losses to Contact Firm Ahead of Dec. 14 Lead Plaintiff Deadline",
+"url": "https://www.prnewswire.com/news-releases/gil-9-day-deadline-alert-hagens-berman-urges-gildan-activewear-inc-nyse-gil-investors-with-substantial-losses-to-contact-firm-ahead-of-dec-14-lead-plaintiff-deadline-302958358.html",
+"time": "2026-12-05T14:18:00Z",
+"tickers": [
+"GIL"
+],
+"t212": [
+"GIL"
+],
+"flags": [],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "BBW SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Build-A-Bear Workshop (NYSE: BBW) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+"url": "https://www.prnewswire.com/news-releases/bbw-shareholder-action-reminder-faruqi--faruqi-llp-reminds-build-a-bear-workshop-nyse-bbw-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302958197.html",
+"time": "2026-12-05T14:18:00Z",
+"tickers": [
+"BBW"
+],
+"t212": [
+"BBW"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "BULL 2-DAY DEADLINE ALERT: Webull Investors with Substantial Losses Encouraged to Contact Hagens Berman Before Dec. 7th Deadline in Securities Class Action",
+"url": "https://www.prnewswire.com/news-releases/bull-2-day-deadline-alert-webull-investors-with-substantial-losses-encouraged-to-contact-hagens-berman-before-dec-7th-deadline-in-securities-class-action-302958366.html",
+"time": "2026-12-05T14:17:00Z",
+"tickers": [
+"BULL"
+],
+"t212": [
+"BULL"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "TENX SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Tenax Therapeutics (NASDAQ: TENX) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
+"url": "https://www.prnewswire.com/news-releases/tenx-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tenax-therapeutics-nasdaq-tenx-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302958275.html",
+"time": "2026-12-05T14:17:00Z",
+"tickers": [
+"TENX"
+],
+"t212": [
+"TENX"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "TCOM SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Trip.com Group Limited (NASDAQ: TCOM) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
+"url": "https://www.prnewswire.com/news-releases/tcom-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tripcom-group-limited-nasdaq-tcom-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302958287.html",
+"time": "2026-12-05T14:08:00Z",
+"tickers": [
+"TCOM"
+],
+"t212": [
+"TCOM"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "EYPT SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds EyePoint (NASDAQ: EYPT) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
+"url": "https://www.prnewswire.com/news-releases/eypt-shareholder-action-reminder-faruqi--faruqi-llp-reminds-eyepoint-nasdaq-eypt-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302958202.html",
+"time": "2026-12-05T13:59:00Z",
+"tickers": [
+"EYPT"
+],
+"t212": [
+"EYPT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "globenewswire",
+"title": "Freedom Holding Corp. Rejects SEC Allegations and Will Defend Its Position in Court",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVmlOcmFCN3g4U3JEZFpqVVNyOUNQSHREWXpaTUdWTDRzZHJ2QkNtY285UTR2b0V2WGdUXzRYSWZ2SmJMXzN0SmM2UU5kYjJET3MzRUZRclRZcmlzdmJqMU81N2ZDbEhFNkprc1BTb3B3b2xGRXBLc2JYNWVjejk2MzRmWVlXZnNIZzJhR2hUUWRseWxydlZGaWV1bjh5SmZicG82bFJTTFdRZExEU3RLT1FSTWdZSVQ2SHhoS1J1SXB1ODU3czVKQ2J0eEZTNEl5THRyRHFBeWhPNDdCWUNSMkJzN0tQMUV3SUE?oc=5",
+"time": "2026-12-05T13:51:29Z",
+"via": "google-news",
+"tickers": [
+"FRHC"
+],
+"t212": [
+"FRHC"
+],
+"flags": [],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "globenewswire",
+"title": "EYEPOINT INVESTOR ALERT: Bragar Eagel & Squire, P.C.",
+"url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQWFB6TGcydWRQQ2NCUWlYYXFxdHlRSDU3QlJiMU1pVG1RNzBmQy1NQnhuc2hhOVN3S0RfV3paNXgwclhtdlByaDVFNW1PbVZQTFh4cTM4TnpLTktrYzN0UmlvZFhIU19tNjhzQWFQbkRTOFlDaEEyZGhIamRNM19PWFdwTUlZaVI0QmowdDhwbUtSSDZBazRMclNZNHBfS2p1a3NZWDFwdGpaWE8yWXQ2LXBhZzktVEJzUjlhSi02d05Zdk0zbWt5OHhZVi15TDItMXg4SU13Vm13WEgtSXpWTUVWcEx0NmM1c2hRWjFiUmNjQS1FM2dZYzJWelpwOVFBWGp3SUdzeWlFVl9GaDVHYmFUa19vdXB2Z2NEempWODZIOGY3ZlU2U0l4d1MyWldFdk0xWVdfMW85cXhQSm1vRnJTVnQwNGdlMDl5MGxfbzBUUVBJQVozSWN3?oc=5",
+"time": "2026-12-05T13:44:00Z",
+"via": "google-news",
+"tickers": [
+"EYPT"
+],
+"t212": [
+"EYPT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "globenewswire",
+"title": "ALIBABA CLASS ACTION ALERT: Bragar Eagel & Squire, P.C.",
+"url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNUXh6N21Wd3psRGlYaEJ6aXVnYUZRSTA3dnM2Zm1WWUYzbnFVQXJxbkVUNHFSTGc3MUNYN1RCS0Vib09JczByV1Rjb3pHbDhGYWI1ZE5aelNZUy1pek94aWtYTjBTSzNRdzNna1pDd0F3N3JBZHFfdkYtVm1ZZG5tWF9SZVhaZFJBc1hXLU9QM1NHdmc0dXJhMHYyYkQ1RnJpemtNbWZQUzVhM2tMSHRqbV84d2l5aF9ycGw2WnJWcEFqbjlqYlZvTHhNaVNTT1htSzFHMzA1ZExvaWxoLTBPRlN6dVg3WVljcHBiOThUa3Vyd0lGblN4QlkxOTd2MHBqS1pIbXZiZmd1ZmJ4Mmk2M29sVUFFTUY5Q2hySV9wRTRCaDJ5MUdMd0lZMm5wWUFFYmZnaWZYZFpFNW5GbTN6Yjh0STR1cmltX0VWaWt1cUlkRl9HZS1rX2dSR1ZzQUFBRG9kUGdtNW5mcVJW?oc=5",
+"time": "2026-12-05T13:40:00Z",
+"via": "google-news",
+"tickers": [
+"BABA"
+],
+"t212": [
+"BABA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "globenewswire",
+"title": "Rezolve Ai Praises The King\u2019s Leadership as the UK Sets the Pace on AI with the Dumfries House Principles",
+"url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWWlsU3hkZ3hlYXBaSmliMUdYb1hETnN5aVI0blMxV21VUk5IVVdkNUl1S3lGUFRnNV9KSVlBdmRyRXVIZmhCR205UWlNMFgyVk5lWGF1NWs1Y1FXRHp3aENvcFRpVnBDVXBrb21aeElJZDUyekhqaE4xb09vTXZLRlVHNHIyNnB0WUNaSl82NkRmaU5BaUt0QjBtUlNzV2VNS0I5R1RMTC1SMDVSSWJtR2RoY0xaWGtaLUhJZjk1eXJfcVpkUndieEt6U3dNRFBHc3JXekZ3eGk4cWlsZm82dWloLV9GcG90YW5MNzRGOTBmcWRfU2hKOFV5ZWdhajZKT0dZU2dwdm4?oc=5",
+"time": "2026-12-05T13:33:30Z",
+"via": "google-news",
+"tickers": [
+"RZLV"
+],
+"t212": [
+"RZLV"
+],
+"flags": [],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "MNTK SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Montauk Renewables (NASDAQ: MNTK) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
+"url": "https://www.prnewswire.com/news-releases/mntk-shareholder-action-reminder-faruqi--faruqi-llp-reminds-montauk-renewables-nasdaq-mntk-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302958215.html",
+"time": "2026-12-05T13:33:00Z",
+"tickers": [
+"MNTK"
+],
+"t212": [
+"MNTK"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "NVDA SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds NVIDIA (NASDAQ: NVDA) Investors of Securities Class Action Lawsuit Deadline on January 8, 2027 Faruqi & Faruqi, LLP, a leading national securities law firm, is investigating potential claims against NVIDIA Corporation (\"NVIDIA\" or the...",
+"url": "https://www.prnewswire.com/news-releases/nvda-shareholder-action-reminder-faruqi--faruqi-llp-reminds-nvidia-nasdaq-nvda-investors-of-securities-class-action-lawsuit-deadline-on-january-8-2027-302958211.html",
+"time": "2026-12-05T13:31:00Z",
+"tickers": [
+"NVDA"
+],
+"t212": [
+"NVDA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "ILLR SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Triller (NASDAQ: ILLR) Investors of Securities Class Action Lawsuit Deadline on December 14, 2026 Faruqi & Faruqi, LLP, a leading national securities law firm, is investigating potential claims against Triller Group Inc. (\"Triller\" or the...",
+"url": "https://www.prnewswire.com/news-releases/illr-shareholder-action-reminder-faruqi--faruqi-llp-reminds-triller-nasdaq-illr-investors-of-securities-class-action-lawsuit-deadline-on-december-14-2026-302958280.html",
+"time": "2026-12-05T13:29:00Z",
+"tickers": [
+"ILLR"
+],
+"t212": [
+"ILLR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "LEN SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Lennar (NYSE: LEN) Investors of Securities Class Action Lawsuit Deadline on January 11, 2027 Faruqi & Faruqi, LLP, a leading national securities law firm, is investigating potential claims against Lennar Corporation (\"Lennar\" or the...",
+"url": "https://www.prnewswire.com/news-releases/len-shareholder-action-reminder-faruqi--faruqi-llp-reminds-lennar-nyse-len-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302958209.html",
+"time": "2026-12-05T13:26:00Z",
+"tickers": [
+"LEN"
+],
+"t212": [
+"LEN"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "YRD SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Yiren Digital (NYSE: YRD) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026 Faruqi & Faruqi, LLP, a leading national securities law firm, is investigating potential claims against Yiren Digital Ltd. (\"Yiren Digital\" or the...",
+"url": "https://www.prnewswire.com/news-releases/yrd-shareholder-action-reminder-faruqi--faruqi-llp-reminds-yiren-digital-nyse-yrd-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302958268.html",
+"time": "2026-12-05T13:20:00Z",
+"tickers": [
+"YRD"
+],
+"t212": [
+"YRD"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "CC SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds The Chemours (NYSE: CC) Investors of Securities Class Action Lawsuit Deadline on December 7, 2026 Faruqi & Faruqi, LLP, a leading national securities law firm, is investigating potential claims against The Chemours Company (\"The Chemours\" or the...",
+"url": "https://www.prnewswire.com/news-releases/cc-shareholder-action-reminder-faruqi--faruqi-llp-reminds-the-chemours-nyse-cc-investors-of-securities-class-action-lawsuit-deadline-on-december-7-2026-302958233.html",
+"time": "2026-12-05T13:16:00Z",
+"tickers": [
+"CC"
+],
+"t212": [
+"CC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "prnewswire",
+"title": "ENSG SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds The Ensign Group (NASDAQ: ENSG) Investors of Securities Class Action Lawsuit Deadline on December 7, 2026 Faruqi & Faruqi, LLP, a leading national securities law firm, is investigating potential claims against The Ensign Group, Inc. (\"The Ensign Group\" or ...",
+"url": "https://www.prnewswire.com/news-releases/ensg-shareholder-action-reminder-faruqi--faruqi-llp-reminds-the-ensign-group-nasdaq-ensg-investors-of-securities-class-action-lawsuit-deadline-on-december-7-2026-302958219.html",
+"time": "2026-12-05T12:50:00Z",
+"tickers": [
+"ENSG"
+],
+"t212": [
+"ENSG"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-05T17:29:08Z"
+},
+{
+"source": "businesswire",
+"title": "IonQ Selected for UK\u2019s ProQure National Quantum Computing Program; Becomes Only Company with Validation from Multiple UK and U.S. National Quantum Programs",
+"url": "http://www.businesswire.com/news/home/20261205439996/en/IonQ-Selected-for-UK%E2%80%99s-ProQure-National-Quantum-Computing-Program-Becomes-Only-Company-with-Validation-from-Multiple-UK-and-U.S.-National-Quantum-Programs/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+"time": "2026-12-05T09:00:00Z",
+"tickers": [
+"IONQ"
+],
+"t212": [
+"IONQ"
+],
+"flags": [],
+"first_seen": "2026-12-05T17:29:08Z"
+}
+]
+}
