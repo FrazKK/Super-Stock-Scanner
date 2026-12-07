@@ -1,0 +1,339 @@
+{
+"date": "2026-12-06",
+"count": 22,
+"items": [
+{
+"source": "prnewswire",
+"title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Harte Hanks, Inc. (NASDAQ: HHS)",
+"url": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-harte-hanks-inc-nasdaq-hhs-302958561.html",
+"time": "2026-12-07T04:00:00Z",
+"tickers": [
+"HHS"
+],
+"t212": [
+"HHS"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-07T07:00:57Z"
+},
+{
+"source": "accessnewswire",
+"title": "American Rebel (AREB) Explains 23/5 Trading in New FAQ",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbkZWR1pJbnVkU05DSmMtOUpHRWxLNVl3UEtXVHZ5TjdGSFpSdkFzWmpiLWFyTHhXMjNkcTBGZ0hnLWtZS0l6QVpyRmhJWlNwbjI0RXhud3I0eXBWeVRZenFDZDZtbk5Fbll6VTdsSHFvZllRbzJZdFR1Xy1pY0xvMHg0OUlkaERkOFpWcEtmdkdjOXlPWEZrMjREM3VENWJCYWw2WFp5bERQd2dsc3oyTlh4TVYyLTdrMnJLUmxpdk51RWc5MXNGQ1NTazE4eW5WWXI5bA?oc=5",
+"time": "2026-12-07T02:05:00Z",
+"via": "google-news",
+"tickers": [
+"AREB"
+],
+"t212": [
+"AREB"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "globenewswire",
+"title": "DraftKings Inc. Investor News: If You Have Suffered Losses",
+"url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPWmNwdEhKZnZWX3ZWREZUS1V4NEtYeURrdTduTldLaXhiUzBabDY3dVVwNEZFelo4VW9xUHFVeDVCUjVBNWxNSWtyaENfNHZwRnJEMWVLdnZUbjVMc3NINVFzWjFJaW02eGNQWnlpaFJDVFhsbFAyMU1hTXlBSDlJYTExSU9CNl94SXlGWHVwRUt3VnJUekkyQ29wNmpCOWg2Z0dCaXBXaVVNTkQ1QUZja09Cd2RVV2Fjd29ENDNybXRyZml5MDhSd0Zid3JTQlhLdTZwckZWQzN4NmpUZmlwb3gyUXBMWXZLc1ZpQ255NUJTaGZRR3QyQnR5QldHSzBNLUliOFRvc0dXZkpfZnFEQnp4QWxrODNfTVc2a3ZUWnVTd1lDaFZrbUNFYjU4UjRldktBQkt6VjRnOWMtbFA0dW1Hd0tLMDV0aTNJ?oc=5",
+"time": "2026-12-07T02:02:00Z",
+"via": "google-news",
+"tickers": [
+"DKNG"
+],
+"t212": [
+"DKNG"
+],
+"flags": [],
+"first_seen": "2026-12-07T07:00:57Z"
+},
+{
+"source": "globenewswire",
+"title": "Xerox Investor News: If You Have Suffered Losses in Xerox",
+"url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOeVV0blN6VEZkeGl0cXNrelNyT0dNaU0zTXpoVXVjeDh0aG9hQmVXV1VRMVVIVzQwbzBCLXBkMVhDUlFHX0hrQVJlVlFJdjVBT2Q1d0tjT1BKOExSVnF1WVM0NlBsOC1MOXg1VGhiOFpaVUhmNnh4R2lVVlotbnZ3ZWFhYlZDelpQSVowN18wSlMwbGRtcFk1X3pMemt3Tmc1NmZJeEZ4QkVlbTdtR3QzWU00ejlwbXo4eVNYb1ozQTRpOW1ncXhsSEpVNWNZQVBYMF96eE9KeEpKVnZNcnJvb0pkSXFKdFltaE9EYnN2MmFTTUd2Q2kxLUlwZU04ZDBrdWNBZHhUamp0WnhTR1NsNl9MckE2OTFkSHZ5b1hySERiWFB1VnY0Qzg5TjVwRzR6Vk1YX1Q3Wk5mRUFmMDdhc3Robm9JanMyM3RPWEl3?oc=5",
+"time": "2026-12-07T01:56:00Z",
+"via": "google-news",
+"tickers": [
+"XRX"
+],
+"t212": [
+"XRX"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "globenewswire",
+"title": "SK hynix Inc. Investor News: If You Have Suffered Losses in",
+"url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOb1FWTDUxMEljVmV1cWVFOHk2T3R0TzVISnVmTS1PT2pnQ3A0M0tOaTBxZ1BKN2gycV9ITDF4bXpwc1NxTXlxYXBZbDRTN25zb1R2VlZnR0lob2FLcHlBdHM1eTMzRW9ySG1lZFNVLWpsSVg1bkU1Y2VKWDZ2Z3NqR3JCWEdXcEVlYm9Zbmo3d0pWd0tzdi00UDRsVHhRdnVzbzl2R0gwaVp5ckNyOE1EWjVmV1BHMThDNmJtNEV4UGZ5ZkRtYTBEQlMwUWlfS1p4ZXlJOHR0d3NYWW1MUUUzX2dXcksyRm4tcVJ6X2IzTjc2cmtGcncwNkJCallqWlBJVklMaXJzM0VORWRtTUtTcEw2MloxT0VzSGNxSEFrZndWd2EtU3Fuc1FRMjJWZ0JDSXVSZndPVTNrT3FuR003cVhZa053dw?oc=5",
+"time": "2026-12-07T01:27:00Z",
+"via": "google-news",
+"tickers": [
+"SKHY"
+],
+"t212": [
+"SKHY"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "prnewswire",
+"title": "FF Robotics (FFR) Announces 429 Robots Sold in November, Setting Another Monthly Record, and Delivers First FF Master Mini and FX Aegis Classic Edu Robots and Educational Materials to a Top California School District FF EAI Robotics Ecosystem Inc. (NASDAQ: FFR) (\"FFR\" or the \"Company\"), a U.S.-based Embodied AI (\"EAI\") robotics company, shared a weekly business...",
+"url": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-announces-429-robots-sold-in-november-setting-another-monthly-record-and-delivers-first-ff-master-mini-and-fx-aegis-classic-edu-robots-and-educational-materials-to-a-top-california-school-district-302958705.html",
+"time": "2026-12-07T00:30:00Z",
+"tickers": [
+"FFR"
+],
+"t212": [
+"FFR"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "prnewswire",
+"title": "Le gouvernement britannique choisit Quantinuum pour faire progresser l'informatique quantique tol\u00c3\u00a9rante aux pannes Quantinuum (Nasdaq : QNT), un leader de l'informatique quantique compl\u00c3\u00a8te, annonce aujourd'hui que le gouvernement britannique lui a attribu\u00c3\u00a9 un...",
+"url": "https://www.prnewswire.com/news-releases/le-gouvernement-britannique-choisit-quantinuum-pour-faire-progresser-linformatique-quantique-tolerante-aux-pannes-302958685.html",
+"time": "2026-12-06T23:35:00Z",
+"tickers": [
+"QNT"
+],
+"t212": [
+"QNT"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "businesswire",
+"title": "IonQ wurde f\u00fcr das nationale Quantencomputing-Programm \u201eProQure\u201c des Vereinigten K\u00f6nigreichs ausgew\u00e4hlt und ist damit das einzige Unternehmen, das von mehreren nationalen Quantencomputing-Programmen im Vereinigten K\u00f6nigreich...",
+"url": "http://www.businesswire.com/news/home/20261205537278/de/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+"time": "2026-12-06T22:02:00Z",
+"tickers": [
+"IONQ"
+],
+"t212": [
+"IONQ"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "businesswire",
+"title": "IonQ s\u00e9lectionn\u00e9e pour le programme national britannique ProQure d\u00e9di\u00e9 \u00e0 l\u2019informatique quantique ; elle devient ainsi la seule entreprise \u00e0 b\u00e9n\u00e9ficier de la validation de plusieurs programmes nationaux britanniques et am\u00e9ricains dans ce domaine",
+"url": "http://www.businesswire.com/news/home/20261205872135/fr/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+"time": "2026-12-06T21:56:00Z",
+"tickers": [
+"IONQ"
+],
+"t212": [
+"IONQ"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "businesswire",
+"title": "Resumen: IonQ ha sido seleccionada para el programa nacional de computaci\u00f3n cu\u00e1ntica ProQure del Reino Unido; se convierte as\u00ed en la \u00fanica empresa que cuenta con la validaci\u00f3n de varios programas nacionales de computaci\u00f3n cu\u00e1ntica...",
+"url": "http://www.businesswire.com/news/home/20261205129059/es/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+"time": "2026-12-06T21:51:00Z",
+"tickers": [
+"IONQ"
+],
+"t212": [
+"IONQ"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "businesswire",
+"title": "Riassunto: IonQ scelta per il ProQure National Quantum Computing Program del Regno Unito; diventa l'unica societ\u00e0 convalidata da diversi programmi quantistici nazionali nel Regno Unito e negli Stati Uniti",
+"url": "http://www.businesswire.com/news/home/20261205589968/it/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+"time": "2026-12-06T21:38:00Z",
+"tickers": [
+"IONQ"
+],
+"t212": [
+"IONQ"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "businesswire",
+"title": "Samenvatting: IonQ is geselecteerd voor ProQure, het nationale kwantumcomputingprogramma van de UK, en wordt het enige bedrijf met validering van meerdere nationale kwantumprogramma's in de UK en de V.S.",
+"url": "http://www.businesswire.com/news/home/20261205234591/nl/?feedref=JjAwJuNHiystnCoBq_hl-WsGkFyUNMTSNrPsg57HLEqqcp-o_pnudlUwsb5apQ1S4gUE65BTfjH3-pSuqdv0gW3cb3F4oTIgUqCPafFkgu5AneicJQDNboWvodvG82E0",
+"time": "2026-12-06T21:36:00Z",
+"tickers": [
+"IONQ"
+],
+"t212": [
+"IONQ"
+],
+"flags": [],
+"first_seen": "2026-12-07T02:52:26Z"
+},
+{
+"source": "prnewswire",
+"title": "Tyro Selects Cognizant to Unify Data Platform and Deploy Agentic AI to Transform the Merchant Experience",
+"url": "https://www.prnewswire.com/news-releases/tyro-selects-cognizant-to-unify-data-platform-and-deploy-agentic-ai-to-transform-the-merchant-experience-302957859.html",
+"time": "2026-12-06T21:00:00Z",
+"tickers": [
+"CTSH"
+],
+"t212": [
+"CTSH"
+],
+"flags": [],
+"first_seen": "2026-12-06T21:31:22Z"
+},
+{
+"source": "newsfile",
+"title": "DUOLINGO DEADLINE: ROSEN, A RANKED AND LEADING LAW FIRM, Encourages Duolingo, Inc. Investors to Secure Counsel Before Important December 7 Deadline in Securities Class Action - DUOL",
+"url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPRTQ5V29kd1FfVXlxd0x2OFhtNTFKU1gwYzVIWk5LaFBvM0hIclA3b1ZBNmhPbnVwaGZERF81UlVzbDVXcEhGT2xCMWJuWUN0NHc1b3BkYXhDcUJUQ18yUTlzQVVvdTF0a3BQN0ZkdkY2WlIzNkFpdGxvdmV2bGg5c0dsa3hQYWlBcXhxd1VGMW5HdkRNcFA2b1phN0xPcDZsUG1PTDVCVUJEbVRxRUJ3WEtHNDFJRGhDM2p2WFdRRVpLRUdubUdDcVZjazkxSjlyd0w4cnNKYnBUVEF2dTNiX0FtVnY3ak5DTW5Ram1SSTc5MmsxUnNMcGdtU0d2a1Q4dm5mNmp2dEtLVi1WTDlFRzJ0V1VHQkNDYlRyeGlncm1TSVdZcFRqYXRCTWpXc3V4dk5LMk5SWlJPSHhaOE9FYg?oc=5",
+"time": "2026-12-06T20:24:00Z",
+"via": "google-news",
+"tickers": [
+"DUOL"
+],
+"t212": [
+"DUOL"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-07T07:00:57Z"
+},
+{
+"source": "globenewswire",
+"title": "American Resources Investor News: If You Have Suffered",
+"url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQN0VDcWhwa0FhdHE0WmhuUTd2NmdyOVRkYzZtNDM4b3Vpd0VfVnJOWkUwRzNDZk9kT0NBc18zZkluV3NrVFZVbHQ4LTkyVHNfWUNaY1hnT1dDYmh3X255ZmdLVHh5WlZXRGNSVHdybFJSQXBuNnUtZUQySDB0U0NIdEROaW1jdTY5OEM0bUdoaDgxMVh0RVNhY1BkQzB5T282VVQ1VnFZT0JOMVlHRm1pbjhxM3JpbnlZN0pycG5LQXg5ajVYejZKbzRuMUVUS0J1dzhaOGlZREZBX0EyTlA3ZHJtdWNpaGtLM0xNdUVIekMwQ2RWNlBMb3BrNHNvMS1qbDVhM3NtSVV0dV9zM2JRaDZMd2RVTXYyTTRWZldrUlZ6X0FRcE9sUV8xVzZxUFQwdVpkOWQ0RXVoMUtYUlFub0c0N3pLNnYxZ01jNWJpc085d21KVXlfTG4xeWwwbnluNWh4YzBn?oc=5",
+"time": "2026-12-06T18:18:00Z",
+"via": "google-news",
+"tickers": [
+"AREC"
+],
+"t212": [
+"AREC"
+],
+"flags": [],
+"first_seen": "2026-12-06T21:31:22Z"
+},
+{
+"source": "accessnewswire",
+"title": "Beta Bionics, Inc. (BBNX) Investigation: Bronstein, Gewirtz & Grossman, LLC Encourages Shareholders to Contact the Firm to Learn More About the Investigation",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUElQRkpXV1hyd3BqamdldHlfNFhOTjRES2g3QkhtclVVWXZrd1hEVlVyNmxna1B1c05RTEdnOGhIQmpWOXRwY1ZUS2VXdll5cERKajdKMG81NFNnVG1hdEQyWFVBODFDYkJrNUx4dkxWSUtRMlBCVVRESDJyel9hS3I2ZG90NkZBeEF5UmhxNTZRZjB1XzEwcnFDS1MzWDMtN185Vi1fOE5kUlp4QTIxbkR6NDZDTm5IU2lUSlp5MFp2U0NKeEEtM3MyVUM5a0dXb1c0Q2tmME9WTTE4NmJIVElJdGo?oc=5",
+"time": "2026-12-06T18:00:00Z",
+"via": "google-news",
+"tickers": [
+"BBNX"
+],
+"t212": [
+"BBNX"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-06T21:31:22Z"
+},
+{
+"source": "accessnewswire",
+"title": "DICK\u2019S Sporting Goods, Inc. (DKS) Investigation: Bronstein, Gewirtz & Grossman, LLC Encourages Shareholders to Contact the Firm to Learn More About the Investigation",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSS14bW8zUjVWX2JrV0tTaV9BZFhZUDVBb3BONWlGY3dSVU1XbEVJeTRValhNY253V2otN0VQRHpZZE9RMklRWjRMWnlxMmlUU1VuMlA4SGxkUkV2RWRhazlHQlpIZVRsOTJnZmR5aHdLVXFEVmEwU0FFNHJWd1hTazlnZ0xLRjJBV0RmSVlHV2R2VlJwd2lYQ0psaFpVTVdVcWFXYlhZTzlVREJWaUp5c1E3TENsZkpZSk9WR1Q5UUpicmtIay1BVU0tazlFVGxCek1yVFZCSlM4Ui1aUEs0dnlKSE0?oc=5",
+"time": "2026-12-06T18:00:00Z",
+"via": "google-news",
+"tickers": [
+"DKS"
+],
+"t212": [
+"DKS"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-06T21:31:22Z"
+},
+{
+"source": "globenewswire",
+"title": "GoodRx Holdings, Inc. Investor News: If You Have Suffered",
+"url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPUmhpVVZkWm9wbkVOcXNFM0tpRHd2MWRHczBYZUZFZktZOWQ5OHlYVXlKLU9NMEJhQTYtbWJhQXlBT2FHbjctZm80QnZXZGY2RmpNWG9OYzdsMGVERDc3V053UU9oNHFCTUxOTVRNbG1nLXhIZk90S3RBczJzczNvRG9LNWY3bXJYUWVaZFpCdnRWOE52TGJiRzdPcHBRU1Q3YUVmZmxQU3g3c1FLRnVENGVQdEdYR05nU3A2OHZ2MFJNMVJPREJHZWNZUXVIc09aN2JXNXdTUTF5eDVlc2VNVkV1clZhYUVmRC1nQ3NQUEJWdFBrR05sTVRKcnlxaVB3SGdyUERnN1dSUkUzX2VWbWtVcnJfdWdnTDR5WENGMUxxYUd6VXh1Sk54bmFydmcydnNMc0tQWjJyQ1NGRU83blpGbjVqLVhlOTVvcUNxbU8tZkZXR3NyZA?oc=5",
+"time": "2026-12-06T16:09:00Z",
+"via": "google-news",
+"tickers": [
+"GDRX"
+],
+"t212": [
+"GDRX"
+],
+"flags": [],
+"first_seen": "2026-12-06T21:31:22Z"
+},
+{
+"source": "prnewswire",
+"title": "D-Wave Quantum Inc. (QBTS) Class Action Lawsuit: Investors Face December 15, 2026, Deadline - Kessler Topaz Meltzer & Check, LLP",
+"url": "https://www.prnewswire.com/news-releases/d-wave-quantum-inc-qbts-class-action-lawsuit-investors-face-december-15-2026-deadline---kessler-topaz-meltzer--check-llp-302957575.html",
+"time": "2026-12-06T16:05:00Z",
+"tickers": [
+"QBTS"
+],
+"t212": [
+"QBTS"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-06T21:31:22Z"
+},
+{
+"source": "globenewswire",
+"title": "Frontline Source Group Names University of Michigan Student",
+"url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQM2VfSkZUeHVOYmJnakR0SXZ4MWEtZmFiY19kMDdHQXVGY2VtNjNMbktrbFpTOE5yX3JURU1aMG9DU2loMm9mY09CMHo2NlZMRnJmeHZXQ0dNR25YNnRpMTJkQWc0M3ZoWGNqTE54TXNuWmpJNjNHQ2ZET0JfZUNob2xxZVRES1hiRGJnQV9ZazJrMWxoMUE3SGxvWFRSSzFXOF91Ykx4dHhmYnB2b1BQTTRyNEtwQmxKWnh6SVZpM0szNU1PcnJLODVBVTBmVWJ2WHRCcjk4dE1zQmlDOUNha1hOQjZ2MWJ3MVNqdEJZYjM4c3NXSVdfcm0wdUlQU3liQ3pYZDJqVEZxTE9BUzdKTXRmZzFLQVRGQ1Ntd0poOXZ1UW9IUHo2cVNINGF1QQ?oc=5",
+"time": "2026-12-06T15:54:00Z",
+"via": "google-news",
+"tickers": [
+"FRO"
+],
+"t212": [
+"FRO"
+],
+"flags": [],
+"first_seen": "2026-12-06T21:31:22Z"
+},
+{
+"source": "globenewswire",
+"title": "Freedom Holding (NASDAQ: FRHC) Shareholder Alert: Johnson",
+"url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaGhhZVBZT3Y4N056eDVncWhkNDdqRXNBeXB3RXpVNXR4UzcxVGJXaV8tUVpOZHBrTGZuSFdlRHQ3MWNZTTNBR1Rta3kzc20zeG5fN3FMNTBOSFMzZmZEZ0UzSHMxdzB1QUE3T0txLUhVbW8wMjI1NlNkWllsZ0NtTjgwZlhXdjE1eHNhc3pialpzY2tfOXhvZ2UyOGlGOUhvX3RldW1pN3dhWHd3aEFCS0VveE9JRmdRaTFUTkNPLThHMjhaYkxJYUpZdW51dV8yREJ2dXJJa3BkbFpfcUZZUDFWXzR0ODVhX0NxZGl6R2ZsV01Za1UxTFFJRDJkcy1aTkFlT3RQcnUyWnFia2g4T2x6Wk50WUlVMmN4cW9kSC1mdw?oc=5",
+"time": "2026-12-06T14:46:38Z",
+"via": "google-news",
+"tickers": [
+"FRHC"
+],
+"t212": [
+"FRHC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-06T21:31:22Z"
+},
+{
+"source": "prnewswire",
+"title": "INOD INVESTOR NOTICE: Innodata Inc. (INOD) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit",
+"url": "https://www.prnewswire.com/news-releases/inod-investor-notice-innodata-inc-inod-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-302958362.html",
+"time": "2026-12-06T14:30:00Z",
+"tickers": [
+"INOD"
+],
+"t212": [
+"INOD"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-06T21:31:22Z"
+}
+]
+}
