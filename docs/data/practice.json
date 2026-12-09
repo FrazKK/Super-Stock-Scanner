@@ -173,10 +173,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-13T15:34+00:00",
-   "text": "Added FENC to today's list at 10:34 New York: 0.4x a normal day's volume in the last 30 min; news: to be read: Fennec Pharmaceuticals Reports Third Quarter 2026 Financial Results "
-  },
-  {
    "time": "2026-11-13T15:50+00:00",
    "text": "Added WWW to today's list at 10:50 New York: 0.7x a normal day's volume in the last 30 min; news: to be read: 8-K WOLVERINE WORLD WIDE INC /DE/: 2.02 results"
   },
@@ -491,6 +487,10 @@
   {
    "time": "2026-12-09T15:17+00:00",
    "text": "Added DNTH to today's list at 10:17 New York: 0.5x a normal day's volume in the last 30 min; news: Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 "
+  },
+  {
+   "time": "2026-12-09T20:51+00:00",
+   "text": "Day trading finished: 0 trade(s), total +\u00a30."
   }
  ],
  "done": {},
@@ -500,20 +500,20 @@
   "cash": 4807.77,
   "realised": -168.48,
   "unrealised": 0.0,
-  "time": "2026-12-09T20:38+00:00"
+  "time": "2026-12-09T20:51+00:00"
  },
  "rules": {
   "trade_gbp": 1000.0,
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-09T20:48:58+00:00",
+ "updated": "2026-12-09T20:51:01+00:00",
  "day": {
   "date": "2026-12-09",
   "buys": 0,
   "sold": {},
   "skip": {},
-  "finished": false,
+  "finished": true,
   "list": [
    "CHWY",
    "NAVN"
