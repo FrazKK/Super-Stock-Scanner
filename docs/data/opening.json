@@ -1399,215 +1399,72 @@
    ]
   },
   "uk": {
-   "date": "2026-12-10",
-   "time": "Thu 10 Dec 08:45",
+   "date": "2026-12-11",
+   "time": "Fri 11 Dec 08:45",
    "picks": [],
    "quiet": [
     {
-     "ticker": "AT.",
-     "name": "Ashtead Technology Holdings PLC",
+     "ticker": "MICC",
+     "name": "Magnum Ice Cream Co. N.V.",
      "exchange": "LSE",
-     "ysym": "AT.L",
+     "ysym": "MICC.L",
      "market": "uk",
-     "price": 613.0,
-     "low": 612.0,
+     "price": 1632.207,
+     "low": 1541.5,
      "currency": "GBX",
-     "change": 0.0016339869281045752,
-     "vol_x": 0.82,
+     "change": 0.07346728049983565,
+     "vol_x": 1.47,
      "vol_basis": "first30",
-     "vol_day_x": 0.82,
-     "buy_pct30": 0.412,
-     "buy_pct": 0.412,
-     "rvol_time": 8.5605058642653,
-     "value": 1699634.45,
-     "mcap": 496385308.0,
-     "sector": "Industrial Services",
+     "vol_day_x": 1.47,
+     "buy_pct30": 0.801,
+     "buy_pct": 0.801,
+     "rvol_time": 16.76385171575011,
+     "value": 2711063.18286,
+     "mcap": 9308067429.596205,
+     "sector": "Consumer Non-Durables",
      "holding": true,
      "extended": false,
      "near_high": true,
      "longterm_down": false,
-     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:AT.&interval=D",
+     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:MICC&interval=D",
      "lists": [],
      "owned": false,
      "news": [
       {
-       "title": "Ashtead Technology faces FTSE UK index removal after Pine Acquisition cash offer - Traders Union",
-       "date": "2026-12-10",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNemlONFBRYnFDOThVZ0lNZ1lWdTYxNkdXQ1hvWDhucjJKVF84bUUyLVBaVzBIVUphRVBrWElXSmhmOUV0R1lvRTMwd2NsZnpHcWEzVkhlQk0tbWxYeWJJM00wMlJlbV9ONGpCZ0VFZHMzUUFHdDNmZ0pRSkduXzR0NkNZOWF2dTZxczAtTnIzZ0pXNHNwRm52NC1IQzhsYmVacFlGa2Y2WFlDN2xsZGJmRw?oc=5",
-       "source": "Traders Union",
+       "title": "Director/PDMR Shareholding",
+       "date": "2026-12-09",
+       "url": "https://www.investegate.co.uk/announcement/gnw/the-magnum-ice-cream-company--micc/director-pdmr-shareholding/9916981",
+       "source": "RNS",
+       "official": true,
+       "tone": "neutral"
+      },
+      {
+       "title": "Blackstone and CD&R Weigh Bids for Magnum Ice Cream, Reuters Reports - Wisevoter",
+       "date": "2026-12-11",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTnd4akRnQXRTOTkyWlVYWWFFd1JuNkJTbmdXM0JJVlFGcDdMbGVhRW5CVzVMVmVoalpZbnFXMnVVNEh5TUlmbXdYMjNZbW9HcERIS3EwWE1xdnRRb0lKOF94VW1QX3JibWFWaGREQ01MT0VyVFFLb0I0OG0yTXNNOA?oc=5",
+       "source": "Wisevoter",
        "official": false,
        "tone": "neutral"
       },
       {
-       "title": "REG - FTSE Russell Ashtead Tech Hldgs - Ashtead Technology Holdings - TradingView",
+       "title": "The Magnum Ice Cream Company (MICC) Grants 44,000 Options to Technology Chief - TradingView",
        "date": "2026-12-09",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPclptOFdlRUlRNWxNV2hmelVXSkZmRjZqTXp4TTRNcm8xcVB0RlEtcmFudWRkcHBaYUpQMnpUcUVrQWNRMlhpTlVLNjc1QVdEZWZKZHc2bG51MGpBeTFxenRsY1FhQWZ5NkRFVDd2c21WUVdKemNzRFhjX1A5TDR5TllMeHV5dVUzeHdrYVhIdloxVzMxZURkRDBzaUxNVXV3YXZFdnJST0tPZExrOFpDMVJwa3dza2d6Z3NLUFRFX2x0WE1kQ2x0WlQySHJoQWdvTHMyYzJR?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYnNvNlloMEZVU3J0ajJaaWlOWlZMN1RlMGdha2p1ZDRpekpYdl9xWEVQa2t6T0xHekM5UkxPS3JqYUNOOTIyQk96UFVwNkNwdDZlYlNUTHpOM18wMmE4TlBfS2F2SlNSSGo5R0VrMXc1RGJjSXRnWDNyRVRBdnJfak5hOWh1aUNad2VOaGMzaDZvMWZ1dDZtZ1hZMVUtU3ZyQmVyNllUak5VQlZWTVZoTTJQSHdGQl95NmY5TExRdUN5NUl1WUE?oc=5",
        "source": "TradingView",
        "official": false,
        "tone": "neutral"
       },
       {
-       "title": "Ashtead Technology Holdings Set for FTSE Index Deletion on 16 December 2026 Amid Cash Takeover Scheme - kalkine.co.uk",
+       "title": "For O\u2019Brien\u2019s options to vest, Magnum Ice Cream (MICC) must beat its sector peers\u2019 median total shareholder return. - Stock Titan",
        "date": "2026-12-09",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbkRJWWZ2b2xmcDB5ZkoyVUxSVXJmN051S3RKOUs3emh4emQ3SWdUOF9FNk5NalNHOHlDNjVBRTFxV2N0dC1kc2cyVjExRUVmLVlWWU1KdjItUVUwbi04UkVLVDZzcTcwSEx6U29BaWxLX1o5WFo0WFNEUUJzUjdMSHFiaXo5UVVyNkdodXNkMVFHLVVJUW53Z2FMUTZmQm1WQmtzV0tCOGFIX2U1c2tnSkNkZFNUOG03MXRpZ1BTLUVMUjh0WHp2X1NiSGU5Q01rZ2RyeTc0WlZCZw?oc=5",
-       "source": "kalkine.co.uk",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "REG - Glazer Capital, LLC Ashtead Tech Hldgs - Form 8.3 - Ashtead Technology Holdings plc - TradingView",
-       "date": "2026-12-09",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTzRpTkVpaGc0cUZHQlVQVHdkMjBJUDJzbTVmcG1zX0ZpNmJTY1dQc01DTTlZNXNuOTRSRHMwSzhEQ20zaWg2ODFJenktUkVJQ2tXVDFkdVpiZllHTDRwZWd1M3B3Qm9HeHFqelQwdEp6ODk3ZFBuZXNtNGZiN1lwWEhYcUdpOUkxelFaNTM0aUVoRHZPTlQ0Q2g1SnVqM2ZCNXEtWFpfMERrY042NXNDczBOWlZha1FOaThKaGZUT2VGVkdDczdqXzh6SHhLNDVXM3RfODNnczNyLVZVSm5JSk55czVhWU1DcmtlaEx0SQ?oc=5",
-       "source": "TradingView",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "REG - Barclays PLC Ashtead Tech Hldgs - Form 8.3 ASHTEAD TECHNOLOGY HOLDINGS PLC - TradingView",
-       "date": "2026-12-09",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSS1tRUNJRVJFSXBFUkJmelpNZGZUVVBucnpwRjBBblhMUVpRTURHYVhucmtHMXFzcC1SSEpjelVPQzRnRXAtMUVEc0FpT1NReGtYYmtCSFVnTkRFaE1Mb1k1ZTBSN1pvcWFJOVkzQ0R6R1pVem4xY250RWM1czY3endmR1VHdzdXZDE2UjdNQW5WSjc4RTdJbXhlYkRsblZkMnVhX1F0YXVfZmlDRmRsVlhHdHdxemtERkYxb1ZwcjYxNS1FVlkyYWtBY0p3dzhYMkdPMi1pNmVYdjJ6Z2F1aWNBRWtOa0U?oc=5",
-       "source": "TradingView",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Ashtead Technology shareholders approve \u00a3498m takeover - Aberdeen & Grampian Chamber of Commerce",
-       "date": "2026-12-08",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVB6SXg3OXdpa2daVzJiQmI2UVVnZ3IwWXQ5T1BhXzRyMXlOallJRk16cm1uNEhCVmdUZ0FLaG5FVi1DeUczYldFUFdUeDJFdDNKYzZpcFlGWEEya0FZSUUwUlk0akU2WHVuVFZJZHNyNnFEdl9TRDBJTXhzMzBCMlBma0RhRnVHY2ExYTN2NHlMMVk?oc=5",
-       "source": "Aberdeen & Grampian Chamber of Commerce",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Fresh Evidence Defines the Next Chapter for Ashtead Technology Holdings (LSE:AT.) - Kalkine Media",
-       "date": "2026-12-08",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVUl2VHB6cE8zb09UeVNBU185ZmswazRVQkowWThVWWpzX09JR1l4UG5PTlROZE5vVl92TTlGSUJGZU5MM1BpZzJ3d1VESlM5WG90WGFkV1NDZ3Z4WldLVEVZT29fMk1xNWdQTDZLZ05RejAwdU5RWVU3TllyQnVRNmpLNHEyaWU3amc2M2R4UmNZRmtOX3dGZmJaNEt3OGhPNkh3NThLMzRMRDZpLWIyTG9qbW1JRXFRWnVLbUE1ZUw?oc=5",
-       "source": "Kalkine Media",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Barclays Discloses Position in Ashtead Technology Holdings - TipRanks",
-       "date": "2026-12-08",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSml6aXBRWEhwVVBvU0FrZlY5SU00V3JORHQ4dXdCMVpaTkFLWU5BWWJpTDBjdGY1MlduRkJUTUNNczVxajN4WWR1MnVURmNEVVYxTi0wNXNPSll5NTRkX0JtRGc1SU1ZZ3U5RDdlbG9ydjVzcHRhX3dqVmNLa2REN2p6Wmt5b1V5OE9mT1FSRGo4VjhuOVdBbXZ1a0tvSlE4ZHFYWFZ4Q25Ob0M4OWlV?oc=5",
-       "source": "TipRanks",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXBYWF93SjNFemdNRHVlNmI1NVJUcThqQVktVGpZWS1vNHo0YlpIQUFyUmhfQ1dUYjVSclExSXU1RnlHUnRFYUxvenRMcllaUmptM1dqbjY1aEc2U3FDNkJOY0VFbGdFeVNDbEFhNEN1NGMzYzY2bGVtVkpRS0FNaGF3azV2dHdGQVJHVGpTRXhaNFUwLUFFdVVrWjZOMG9GTk0tOXQtR296em82ZWhmb0I4RGx6VDJpY1Jz?oc=5",
+       "source": "Stock Titan",
        "official": false,
        "tone": "neutral"
       }
      ],
-     "buyers": false,
-     "sellers": true
-    },
-    {
-     "ticker": "CABP",
-     "name": "CAB Payments Holdings PLC",
-     "exchange": "LSE",
-     "ysym": "CABP.L",
-     "market": "uk",
-     "price": 87.9151,
-     "low": 85.704,
-     "currency": "GBX",
-     "change": 0.0013109339407744668,
-     "vol_x": 0.48,
-     "vol_basis": "first30",
-     "vol_day_x": 0.48,
-     "buy_pct30": 0.058,
-     "buy_pct": 0.058,
-     "rvol_time": 3.4588114632982876,
-     "value": 1043877.52287,
-     "mcap": 223646032.0,
-     "sector": "Finance",
-     "holding": true,
-     "extended": false,
-     "near_high": false,
-     "longterm_down": false,
-     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:CABP&interval=D",
-     "lists": [],
-     "owned": false,
-     "news": [
-      {
-       "title": "Form 8 - CAB Payments Holdings plc",
-       "date": "2026-12-10",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/form-8-cab-payments-holdings-plc/9917794",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "[Replacement] Holding(s) in Company",
-       "date": "2026-12-09",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/-replacement-holding-s-in-company/9917665",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Form 8.5 EPT/Non RI CAB PAYMENTS HOLDINGS PLC",
-       "date": "2026-12-09",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/form-8-5-ept-non-ri-cab-payments-holdings-plc/9916734",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Holding(s) in Company",
-       "date": "2026-12-09",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/holding-s-in-company/9916635",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Form 8 - CAB Payments Holdings plc",
-       "date": "2026-12-09",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/form-8-cab-payments-holdings-plc/9916612",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Form 8.5 EPT/Non RI CAB PAYMENTS HOLDINGS PLC",
-       "date": "2026-12-08",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/form-8-5-ept-non-ri-cab-payments-holdings-plc/9914274",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Form 8.3 - CAB Payments Holdings plc",
-       "date": "2026-12-08",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/form-8-3-cab-payments-holdings-plc/9914232",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Form 8 - CAB Payments Holdings plc",
-       "date": "2026-12-08",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/form-8-cab-payments-holdings-plc/9913245",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Publication of Response Document",
-       "date": "2026-12-08",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/publication-of-response-document/9913235",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Form 8.3 - CAB Payments Holdings plc",
-       "date": "2026-12-07",
-       "url": "https://www.investegate.co.uk/announcement/rns/cab-payments-holdings-1-3p-wi---cabp/form-8-3-cab-payments-holdings-plc/9913105",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      }
-     ],
-     "buyers": false,
-     "sellers": true
+     "buyers": true,
+     "sellers": false
     },
     {
      "ticker": "FRAS",
@@ -1615,17 +1472,17 @@
      "exchange": "LSE",
      "ysym": "FRAS.L",
      "market": "uk",
-     "price": 966.5,
-     "low": 925.0,
+     "price": 1000.0,
+     "low": 975.0,
      "currency": "GBX",
-     "change": 0.04261057173678533,
-     "vol_x": 0.34,
+     "change": 0.02564102564102564,
+     "vol_x": 0.86,
      "vol_basis": "first30",
-     "vol_day_x": 0.34,
-     "buy_pct30": 0.601,
-     "buy_pct": 0.601,
-     "rvol_time": 20.870333064584827,
-     "value": 1116442.81,
+     "vol_day_x": 0.54,
+     "buy_pct30": 0.07,
+     "buy_pct": 0.07,
+     "rvol_time": 12.911328100268372,
+     "value": 2147010.0,
      "mcap": 3917487822.0,
      "sector": "Retail Trade",
      "holding": true,
@@ -1636,6 +1493,22 @@
      "lists": [],
      "owned": false,
      "news": [
+      {
+       "title": "Director/PDMR Shareholding",
+       "date": "2026-12-11",
+       "url": "https://www.investegate.co.uk/announcement/rns/frasers-group--fras/director-pdmr-shareholding/9920486",
+       "source": "RNS",
+       "official": true,
+       "tone": "neutral"
+      },
+      {
+       "title": "Holding(s) in Company",
+       "date": "2026-12-10",
+       "url": "https://www.investegate.co.uk/announcement/rns/frasers-group--fras/holding-s-in-company/9920026",
+       "source": "RNS",
+       "official": true,
+       "tone": "neutral"
+      },
       {
        "title": "Purchases of Own Shares",
        "date": "2026-12-10",
@@ -1661,6 +1534,14 @@
        "tone": "neutral"
       },
       {
+       "title": "Frasers Property Singapore: Turning sustainability ambitions into action - Frasers Property",
+       "date": "2026-12-10",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHFQZUF1OExBRGNJWU9CYmpCZnJOc0duZE13bVJGNkpJazBSZDVSV2RCZzdRVnFyc25obGtrN0UzbWxYcFhIWndmMVhmbHBncThDY2l5cVN5WFl5MXkySkdBRGlGUkIydTZ6RF9CV21mek1PTEhqRk5ESVBGaFJxMlVyZFY1aXBBTXEtYzB5MGlXb1Vld0dtX1A3cmpINDFNRE5rY1QzeFFMN0QxV1E?oc=5",
+       "source": "Frasers Property",
+       "official": true,
+       "tone": "neutral"
+      },
+      {
        "title": "Director/PDMR Shareholding",
        "date": "2026-12-09",
        "url": "https://www.investegate.co.uk/announcement/rns/frasers-group--fras/director-pdmr-shareholding/9915456",
@@ -1677,144 +1558,71 @@
        "tone": "neutral"
       },
       {
-       "title": "Director/PDMR Shareholding",
-       "date": "2026-12-07",
-       "url": "https://www.investegate.co.uk/announcement/rns/frasers-group--fras/director-pdmr-shareholding/9910916",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Transaction in Own Shares",
-       "date": "2026-12-07",
-       "url": "https://www.investegate.co.uk/announcement/rns/frasers-group--fras/transaction-in-own-shares/9910894",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Frasers Group reinstates profit guidance as half-year earnings jump 31% - Proactive financial news",
-       "date": "2026-12-10",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd0J1NXRKSnF4S2tiX3JyVnotYkFfcG5id2pYVXpycnBzZGw5WF9ERUFoMk1jZ2ZHMkF5MFJzZ0cyUjlkdEJVeXhrN0wtVTZkTURMT3E4UTVFYUV2X3g1aFpTZ0Vkalg2Q29pZXdYUmFBT2Y2aDNYendvMi15NWw5TGVCcU9keTN3SDBKejYtaXlsS09NekV2T2hIU0RJemZMMEplcV9MSGJiOENjb0xRSWxqeG9VMlg2YmZEX2llTi1zdVAtc2s1NmNaekNLMWhaREpiQzNuWFg?oc=5",
-       "source": "Proactive financial news",
+       "title": "Frasers eyes property spin-off as Michael Murray targets \u00a310bn valuation - Retail Gazette",
+       "date": "2026-12-11",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmdoVk1xSl9NUUZtSnAzeFFNN0NBakt2Rnk1djV6amZYNkI4ZVRBZkdsRFZJZFM1bjZ6WEtLMTFFa1N5SzRCY1lQQm8tZDBRbEJGdmpOa0NiV1Y0MVpwTHZwNjdGcmo1Wm1PUVM4WWFMR0ZST0ZsTGd3NWJEZUZKQXRJYjhGOXgyNkJxYU5GNFQxakhHSE96YmRueHhBRGpuWHdrSVJaODFReWxhS3lTMkVwWUhfcjRf?oc=5",
+       "source": "Retail Gazette",
        "official": false,
        "tone": "neutral"
       },
       {
-       "title": "Frasers sees annual profit up to \u00a3650 million as Hugo Boss becomes subsidiary - Reuters",
-       "date": "2026-12-10",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeEJYWDFXYTlpY3NkZlpiWGJCXy1sQURySjF1NEZraEY3SlpTcnRzaHhHdUcxSFlLZTl2cnhSNEU1R1JiR0s4ZS11c05yZk1XSElFcE1VdGpHbWhGRnpOd25NZk5iVXZ5VXdCUUJqQjRuODVqcFVURXRHRDFidlhOWmtnSGVXQWFLN0doS0xFSHJwcG1FY0NYVHNXNUwwUFlPS1RNVFpRR1VjdnhCdFVTaFZuRHIxT0xmb2JGME9CYmZubTVocnRsRzdjaw?oc=5",
-       "source": "Reuters",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Frasers Group profits jump as it reinstates guidance - Drapers",
-       "date": "2026-12-10",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXI2MFVxZUNYZnA1NkFQOXRRWUZiRVVrZTExdzBGODVZamMwdGJCbS1wWERiRnpfUTJldzhmenlpQjRzR2hKc296aGRraXJiRFRPSkctV0hlMVltLWZER0diNTA5U19iYWxJbzVnbVV2WTBlRENXaVo2Sy1Qa3BQWGpKYWd5NmRtZ3cyRWE0Slc?oc=5",
-       "source": "Drapers",
-       "official": false,
-       "tone": "neutral"
-      }
-     ],
-     "buyers": true,
-     "sellers": false
-    },
-    {
-     "ticker": "ENSI",
-     "name": "Ensilica PLC",
-     "exchange": "LSE",
-     "ysym": "ENSI.L",
-     "market": "uk",
-     "price": 95.8,
-     "low": 95.0,
-     "currency": "GBX",
-     "change": 0.013756613756613727,
-     "vol_x": 0.34,
-     "vol_basis": "first30",
-     "vol_day_x": 0.34,
-     "buy_pct30": 0.382,
-     "buy_pct": 0.382,
-     "rvol_time": 1.9662087832378872,
-     "value": 196774.158,
-     "mcap": 126181288.0,
-     "sector": "Electronic Technology",
-     "holding": false,
-     "extended": false,
-     "near_high": false,
-     "longterm_down": true,
-     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:ENSI&interval=D",
-     "lists": [],
-     "owned": false,
-     "news": [
-      {
-       "title": "EnSilica's Post-Quantum Opportunity",
-       "date": "2026-12-10",
-       "url": "https://www.investegate.co.uk/announcement/rns/ensilica--ensi/ensilica-s-post-quantum-opportunity/9917931",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "EnSilica eyes growing post-quantum chip demand as cybersecurity concerns accelerate - Yahoo Finance UK",
-       "date": "2026-12-10",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0NKWG02anctcDIxa2FHTEZWUm1GRkM0UWZlcjlqN1RGR3F3YXFIcnZfYXp2allJcTdLODJLWHNxTkkzRFJtQ3VSXzJnZUVtUS05NEF3TjNBWE9BRUpZZFFhYjVLSE13Y2swTlBqTUNKbmNra0tzOFNrdWlhRUNORVRjYnpOVjdsT1lN?oc=5",
-       "source": "Yahoo Finance UK",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "EnSilica sets out post-quantum credentials - UK Investor Magazine",
-       "date": "2026-12-10",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTVyU0VhVDFlM2xvTUxjb1NMVThIelhETGxQVEJ0a2p4aUd0dU91OEt5Rm9TM3BVZ2djOHVHV215alVUMzlWNTBCeGJmaU90YVFUd0puMmY5TndweEZRM0xEUU9jUXB1dVdZaVo5LXowRlJmdy1xaVFjRTNpNTJzcmZ3?oc=5",
-       "source": "UK Investor Magazine",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "RCS - EnSilica PLC - EnSilica's Post-Quantum Opportunity - TradingView",
-       "date": "2026-12-10",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTjlic3haRkRselA3ZEtfbkw4eVllZkpoY19vc0RRQW1JcU9iR1pCX2NUdERGUENPeC1FRDlaVlZlX1c0a2VXTU04UWZXd2l0ajFiZ2Q4UUJpVGZoWlJCbWtZWWNHRGVNeFJhemRzSm5IYk52ZnlfQlVEM2N5ckg3Y1M0eVRKMjUzWlFuZ2Z5cGxJNno2TWYtYnlkSTRIUjMzYWpOTUZqTGVWLTVybnNtYlRTV2sxdzVtbEo5OVVfdUJULTlzWGJB?oc=5",
-       "source": "TradingView",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "EnSilica Says Its Post-Quantum Cryptography Chips Already Deliver Commercial Results - Wisevoter",
-       "date": "2026-12-10",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb0dTMVFPdV9PaFhqYUo2eEhld0szWXJlN29WVmZtdjRNN2tXdDZwTE1mR01vVnM5UnRXUkJNMFpRQWZNLW56RWFtanVuUUtjNE5pMUJVbHYwWTZDVzdZdEJWbUZxeHRtMWxETmJuZWtJZ0x0SHhOMURja3Zzb0p4WmxzeG1UYlk2MmUzRmRmNVh0Tm1OcTRzYVVfdw?oc=5",
-       "source": "Wisevoter",
-       "official": false,
-       "tone": "review"
-      },
-      {
-       "title": "ENSILICA PLC (ENSIF) Stock Price and Data - Business Insider",
-       "date": "2026-12-09",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16eEd3YXdTVXpPcG9TNVR1TV9FNi1zajYwUzhkdTA1TkNSWjhnNXlRM0pBeWFKQmNKRVhCWWRmazVUeDRXd29YWjJhaklXX3hLY0U3RDJ4OEt6RFkxWk84bGJLX0dvMWIzZnc?oc=5",
-       "source": "Business Insider",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "EnSilica to Develop Resilient GNSS ASIC for Anti-Jamming and Anti-Spoofing Applications - GPS World",
-       "date": "2026-12-09",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTXVBbHNzaHlWdlpmaFZOQTV3RFRXZExCbHRBZk5EWjhxQUpMQnVNUmo4YU8yVDN2R0loWnYxQ2tzTVdjZWR0bEpzU1owcGZsQVJvd3ZUOHZydk4xdjhuZHVmN0VTLXVRcXMwTklpb0VJanhvdnhGdUxoSG9xRmU0b2RiaVpUTjhCQjhZc1hLYU9lRHo2YVlWTWNvOVBpX2gzend4NWpkRGF2cFJUR1JWbjREYw?oc=5",
-       "source": "GPS World",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "EnSilica plc (F0Z.SG) stock price, news, quote and history - Yahoo Finance UK",
-       "date": "2026-12-08",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sVXl5TUlKa2RLSEEyN3RuMGN5cExsT1d5clNkOVpDZ2xZQkQySVltdFlhU25MaEZLN1Z3a3lqMkFTME5aR0lfaXZTUFJlX1NnRk16OVFwdkhLclM1UXhZRGd5TWk?oc=5",
-       "source": "Yahoo Finance UK",
+       "title": "Luxury half year sales down at Frasers group - Big Furniture Group",
+       "date": "2026-12-11",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZjB0ZWdRMjdJQXIwOVp4ZWxUMzF0NlhzcHE5QmNsOFFpdmJuakFBX0R3cXUxQXNFYjZkTmI4WFU5QTI4c1NHb053VWtYX2xXZ3JQNjhNX0dUWHVQWjRhOFB0WHpIc2RNT08xOGNQRnBWV0p6XzdjQWREdXNRdkVHWHRWa3pTdw?oc=5",
+       "source": "Big Furniture Group",
        "official": false,
        "tone": "neutral"
       }
      ],
      "buyers": false,
-     "sellers": true,
-     "claude": "Claude: no catalyst (strength 1/5): The RNS is a positioning update recapping previously announced items (the 2024 PQC licence, the Nov 2025 \u00a35m government contract, and the non-binding heads of t"
+     "sellers": true
+    },
+    {
+     "ticker": "RWA",
+     "name": "Robert Walters Plc",
+     "exchange": "LSE",
+     "ysym": "RWA.L",
+     "market": "uk",
+     "price": 139.5,
+     "low": 137.0,
+     "currency": "GBX",
+     "change": 0.0035971223021582736,
+     "vol_x": 0.48,
+     "vol_basis": "first30",
+     "vol_day_x": 0.48,
+     "buy_pct30": null,
+     "buy_pct": null,
+     "rvol_time": 0.5082937826025021,
+     "value": 138809.475,
+     "mcap": 91427156.0,
+     "sector": "Commercial Services",
+     "holding": false,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": false,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:RWA&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Robert Walters plc (RWA.L) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+       "date": "2026-12-10",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lR3JRRzM5SUVyS0pBSWdFU3RpX3V5d0dXMDFWdF9HWXhJenNZYno3dE9pVGtkOTVQX243YUNjMFRZaTdod3d3MU5WXzBldmdkaE9n?oc=5",
+       "source": "Yahoo! Finance Canada",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "RWA: Q3 net fees returned to growth as cost discipline and operational improvement continued - TradingView",
+       "date": "2026-12-08",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMUNsaUxrXzJDMWJoOE9wU1VvdmR5bk05anAwQ2wxOW92MmJ0VGZ6WndjQW1UbkoyRGVQQnBkZTlsSHg2Nl84blgzZW04d013WVdpUGlsMy1UVUhpdnZTdVVzUjBWc2FvV2d1ODJDOGhZNXhZTE12UWZCQ1hqUW01b3Z6bkJPbGtPcEFNMUdTOVYtaU1KV04tanZXcTFPMUFiOFBMSmJaSjYyN3E5dmVBNnNUQjhDZWJuMFl1a0FZeWYtWXBuTjJtM0EwTXdxRUF3b1NUX2R3eUQ3V1ljc1ZMeHVWT1lndEJIelE4LVZ4UlRFQVVsbWtQLTNwYk5EaEl4Y0FFSA?oc=5",
+       "source": "TradingView",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": false,
+     "sellers": false
     }
    ]
   }
