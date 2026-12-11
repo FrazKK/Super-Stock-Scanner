@@ -174,14 +174,6 @@
  "log": [
   {
    "time": "2026-11-17T15:01+00:00",
-   "text": "Added AS to today's list at 10:01 New York: 0.6x a normal day's volume in the last 30 min; news: to be read: Amer Sports Inc reports results for the quarter ended September 30 -"
-  },
-  {
-   "time": "2026-11-17T15:01+00:00",
-   "text": "Added ONEW to today's list at 10:01 New York: 0.6x a normal day's volume in the last 30 min; news: to be read: 8-K OneWater Marine Inc.: 2.02 results"
-  },
-  {
-   "time": "2026-11-17T15:01+00:00",
    "text": "Added SMWB to today's list at 10:01 New York: 0.5x a normal day's volume in the last 30 min; news: to be read: Similarweb Announces Third Quarter 2026 Results - Business Wire"
   },
   {
@@ -491,6 +483,14 @@
   {
    "time": "2026-12-11T15:17+00:00",
    "text": "Added NXL to today's list at 10:17 New York: 1.2x a normal day's volume in the last 30 min; news: to be read: 8-K Nexalin Technology, Inc.: 1.01 material agreement, 7.01 Reg FD r"
+  },
+  {
+   "time": "2026-12-11T15:50+00:00",
+   "text": "Added BNED to today's list at 10:50 New York: 0.5x a normal day's volume in the last 30 min; news: to be read: Barnes & Noble Education (NYSE:BNED) Advances 9.5% Following Fiscal "
+  },
+  {
+   "time": "2026-12-11T15:50+00:00",
+   "text": "BNED: Claude: no catalyst (strength 2/5): (reply cut short)"
   }
  ],
  "done": {},
@@ -507,7 +507,7 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-11T15:42:05+00:00",
+ "updated": "2026-12-11T15:52:18+00:00",
  "day": {
   "date": "2026-12-11",
   "buys": 0,
@@ -516,8 +516,15 @@
   "finished": false,
   "list": [
    "SFIX",
-   "NXL"
+   "NXL",
+   "BNED"
   ],
-  "watch_sent": true
+  "watch_sent": true,
+  "claude": {
+   "BNED": {
+    "ok": false,
+    "reason": "Claude: no catalyst (strength 2/5): (reply cut short)"
+   }
+  }
  }
 }
