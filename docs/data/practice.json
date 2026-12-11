@@ -173,14 +173,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-16T15:01+00:00",
-   "text": "Watch list sent: LXEO"
-  },
-  {
-   "time": "2026-11-16T20:50+00:00",
-   "text": "Day trading finished: 0 trade(s), total +\u00a30."
-  },
-  {
    "time": "2026-11-17T15:01+00:00",
    "text": "Added AS to today's list at 10:01 New York: 0.6x a normal day's volume in the last 30 min; news: to be read: Amer Sports Inc reports results for the quarter ended September 30 -"
   },
@@ -491,6 +483,14 @@
   {
    "time": "2026-12-11T15:01+00:00",
    "text": "Watch list sent: none"
+  },
+  {
+   "time": "2026-12-11T15:17+00:00",
+   "text": "Added SFIX to today's list at 10:17 New York: 1.1x a normal day's volume in the last 30 min; news: to be read: 8-K Stitch Fix, Inc.: 2.02 results"
+  },
+  {
+   "time": "2026-12-11T15:17+00:00",
+   "text": "Added NXL to today's list at 10:17 New York: 1.2x a normal day's volume in the last 30 min; news: to be read: 8-K Nexalin Technology, Inc.: 1.01 material agreement, 7.01 Reg FD r"
   }
  ],
  "done": {},
@@ -507,14 +507,17 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-11T15:11:39+00:00",
+ "updated": "2026-12-11T15:21:50+00:00",
  "day": {
   "date": "2026-12-11",
   "buys": 0,
   "sold": {},
   "skip": {},
   "finished": false,
-  "list": [],
+  "list": [
+   "SFIX",
+   "NXL"
+  ],
   "watch_sent": true
  }
 }
