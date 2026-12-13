@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12T23:06:02+00:00",
+ "generated": "2026-12-13T20:58:38+00:00",
  "items": [
   {
    "key": "AXL:uk",
    "ticker": "AXL",
    "market": "uk",
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "card": {
     "strategy": "stine",
     "market": "uk",
@@ -767,6 +767,845 @@
     "change_4w": -4.7
    },
    "added": "2026-10-25"
+  },
+  {
+   "key": "SFIX:america",
+   "ticker": "SFIX",
+   "market": "america",
+   "updated": "2026-12-13",
+   "card": {
+    "strategy": "episodic",
+    "market": "america",
+    "ticker": "SFIX",
+    "exchange": "NASDAQ",
+    "name": "Stitch Fix, Inc.",
+    "ysym": "SFIX",
+    "price": 3.45,
+    "currency": "USD",
+    "mcap": 436274315.81081086,
+    "sector": "Retail Trade",
+    "industry": "Apparel/Footwear Retail",
+    "rs_rank": 58.0,
+    "score": 8,
+    "max_score": 9,
+    "tag": "Gap today",
+    "tag_class": "z-buy",
+    "plan": "Check the news behind the gap. Sell rule: below the gap-day low (2.55).",
+    "checks": [
+     {
+      "label": "Gap up 10%+",
+      "pass": true,
+      "pts": 2,
+      "max": 2,
+      "note": "+20% gap",
+      "req": true
+     },
+     {
+      "label": "Volume 3x+ normal",
+      "pass": true,
+      "pts": 2,
+      "max": 2,
+      "note": "12.0x",
+      "req": true
+     },
+     {
+      "label": "Held the gap",
+      "pass": true,
+      "pts": 1,
+      "max": 1,
+      "note": "closed +55% that day",
+      "req": true
+     },
+     {
+      "label": "Big gap (20%+)",
+      "pass": false,
+      "pts": 0,
+      "max": 1,
+      "note": "",
+      "req": false
+     },
+     {
+      "label": "Huge volume (6x+)",
+      "pass": true,
+      "pts": 1,
+      "max": 1,
+      "note": "",
+      "req": false
+     },
+     {
+      "label": "From neglect (not already run up)",
+      "pass": true,
+      "pts": 1,
+      "max": 1,
+      "note": "",
+      "req": false
+     },
+     {
+      "label": "Not a takeover pin",
+      "pass": true,
+      "pts": 1,
+      "max": 1,
+      "note": "",
+      "req": false
+     }
+    ],
+    "stop": 2.549999952316284,
+    "stop_pct": null,
+    "dist_ma10": 0.2721239279394603,
+    "closes": [
+     3.33,
+     3.56,
+     3.42,
+     3.845,
+     4.03,
+     4.54,
+     3.84,
+     3.56,
+     3.79,
+     3.58,
+     4.02,
+     4.2,
+     3.59,
+     3.34,
+     3.145,
+     3.05,
+     2.95,
+     2.84,
+     2.155,
+     2.61,
+     2.84,
+     2.52,
+     2.56,
+     2.7,
+     2.74,
+     2.84,
+     2.58,
+     2.62,
+     2.27,
+     3.45
+    ],
+    "ma10": [
+     3.443,
+     3.481,
+     3.49,
+     3.5345,
+     3.6305,
+     3.6995,
+     3.6985,
+     3.6755,
+     3.6975,
+     3.7495,
+     3.8185,
+     3.8825,
+     3.8995,
+     3.849,
+     3.7605,
+     3.6115,
+     3.5225,
+     3.4505,
+     3.287,
+     3.19,
+     3.072,
+     2.904,
+     2.801,
+     2.737,
+     2.6965,
+     2.6755,
+     2.6385,
+     2.6165,
+     2.628,
+     2.712
+    ],
+    "ma30": [
+     4.0982,
+     4.0772,
+     4.0508,
+     4.0373,
+     4.032,
+     4.0417,
+     3.999,
+     3.935,
+     3.8873,
+     3.8337,
+     3.797,
+     3.771,
+     3.7153,
+     3.66,
+     3.6048,
+     3.5638,
+     3.5405,
+     3.5192,
+     3.48,
+     3.4593,
+     3.4445,
+     3.4225,
+     3.3968,
+     3.3735,
+     3.3625,
+     3.3288,
+     3.2865,
+     3.2475,
+     3.2042,
+     3.2172
+    ],
+    "insider": null,
+    "entry_close": 3.450000047683716,
+    "chart_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:SFIX&interval=W",
+    "insider_url": "http://openinsider.com/SFIX"
+   },
+   "methods": {
+    "stine": {
+     "verdict": "Doesn't qualify",
+     "vclass": "v-no",
+     "tag": "Extended, wait",
+     "plan": "Entry zone: near the 10-week MA (2.71). Sell rule: weekly close below it.",
+     "checks": [
+      {
+       "label": "Price under 15 and profitable",
+       "pass": false,
+       "pts": 0,
+       "max": 0,
+       "note": "outside Stine's price range or loss-making",
+       "req": true
+      },
+      {
+       "label": "Above rising 30-week MA",
+       "pass": false,
+       "pts": 0,
+       "max": 2,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Breakout on 3x+ weekly volume",
+       "pass": true,
+       "pts": 2,
+       "max": 2,
+       "note": "3.0x volume, 0 wk ago",
+       "req": true
+      },
+      {
+       "label": "Steep 30-week MA",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "-3.4% in 4 wks",
+       "req": false
+      },
+      {
+       "label": "Biggest weekly volume in 6 months",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Tight base",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "48% range",
+       "req": false
+      },
+      {
+       "label": "EPS growth > 25%",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "+33% YoY",
+       "req": false
+      },
+      {
+       "label": "Low P/E",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "no data",
+       "req": false
+      },
+      {
+       "label": "Small float",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "103.5M shares",
+       "req": false
+      },
+      {
+       "label": "Market leader (RS rank 80+)",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "RS 58",
+       "req": false
+      },
+      {
+       "label": "Low float / small company",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "float 103M shares",
+       "req": true
+      },
+      {
+       "label": "Insider buying (90 days)",
+       "pass": false,
+       "pts": 0,
+       "max": 2,
+       "note": "none found",
+       "req": true
+      }
+     ],
+     "score": 4,
+     "max_score": 14
+    },
+    "weinstein": {
+     "verdict": "Doesn't qualify",
+     "vclass": "v-no",
+     "tag": "Stage 2 advancing",
+     "plan": "Breakout level 3.10. Sell rule: weekly close below the 30-week MA (3.22).",
+     "checks": [
+      {
+       "label": "Breakout above resistance on 2x+ volume",
+       "pass": true,
+       "pts": 2,
+       "max": 2,
+       "note": "3.0x volume, 0 wk ago",
+       "req": true
+      },
+      {
+       "label": "Came out of a flat Stage 1 base",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Still above 30-week MA, MA not falling",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "MA -3.4% in 4 wks",
+       "req": true
+      },
+      {
+       "label": "Beating the market (Mansfield RS > 0)",
+       "pass": true,
+       "pts": 2,
+       "max": 2,
+       "note": "+1%",
+       "req": true
+      },
+      {
+       "label": "30-week MA rising",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Breakout volume 3x+",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": false
+      },
+      {
+       "label": "Not extended (within 15% of breakout)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "+11% vs breakout",
+       "req": false
+      },
+      {
+       "label": "RS rank 70+",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "RS 58",
+       "req": true
+      }
+     ],
+     "score": 6,
+     "max_score": 10
+    },
+    "minervini": {
+     "verdict": "Doesn't qualify",
+     "vclass": "v-no",
+     "tag": "Fails the Trend Template",
+     "plan": "",
+     "checks": [
+      {
+       "label": "Above 150 and 200-day MAs",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "150-day above 200-day",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "200-day rising for a month",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "50-day above 150 and 200-day",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Above 50-day MA",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "30%+ above 52-week low",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "+64%",
+       "req": true
+      },
+      {
+       "label": "Within 25% of 52-week high",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "-40%",
+       "req": true
+      },
+      {
+       "label": "RS rank 70+",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "RS 58",
+       "req": true
+      }
+     ],
+     "score": 3,
+     "max_score": 8
+    },
+    "episodic": {
+     "verdict": "Buy point now",
+     "vclass": "v-buy",
+     "tag": "Gap today",
+     "plan": "Check the news behind the gap. Sell rule: below the gap-day low (2.55).",
+     "checks": [
+      {
+       "label": "Gap up 10%+",
+       "pass": true,
+       "pts": 2,
+       "max": 2,
+       "note": "+20% gap",
+       "req": true
+      },
+      {
+       "label": "Volume 3x+ normal",
+       "pass": true,
+       "pts": 2,
+       "max": 2,
+       "note": "12.0x",
+       "req": true
+      },
+      {
+       "label": "Held the gap",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "closed +55% that day",
+       "req": true
+      },
+      {
+       "label": "Big gap (20%+)",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": false
+      },
+      {
+       "label": "Huge volume (6x+)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": false
+      },
+      {
+       "label": "From neglect (not already run up)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": false
+      },
+      {
+       "label": "Not a takeover pin",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": false
+      }
+     ],
+     "score": 8,
+     "max_score": 9
+    },
+    "stage2": {
+     "verdict": "Doesn't qualify",
+     "vclass": "v-no",
+     "tag": "Not in Stage 2",
+     "plan": "",
+     "checks": [
+      {
+       "label": "Above a rising 30-week MA",
+       "pass": false,
+       "pts": 0,
+       "max": 2,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "10-week MA above 30-week MA",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": true
+      }
+     ],
+     "score": 0,
+     "max_score": 3
+    },
+    "luk": {
+     "verdict": "Doesn't qualify",
+     "vclass": "v-no",
+     "tag": "Not set up",
+     "plan": "Stop at the bounce-day low 3.28 (max 5% risk). Sell on a daily close below the 9-day EMA (2.58).",
+     "checks": [
+      {
+       "label": "Big mover: up 30%+ in 1 or 3 months",
+       "pass": false,
+       "pts": 0,
+       "max": 2,
+       "note": "+19%",
+       "req": true
+      },
+      {
+       "label": "Volatile enough (avg daily range 5%+)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "7.9%",
+       "req": true
+      },
+      {
+       "label": "EMAs stacked 9 > 21 > 50",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Above anchored VWAP from 1-year high",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "VWAP 3.34",
+       "req": true
+      },
+      {
+       "label": "Pulled back to 9-day EMA and bounced",
+       "pass": false,
+       "pts": 0,
+       "max": 2,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Still above the 9-day EMA",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Market OK (index 9-day EMA above 21-day)",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Very fast mover (up 50%+)",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "",
+       "req": false
+      },
+      {
+       "label": "RS rank 90+",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "RS 58",
+       "req": false
+      }
+     ],
+     "score": 3,
+     "max_score": 11
+    },
+    "kell": {
+     "verdict": "Doesn't qualify",
+     "vclass": "v-no",
+     "tag": "No wedge pop yet",
+     "plan": "Stop under the wedge pop low 2.16. Sell on a daily close below the 20-day EMA (2.58).",
+     "checks": [
+      {
+       "label": "Drifted below the 10-day EMA (wedge)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Lower highs into the pop",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Popped above recent highs and both EMAs",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Volume 1.3x+ average",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Longer trend OK (50-day rising or above 200-day)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      },
+      {
+       "label": "Market leader (RS rank 80+)",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "RS 58",
+       "req": true
+      },
+      {
+       "label": "Above the 200-day MA",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": false
+      }
+     ],
+     "score": 6,
+     "max_score": 7
+    },
+    "slater": {
+     "verdict": "Doesn't qualify",
+     "vclass": "v-no",
+     "tag": "Doesn't fit",
+     "plan": "A growth-at-a-low-price holding. Review if forecasts are cut, the PEG rises above 1, or it underperforms the market.",
+     "checks": [
+      {
+       "label": "Forecast EPS growth over 15%",
+       "pass": false,
+       "pts": 0,
+       "max": 2,
+       "note": "no forecast",
+       "req": true
+      },
+      {
+       "label": "PEG under 0.75",
+       "pass": false,
+       "pts": 0,
+       "max": 2,
+       "note": "n/a",
+       "req": true
+      },
+      {
+       "label": "Forward P/E under 20",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "no data",
+       "req": true
+      },
+      {
+       "label": "Return on capital over 12%",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "-11%",
+       "req": true
+      },
+      {
+       "label": "Beating the market over 1 year",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "-40 pts",
+       "req": true
+      },
+      {
+       "label": "Small company (20m to 1bn)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "436m",
+       "req": true
+      },
+      {
+       "label": "Price above its 50-day MA (momentum check)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      }
+     ],
+     "score": 2,
+     "max_score": 9
+    },
+    "piotroski": {
+     "verdict": "Doesn't qualify",
+     "vclass": "v-no",
+     "tag": "Doesn't fit",
+     "plan": "Piotroski held for a year and rebalanced. Review when new annual figures drop the score.",
+     "checks": [
+      {
+       "label": "F-Score 8 or 9 (strong, improving finances)",
+       "pass": false,
+       "pts": 0,
+       "max": 3,
+       "note": "F-Score 6/9",
+       "req": true
+      },
+      {
+       "label": "Cheap: lowest 20% price-to-book in its market",
+       "pass": false,
+       "pts": 0,
+       "max": 2,
+       "note": "P/B 2.44 (cut-off 0.76)",
+       "req": true
+      },
+      {
+       "label": "Low bankruptcy risk (Altman Z over 1.8)",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "no data",
+       "req": false
+      },
+      {
+       "label": "Price above its 50-day MA (momentum check)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      }
+     ],
+     "score": 1,
+     "max_score": 7
+    },
+    "magic": {
+     "verdict": "Doesn't qualify",
+     "vclass": "v-no",
+     "tag": "Doesn't fit",
+     "plan": "Greenblatt held each pick for a year, then re-ranked. Expect long spells of lagging the market.",
+     "checks": [
+      {
+       "label": "Top 30 on Magic Formula rank",
+       "pass": false,
+       "pts": 0,
+       "max": 3,
+       "note": "not ranked (financial, utility, loss-making or no data)",
+       "req": true
+      },
+      {
+       "label": "High earnings yield (EBIT / EV)",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "no data",
+       "req": false
+      },
+      {
+       "label": "High return on capital",
+       "pass": false,
+       "pts": 0,
+       "max": 1,
+       "note": "-4%",
+       "req": false
+      },
+      {
+       "label": "Price above its 50-day MA (momentum check)",
+       "pass": true,
+       "pts": 1,
+       "max": 1,
+       "note": "",
+       "req": true
+      }
+     ],
+     "score": 1,
+     "max_score": 6
+    }
+   },
+   "market_state": {
+    "state": "down",
+    "text": "Downtrend: index below its 30-week MA. Most breakouts fail in weak markets, so go small or wait.",
+    "bench": "IWM",
+    "change_4w": -5.1
+   },
+   "added": "2026-12-13"
   }
  ]
 }
