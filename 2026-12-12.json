@@ -1,0 +1,544 @@
+{
+"date": "2026-12-12",
+"count": 35,
+"items": [
+{
+"source": "prnewswire",
+"title": "CMS Energy Announces Pricing, Expiration and Results of Tender Offer for Any and All of its Outstanding 3.45% Senior Notes due 2027",
+"url": "https://www.prnewswire.com/news-releases/cms-energy-announces-pricing-expiration-and-results-of-tender-offer-for-any-and-all-of-its-outstanding-3-45-senior-notes-due-2027--302966087.html",
+"time": "2026-12-13T03:12:00Z",
+"tickers": [
+"CMS"
+],
+"t212": [
+"CMS"
+],
+"flags": [
+"takeover"
+],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "NYSE: MNTN - GlobeNewswire",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bc1ZaalY2bVJ2VUFkSEJsTHRDRzBxMG5JMmt5WWtUcXdSUE1yZGVBMjFGMER5NkkwdUprdG9saHJOOEhWTlBXa0kyZ3N1REVXaUl0dVNoeTdGR3pJX2NtTGJZQkRNaWItbWc?oc=5",
+"time": "2026-12-13T02:33:46Z",
+"via": "google-news",
+"tickers": [
+"MNTN"
+],
+"t212": [
+"MNTN"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "INTEL DEADLINE: ROSEN, A LEADING LAW FIRM, Encourages Intel",
+"url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPT2M3czV4anFCYWV0dWw5SlBvZDlOSXZrcEVmTUNIZGNXbkxfUFNzTkRsYW5ueDZpbmdhOVQ2M2ZTN1dKTkpNT1ZvbE93UmZLRDMxc0ZoVi1fM3BPZ0VhVWlXaTNNUGdPZzMtVDVKanZZRURyb3AxN0tCWW5nSURBNFlRVjZIaEtGYUN2T2pzYjVWR0gxVmc1clh6UWdWdndqZUw1WkZTQThHZlhDRTh4SzhfWWQ5X3JsNW1sT2J0WXNadFUyYWRxRkxmM3VwQUFuM0RfVm1fWU1yREkyQmoxWnVNVzhTdVp1OS1BZUpBSHVRdkxkNHdNWW54US1kck5uT19GZVNwRTRwTXN5X1VtU3h0T1IwWFc3Y2pPckE3WnlzNWtHdzQzbVNCX05uellLb21BaC1EcnFKM2ZpcDJTLWZvalZIZERjbU1zbG5iOTdESmlh?oc=5",
+"time": "2026-12-13T02:18:00Z",
+"via": "google-news",
+"tickers": [
+"INTC"
+],
+"t212": [
+"INTC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "Xerox Investor News: If You Have Suffered Losses in Xerox",
+"url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQUUhxdnFpQWxad1h2Qk5nZEZqenhsU1NWV1ZkYWlCTmptZC1Td2R2N1VsNEt6d25wZHl6OUc0X0t1WWtHd3BscjczQWV1OWZaVmxjRTNwTjZFT2gyS1J2SmFzNENyVFB1aG1wR2tQMmxBVzJ2eWxoVGtqTDg5MFlsUGp0bkRSM0NKcEE3cDdYTXpnYjFpTzlJNE1nS2NidHJhN0FuVTJuSmVZNERmQV9HNUp1ekFtTENrWHJsSndWaWNJaVFLTFhoa0ZmZTBMbjlsS1ZJSTFGOTFQRHA4R1BXYy1mVjFQQjlPX2VUZ0VobUdFdUFvUHNIb0txSlB0TmcwcERRZk9TQ0E2TktoZzFuQkRGakg4dGwzZUhYeWllRXJoMVZjRTVmQWlxSkFjT05tamdfUWtObExHcmU5N2gyNDh6eERsemV1VUdJ?oc=5",
+"time": "2026-12-13T01:58:00Z",
+"via": "google-news",
+"tickers": [
+"XRX"
+],
+"t212": [
+"XRX"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "Amdocs Investor News: If You Have Suffered Losses in Amdocs",
+"url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPX0pLSzdlM3RxYzlHcVdzV1pFS3EzcU1GdWs1enF1STVyS2t0UlJ2Umh4aE5GYUo1LWg0RUlnelJ5bGxjNlpsUGtEb3gtV2ZOTDlpaTNQTnBHWENwRGdIbzdNUVEydUdFc0h0Tk0zRnpDUWdwWHhFa3hMTHNzNWZnR1BTV0hGTXY1Sk1waEhhQTR3SndmeVJGemtBcVlKMVIwYmJyeUlWSkw2RDNtNUhPVlFINWdTV013dk1KeUxVcXZ0MUliTG9nU0hpY2l4bTBtNUh6blVvZmxEVWFMdDI0c09oanBRWDNjMkg4c2dSV1J4YlF2b21SdWNBbWZpYnpSNTR3dk54Tm1YZklSYkRHblJJTzM4MEgtM3M5czBsRHl5MmtveDBZc1lEX3ZJcXd3N3BOTlkxN21RUHFq?oc=5",
+"time": "2026-12-13T01:48:00Z",
+"via": "google-news",
+"tickers": [
+"DOX"
+],
+"t212": [
+"DOX"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "prnewswire",
+"title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions",
+"url": "https://www.prnewswire.com/news-releases/lg-display-brings-breakthrough-robot-face-to-ces-2027-unveiling-next-generation-mobility-display-solutions-302966009.html",
+"time": "2026-12-13T01:00:00Z",
+"tickers": [
+"LPL"
+],
+"t212": [
+"LPL"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "NYSE: LEN - GlobeNewswire",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52Wl9RY2s0bEE0dDlrdzJXbGRsQzVETzVtMjVCUjN2SmlDNXVZejFOanJIelVqMVpiN0VJWkNGVUdzM0sxbUNfV1pKTDJrZnI4YTNwOU5kNko3cV82SFgxMUN2N21GeUdF?oc=5",
+"time": "2026-12-13T00:35:52Z",
+"via": "google-news",
+"tickers": [
+"LEN"
+],
+"t212": [
+"LEN"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "prnewswire",
+"title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year",
+"url": "https://www.prnewswire.com/news-releases/sk-hynix-wins-major-honor-at-gsa-awards-for-second-consecutive-year-302966076.html",
+"time": "2026-12-12T23:30:00Z",
+"tickers": [
+"SKHY"
+],
+"t212": [
+"SKHY"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "Lyell Immunopharma Presents Updated Second-Line Ronde-Cel",
+"url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNZ0ZlRS1BSVNpdUtNaFdIdUFzSk5XeENxZFBBZFFsX2kxRzZtY1Y2U0RneFR2SWstZkcyNVo1ZGFOQm1PZkNrTnZzdFlpMGRxazNqYTF0V3pSdVpiOU9PVmFSRTQ4MWgxaFJ3N2ZrYW1hSjctX3VkZ1JtOWpGWHVwYlBYSlZjU1JJa3VOZkNTQk9nUlh4Mm5pX2w1ZjNNVF80OFJxSjc4TUF4bVhEUlhMMjM3bVVRZDBYS2FFS0JyaGx3dGtZREZTeHZCMnpvTDU2Z2xfelVkSTlpZEFHRXZIdk1TOEhGbU0wTkhfY3BUbmJJR3VIclpadkxCdTBYSGJlSndKVXdxbnJ3SGZLRHpvWlMzYTR3aWFLWDhnXzFQeE11ZjA0YnFRRS1rR21xOVFxRFNuNXlmMHZveFQtUzhGRGxlc2pJTF9qOXh2RUlncjBBd0ZlaFE?oc=5",
+"time": "2026-12-12T23:30:00Z",
+"via": "google-news",
+"tickers": [
+"LYEL"
+],
+"t212": [
+"LYEL"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "Disc Medicine Presents Updated Positive Phase 2 RALLY-MF",
+"url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQc3FpbExjOTlrekVodnlENWNQM3RRNVhOc0NDSG04a05WLU42Z0U5VTVvZWtQd091Skp2NkI0OE5FZS1abkhtVmtRLU1qeGFnejBjOS1YQzAwYmlzcDV4SGdNcHdBRGRibnpKcVRldnJMWTZrZ1JPMjg0YmVmLWRYNXV1TU1Zdnp4Wjl2SmNhQkxvMDZhVldQSDVDbWh5U0ZicC1kTGdtdms5MGg0UV9uUTFEUkFpWVVZbUJqMzE4WlNobFZrRldZa3RwZGI4Vll6RHVUNVM0YWlqOHk1OHlZTU01NnV5SzVxdmVJeTZ4NTY3U1hRemhzdFBSWE5LeTdqZnJhbVB5eFZCTFA0MnpyN1FQcXl2Q01zNktVZGgzZjl3LWU1cUpKT0NZZ0dOdjNMdkdZd0dYNHVGSm5FbXRPOXEzY1FfY0oyczRFTDl3cHNLTmE0SGxITU5PaGtObDMtLXVxMklVblRFejl4?oc=5",
+"time": "2026-12-12T20:15:00Z",
+"via": "google-news",
+"tickers": [
+"IRON"
+],
+"t212": [
+"IRON"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "City Therapeutics Presents Phase 1 Data for CITY-FXI and Nonclinical Data for CITY-TFR2 at ASH",
+"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWWtjSU1adUt4V1NHWEo3ZEtaOFdTMGpFSkluczA4OEIwWjJlc21aM3dXbE1BcnhzYnVSeEppemlkSkZ1YmxoeEE1VEdWWTl1MUZUazNaYlNaR29IQnZublhWZ21vQWMxTmZseTZaMS02aXFPd21tT1E0Ym5XZHZOT0NNOTFxNXpqMGstMkRLZXVqRUhIbm45clB6OGtIcHB1YVlYMUw4SEoxcnF3NlVnVzZrU0U3U3lOajJ0aVhyaUdwUldrcG1VVnZ4bVV4SS05cmM0VjBvOGNSanI0RHVoeHVhaVZoVXJNaC1raEVRU1NQdlRyTDVLdXV3?oc=5",
+"time": "2026-12-12T20:00:00Z",
+"via": "google-news",
+"tickers": [
+"CTY"
+],
+"t212": [
+"CTY"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "Legend Biotech Announces New CARVYKTI\u00ae Data Reinforcing",
+"url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNQnFZT1Q4RlM2Ym5CMjEzWnpEMjZyVUxqeHRSb1RyaWM2SE02Y0JBQzN3bE5YZjYxQy1nRFdmNFRJTHBGMExEMW9VUGEydmR0NnN1dzZTRUpFeEZNYW1tdzdqdS1pQmxzXzJOaEFyTFlKYTFON3ZoMWNaYkxBZklXY3I1V3U4bUZ3VkV5Z0RnUGNBeW9RNEpSZ0h1TllWNUZ4U2F1MDRHM2VjNEhDX2hQYkU1UDUwNUJuTHdPcWEzQTNIQmdHVDRoeTVJalB2STIwS1htYXNaa215TGNGc3NYOWdXc01ub3RVZkEyZ1ZmUlhoSkVfY25CY3dNTzJWMnJRSTJpZlF1cFBpelprc0JGR2l4SV96dGJFeFRkVTJyWThyNG9wal9qYTBrLUczNDJwMlRySzdSb0piNllHZHlLQ0I3OER5MHE0dUE?oc=5",
+"time": "2026-12-12T20:00:00Z",
+"via": "google-news",
+"tickers": [
+"LEGN"
+],
+"t212": [
+"LEGN"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "NASDAQ: AUR Investigation Reminder: Kessler Topaz Meltzer &",
+"url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNV19GYXJRdFZ2OXR6bjNjUFNxbF9rd3hEaUJnVHdsaDhDZFBWQUpNQWxwNVV4M0hSeVRudFlnN2NOdDk0UlN6aEJocUpBaTZBVjdSR2VETDY5d0U5Nk9rOFJSbjdYWWNpMWRpaWU1ell0YXdLV0stdmVaSGJObkJXdzVNdlpEWkxPRERrOTVHYXFYbERwRm1LczF1M0xRbU10UzVSSkJfR2tKbk9lWms3dTJQMEdObGRwZ2swZXlVZmhQQVdZc3MxMDc1ZjNpV2pZNVVpQm4xQy1NZU4yRE1qZTJvaVFsX0tZUjNDU09JdWNVVVVLaUx2ZnhPZml0b0Y4WFdVMHZERVlkeGQtNWI1U0JpOVZkellKX1lZU1h1YndVRjRKa1RNU3kyZ0E?oc=5",
+"time": "2026-12-12T18:00:00Z",
+"via": "google-news",
+"tickers": [
+"AUR"
+],
+"t212": [
+"AUR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "Ingredion Incorporated d\u00e9clare un dividende trimestriel de 0,83 $ par action",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUpwWWY3b3lNQVdSTzJzY1dTb2xiSEdLNml2N2kteHhqRnY3NlJwaVYyWDZtaktVRjY2TU5lVGt3UzQ2VzM2NHE3SFVpVGVEX0hfTFBXUzMwWVhKQ250Z3pOdUozX29Pa2lOMWRESnNTOVAwcjRtck9WUTBRa0daRGhNaUR1b3k0dWpueG1MS29reVNGUi14UEtuSlB4R0NsYzU1YUxBRW53X0R6Q2x6NFlDSzhCQThIZ2I5NEI5aG1MVmxzRDNXTHlhUEZFWlZQUURXNENmNWlDSVktbjd5NDdXMjRLdw?oc=5",
+"time": "2026-12-12T17:41:35Z",
+"via": "google-news",
+"tickers": [
+"INGR"
+],
+"t212": [
+"INGR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "SK hynix Inc. Investor News: If You Have Suffered Losses in",
+"url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPWFFRZngzRTQ2TGlvZ21HbXpDeTkwZEJTSzdvWEJSVnh1R3RzV21xMG9ydXkxOUxBclJoYTNRNk43RUhIRVU5WjBYcnBCVnJ6TUFKT3FjdU9Za1ZkQnpveGljNW42emN4ZmtWVDVhbEFkLVJ0cUxoNEExMDdvUWdyYllHc3RxRHNuSkpWQTRSQ0JTWVdPQmFWV2k3Z2F4QXZRVDFaYlpuWW5YOFhaV2hzUzZIcUVKd2wtVFVRYllWUEN0ZW9qS21kdEhWMUtrZHJ6aW1YMXltVWZjWHA4MHdmWnR4M0YwN2hxN0xWaHBWbzVUbmFzWmx4Ri1aQkl6THY4MXpjcm1ZUnNaMVJnS1ZRaUtwLW92VFRIODVIMDhod1d5c1AxZWYtcWRNSUIxcnNrd1FTV2RBRVRXZW9kb0N0UGtadw?oc=5",
+"time": "2026-12-12T17:40:00Z",
+"via": "google-news",
+"tickers": [
+"SKHY"
+],
+"t212": [
+"SKHY"
+],
+"flags": [],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "prnewswire",
+"title": "Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up",
+"url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-deep-durable-responses-with-darzalex-faspro-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up-302966041.html",
+"time": "2026-12-12T16:00:00Z",
+"tickers": [
+"JNJ"
+],
+"t212": [
+"JNJ"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "NuScale Power Corporation (SMR) Investors: January 11,",
+"url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPNW9UYmowbzczVUlPd3ZhNEdmaVpEN05ZQjluS1drVkx1enhjb2N1NnB1TU5hR0RPSG50enpXYUhIT3VoRFpjQ0V3Sk5RV0QtMHFhY3pJblhmUkNId3R0WjFiSWYyNVN2NURjM1lrMXVwQTdMS2JleHVpeHVkYk1QSnVNaUJoVDBJRUJnSm5TWlh2S0hBSDNPTUpXTExSSE9WQVRhMHZ4eUNKcU9kb29VRnFNTjlFUkZsRzZQSXBiaDFhcWZWQlNVWllwMzd0VHhvOW5tdjhYQ2J4YW5WcnFvOWNJMDktS2hJZmJzMHc4LWVkenlzQVdaNTA5TWdYWWp5eGVEdXJvcXZiRHpPeXNfVlA4LVItZ1hCLUg5d05wVUpwaUFzcC1pSE9NZ0JfWG9NOVl3?oc=5",
+"time": "2026-12-12T15:49:00Z",
+"via": "google-news",
+"tickers": [
+"SMR"
+],
+"t212": [
+"SMR"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "Kura Oncology and Kyowa Kirin Advance Ziftomenib as a Potential Cornerstone of Combination Therapy in AML at ASH 2026",
+"url": "https://www.globenewswire.com/news-release/2026/12/12/3420310/35186/en/kura-oncology-and-kyowa-kirin-advance-ziftomenib-as-a-potential-cornerstone-of-combination-therapy-in-aml-at-ash-2026.html",
+"time": "2026-12-12T15:30:00Z",
+"tickers": [
+"KURA"
+],
+"t212": [
+"KURA"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "Kura Oncology and Kyowa Kirin Advance Ziftomenib as a",
+"url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOZkFHZXk2a0NwRVFRa2I2VXd1bWdIZ0hvSmJTYXhkZURYMmpsOVoxTHpWQlNLdDVCcFc4cW9DSzE3WmRXNEFKRFhjZTVfTmZxT2dfemlyYldZbGF5RGptZE1XczNmNWtoUFVrTkpnSXk4V3VPcEJLN0RpMDQ5WVo3NzI2R0lMa29VWUxRM2c1RmxMRU5KUU43dWFlNFYwUWUycl81WlF0WU1wV1I2RkI4cjBMRFpOUThSTEVPZ1JOanNVbGZPVXpnOGpTTEFrSlpCMk1NdUR3aEF0N1I2TzlUb25aRm90TGlyNkNzZGdNSk9heFo4bVRqcGdoMjJsMml1VUZOY2JZeHhETC1pZEdMTVU5TGRSX2RwU2lxeVhR?oc=5",
+"time": "2026-12-12T15:30:00Z",
+"via": "google-news",
+"tickers": [
+"KURA"
+],
+"t212": [
+"KURA"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "accessnewswire",
+"title": "Moderna Presents Updated Phase 1/2 Data for Investigational Multiplexed T-Cell Engager Therapy, mRNA-2808, at 2026 American Society of Hematology Annual Meeting",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWVRUSDE5bUtQN0dvWmVrdHBsUlAwMHU5MHp1ZTY2aUV2bTZObzRULUhHTjByOXZnTnl6MG1jVTRIWGRpOWNDd3ZMTTR1Z2Z0RWdRTFlIY3JfYnZvN2FTQWdLcWY4dlZIdE5rS2FNN18ydjNxbmpvRWR4WmdPQUM2a1F5WDNtcXFEWWdUX2JtNEZxUGRLb2lFbEpFRXY0QjJwUTVyWWU0Z2xCcUFWTnZTX2dtZlFlSnFsVzdfejl2MTlTZWpDSWZ4N1ZnOG16ZTdad1BaaGlUV3lsNnRuY3haWFBfa1I?oc=5",
+"time": "2026-12-12T15:15:00Z",
+"via": "google-news",
+"tickers": [
+"MRNA"
+],
+"t212": [
+"MRNA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "Beam Therapeutics Reports Updated Data from BEACON Phase 1/2 Trial of Risto-cel in Sickle Cell Disease in an Oral Presentation and Press Program at American Society of Hematology (ASH) Annual Meeting",
+"url": "https://www.globenewswire.com/news-release/2026/12/12/3420309/0/en/beam-therapeutics-reports-updated-data-from-beacon-phase-1-2-trial-of-risto-cel-in-sickle-cell-disease-in-an-oral-presentation-and-press-program-at-american-society-of-hematology-a.html",
+"time": "2026-12-12T15:00:00Z",
+"tickers": [
+"BEAM"
+],
+"t212": [
+"BEAM"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "Beam Therapeutics Reports Updated Data from BEACON Phase",
+"url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOeDNMMDhrc2p3SWpCREdDVzF5cUkxbjRYSlllRG15Z25TTmszYWE3RnZLdFVibG1DVDJRN3l5SmJtaDlldGJnSnNjSFgxR3dhcEtld0pjSWxFaDJyTmo2ZTFNUXB6dkhmajFsa0tlbGFaeFdHV2FQQ1F1UGlnWFJqY29kckNXNG4xaTRBckV1bmt0RG9FZ0JfTk5nZ0hIeFNPTURyaEFnN09DVUlnXy1JSFRmT0xsNHpweF9Fa0ZfVkR5U0hsLXhmZ1RUQjRJYnZmdjNtb1dlOVVFR3l2S0c2T3hHb3piaW5pR2xpc2FKX2w2Q28wc0VnOTJkQVByeEo2UDdsWmY2YU5nbnRJVWVLQ2U1QVpTc2JuYTZ2UlZNc3Z1RGFXdFE3bFBGTG1hNGN3SDdzeWZtcFJXVE1DZWhxY1RBc0N1cnJ0enVLcXd6Q2xpd0dha2MxODBQZjRMaEF0VXJCVWFRbjh5aGJa?oc=5",
+"time": "2026-12-12T15:00:00Z",
+"via": "google-news",
+"tickers": [
+"BEAM"
+],
+"t212": [
+"BEAM"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "INNODATA CLASS ACTION ALERT: Bragar Eagel & Squire, P.C.",
+"url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOLXhUYmRfaWRDMFJfVVNZNUl4eFMtTWpJVFdNai1RWlBPekxxQkFSSUo2X29OTDN5R2hacTN4V3NjbmNJS3lTZExxQm5QYjVUTEh5WVZJN3J6SVlEdlUxT2lEUHlxVEExOEFyTF9NTDhJTVEwTUg2Mno2VjB1QV9vNnNGb2NjM0g2dUllUk5yNHh1NTBDMUxhR2pMdlQxNWsxSks2SGk2NWt2MUNZLWJSNmZMS3RZNU9UOTVJRnB6Uzljb1NzMUtYOTljZ2FlZUh2bXdvZ0JsNDRYXzRtNVlnanNSSk51dGs2blFLQzMtai03aG9xNDBFUmQzb0ExNUhLM0laZVVZY202UTQ3RVpacC01bEZZbmViYi1UVGRNbl9tOVI0S25SOGM1azV1bGVPOG13dmx5cFRDRWh3R2d2V2xWNEJiVkQ1X0xCZmtzMERyRjVoNWdzeWFpY290dTg?oc=5",
+"time": "2026-12-12T14:11:00Z",
+"via": "google-news",
+"tickers": [
+"INOD"
+],
+"t212": [
+"INOD"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "Cogent Biosciences Announces Updated Clinical Results for Bezuclastinib from SUMMIT and APEX Clinical Trials at 2026 ASH Annual Meeting",
+"url": "https://www.globenewswire.com/news-release/2026/12/12/3420302/0/en/cogent-biosciences-announces-updated-clinical-results-for-bezuclastinib-from-summit-and-apex-clinical-trials-at-2026-ash-annual-meeting.html",
+"time": "2026-12-12T14:00:00Z",
+"tickers": [
+"COGT"
+],
+"t212": [
+"COGT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "Cogent Biosciences Announces Updated Clinical Results for",
+"url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNbjFJSTBheklqc0p0c0hCeEcxNEZMNzhzSmpRa19qN29PYXFyUkRpbENlOVFhQkpiNGdzYzlxVWZTRzl6VVkyekVsVWNfS2dmWmV5NEIzVmlTNlJaMUM1d0sxZGp2b2Vlc0pzbVBlRWVDcDlXQTdoR1FMcXZUdWVjU2lYWUY4VGtPUEM3QkVuT2pFR0hNbDlvUHluczl2QUNDMjNnQXdWZ2c4WDZHQ0pCQzgySERyMzJ4XzF1VjdaWmRWUG1rQlFmSmc5NDZyNmQtemwwU0ZjSkZoNGIwQ3NBUXYzc2pOSkhfWVlDQkZ4Wm9wbFNmTVZ6eWxsT0pTTHd4QWs5NXp1MDM4S09TTEVYNVo5bWNpNVhwaUEwX09nSEdfbzZxOUFiemdqVm5Zc1hj?oc=5",
+"time": "2026-12-12T14:00:00Z",
+"via": "google-news",
+"tickers": [
+"COGT"
+],
+"t212": [
+"COGT"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "MEDLINE STOCKHOLDER ALERT: Bragar Eagel & Squire, P.C.",
+"url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNQ2U1QlVQRC1VckZzcHE4ZXZDZFE4bzNlSXBCQVdNLV9rWlRQRFlWZThOZ3NSTzU0NkVyTnp6cGF2UUotMTI1aW5taVVpYnlsLXhaSVVaUkkzREc0MW5Bc0doQmpMdlh1YnpPOXVjUG9uaFdzSUxJb0JYekFmVGZZR3pudE1qR2tjRUhBVi1mRm05OTdwSGV3ZTBtbVBwenhyNVlXNkJ4eGU4V0VjNjhpZEZZR045QzQxdk91Z1VBSDNZX0JobHRfNjVVWEdYWmd3dVNqUVpjYVRlSHNjaXh3emo0ZDhMSGFydjRLNUd4eVdSM2o4MGNLRDZJY29yTGVYeG12MjVxOWF3NWhIb0Nfd25RcjhwTktCdzJPMVJLX1QxV3hpcWRiZkJWWWJOZmdUMjlhb04wT0VMOTdJU2puR0RyOHZsSldNWTRCRWhjNjFHVmR0SVRnLUkzcw?oc=5",
+"time": "2026-12-12T13:56:00Z",
+"via": "google-news",
+"tickers": [
+"MDLN"
+],
+"t212": [
+"MDLN"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "Johnson & Johnson reports unprecedented 89% progression-free survival and 91% overall survival benefit at one year with TALVEY\u00ae\u25bc (talquetamab) plus teclistamab versus standard of care",
+"url": "https://www.globenewswire.com/news-release/2026/12/12/3420299/0/en/johnson-johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-talvey-talquetamab-plus-teclistamab-versus-standard-of-care.html",
+"time": "2026-12-12T13:40:00Z",
+"tickers": [
+"JNJ"
+],
+"t212": [
+"JNJ"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "Johnson & Johnson reports unprecedented 89%",
+"url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQRXNWbVFzZ2laaWF5dVRKTS1vLVZqbjFRT0pHaHRFTzQ1elJQaVAwcGxIdnhoT2RtT3pqOE9Xc0pQbmg2aEs4VHBmN012SVBzTHBoLTN0b1ZJd3RIMDFtbW1qbG5TcEVLeWtNQUZQWEM3eVRUSER6d1RaeGVXU2N2U3lCeDJqdDVFVVJLQkZRWVB3cHB2c1VjemZFR0dQc2RLR0o5c3g0MVBfMkVkbUl2X2t3VlpNWUVFU1hXdU5vdnRpV2tYMjZqNlF4UFlLZ1FwQmlMWk1pcVA0TFJOWjVqTGx4ZlRqV2JEcTJZWnRIc25wT0szRGw5LS0yTWt6aW94YWh1X2QxcENCek9LNG1HSzVEajloTEZCdzA4U1NUaGo1MEZqWlBtc24yUFhlVVBZWWdHLUg0bEIxUldtNmh2MUxna0p5WUNLUjA1eE5rNWtUYnViY0RWWEhITktoMThZamgtUXRn?oc=5",
+"time": "2026-12-12T13:40:00Z",
+"via": "google-news",
+"tickers": [
+"JNJ"
+],
+"t212": [
+"JNJ"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "prnewswire",
+"title": "Johnson & Johnson reports 100% overall response rate with investigational trispecific antibody ramantamig in combination with daratumumab and lenalidomide in newly diagnosed multiple myeloma",
+"url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma-302966037.html",
+"time": "2026-12-12T13:30:00Z",
+"tickers": [
+"JNJ"
+],
+"t212": [
+"JNJ"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "prnewswire",
+"title": "Johnson & Johnson reports unprecedented 89% progression free survival and 91% overall survival benefit at one year with TECVAYLI (teclistamab-cqyv) plus TALVEY (talquetamab-tgvs) versus standard of care",
+"url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-tecvayli-teclistamab-cqyv-plus-talvey-talquetamab-tgvs-versus-standard-of-care-302966038.html",
+"time": "2026-12-12T13:30:00Z",
+"tickers": [
+"JNJ"
+],
+"t212": [
+"JNJ"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "accessnewswire",
+"title": "Ensysce Biosciences Urges Stockholders to Vote \"FOR\" the Reverse Stock Split",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ29keFZPOWJCR2RvVU52QzVfN3k2ekNyWjJrdHBsa3ZpbjlaU1NyNklxLVptbWNPVC1HaWNzVi1QUl9mMDktOFdjc052WXBMZzZkbkFsNHIwV0h1NG1OTVBlMUowUzZ3SnVieXRRLVdLcHZVbl92RXU1YlhPZ0VMZlF2RnpzNy1IemtrTS1QcmhOWjlRMUVsWi1xVTRRSU5BTUZOWjVuU0ZSQmN3NlY1d0czM1hLRkowMHlVcFhZRmdFWWxmanFsUWY4VGNEVUVBTnZjT3JBaW5kZ1RBSVZwUDIzTQ?oc=5",
+"time": "2026-12-12T13:00:00Z",
+"via": "google-news",
+"tickers": [
+"ENSC"
+],
+"t212": [
+"ENSC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "TRILLER DEADLINE: ROSEN, LEADING INVESTOR COUNSEL,",
+"url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNTEo3aDdtelpLMnMyODZaREJPTWdXLWFxYm5kUXJKY3YzUDQ0cHpSSjFHWGo3ZVk2UUdwN2xRS2xvM0x6WnpJdExCZ1VxNVhiMkJjbkNYRHpXOVBFRmVaZ1I4UUZELWNlaUhfcmNJX2hXWnk5SnJSUlc3TXltZS0zamVDOE00SENVZWJPNlllMVlPLXkteFJUUmVSM01sZTZXOFJDRFlUUmJSLWJZaGNfTS1ydFhYN0Y1LVZGVUYzU3hmbGhqNnhWQlh1Q1hzT3FpbG0xMmpEdGFVTldEU2c2X1BITllyY3hSWEpUVzU1QXlLblJxYWJYOUoyQ3VCQ255c1h6Um5sb1lRMllWU1ktNkFxQnBONlRoRFhwb0UtcEl2QjVwUk9ac0pXUmVlRURTVzZmY05vSjhIdGYwR0RKb3NtbGRfMjZob1lNNUpOZ2o2RmJtWF81WTZIMUFFelpWd01ESA?oc=5",
+"time": "2026-12-12T12:25:00Z",
+"via": "google-news",
+"tickers": [
+"ILLR"
+],
+"t212": [
+"ILLR"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "globenewswire",
+"title": "Freedom Finance Europe Operates as Usual, Freedom Holding Corp. CEO Says",
+"url": "https://www.globenewswire.com/news-release/2026/12/12/3420296/0/en/freedom-finance-europe-operates-as-usual-freedom-holding-corp-ceo-says.html",
+"time": "2026-12-12T11:36:00Z",
+"tickers": [
+"FRHC"
+],
+"t212": [
+"FRHC"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+},
+{
+"source": "accessnewswire",
+"title": "EVEREST GROUP DEADLINE: ROSEN, TRUSTED INVESTOR COUNSEL, Encourages Everest Group, Ltd. Investors to Secure Counsel Before Important Deadline in Securities Class Action - EG",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUkVkRmxhYU10bWJ0RW8zbEw3dmJlNEFlb3pnNHVaR2dnNzA0YWpHOEw5WTZSZk5FNUx2NzRZYl9TV1RYSHAtRWN5QXp5QmFoRnBmMmUtT0kxb2x3R1VfeDg3Y0Zna1lIMXU5WGNqMDkwU1NhYVhBbVRtcDMyVjV6MER3R2dWeXgtODNxek1SVnBET2VEV1ptM1pkMGRoTUVkRV9FMWt1WGplTUJBWkJfY1pkeXBSc3cxVTlPU2dEYmlUR01fZF9lRHJ0Z1VIemNkUDBTcjNnY0ZWMGV0dmlfT3N6ZWg?oc=5",
+"time": "2026-12-12T08:15:00Z",
+"via": "google-news",
+"tickers": [
+"EG"
+],
+"t212": [
+"EG"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-13T06:37:01Z"
+},
+{
+"source": "globenewswire",
+"title": "nasdaq:fwdi - GlobeNewswire",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zZzctQUVCbDhOc2ZxZmR5S1dZbjduamdvWWd1dkV2THF0V2Rzc2FXSzdlZjh4U3RPamhmMWxsaFlsNjQ3ZkxfVzdFSkVyRUVUMTJGRGJDQ1cxREVDV0tiV2lJWVBFZw?oc=5",
+"time": "2026-12-12T05:51:53Z",
+"via": "google-news",
+"tickers": [
+"NDAQ"
+],
+"t212": [
+"NDAQ"
+],
+"flags": [],
+"first_seen": "2026-12-12T16:34:23Z"
+}
+]
+}
