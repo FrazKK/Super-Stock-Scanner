@@ -173,18 +173,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-17T15:01+00:00",
-   "text": "Day trade buy order: 41 AS at about $31.93. Broke above its opening-range high ($31.69) at $31.93. In play: 0.6x normal volume, normally moves 4% a day. Stop $30.34. Claude: catalyst (strength 4/5): Q3 2026 revenue rose about 23% and diluted EPS about 64% year on year, the EPS beat was 15c, guidance was raised, and a $1bn buyback (about 5% of market cap) wa"
-  },
-  {
-   "time": "2026-11-17T15:01+00:00",
-   "text": "Bought 41 AS at 31.98 (cost \u00a3994)."
-  },
-  {
-   "time": "2026-11-17T20:05+00:00",
-   "text": "AS: stop-loss order filled, P&L -\u00a353."
-  },
-  {
    "time": "2026-11-17T20:50+00:00",
    "text": "Day trading finished: 1 trade(s), total -\u00a353."
   },
@@ -491,6 +479,18 @@
   {
    "time": "2026-12-14T15:17+00:00",
    "text": "Added IMMR to today's list at 10:17 New York: 0.5x a normal day's volume in the last 30 min; news: to be read: 8-K IMMERSION CORP: 2.02 results, 8.01 other events"
+  },
+  {
+   "time": "2026-12-14T15:34+00:00",
+   "text": "Added MSAI to today's list at 10:33 New York: 1.3x a normal day's volume in the last 30 min; news: MultiSensor AI Board Authorizes $1 Million Share Repurchase Program"
+  },
+  {
+   "time": "2026-12-14T15:34+00:00",
+   "text": "Added QUIK to today's list at 10:33 New York: 0.8x a normal day's volume in the last 30 min; news: to be read: 8-K QUICKLOGIC Corp: 1.01 material agreement"
+  },
+  {
+   "time": "2026-12-14T15:34+00:00",
+   "text": "QUIK: Claude: no catalyst (strength 2/5): The official release announces a mid-six-figure follow-on IP contract, which is firm but far too small relative to a roughly $194m market cap to be a material p"
   }
  ],
  "done": {},
@@ -507,7 +507,7 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-14T15:31:52+00:00",
+ "updated": "2026-12-14T15:42:05+00:00",
  "day": {
   "date": "2026-12-14",
   "buys": 0,
@@ -516,8 +516,16 @@
   "finished": false,
   "list": [
    "ORKA",
-   "IMMR"
+   "IMMR",
+   "MSAI",
+   "QUIK"
   ],
-  "watch_sent": true
+  "watch_sent": true,
+  "claude": {
+   "QUIK": {
+    "ok": false,
+    "reason": "Claude: no catalyst (strength 2/5): The official release announces a mid-six-figure follow-on IP contract, which is firm but far too small relative to a roughly $194m market cap to be a material p"
+   }
+  }
  }
 }
