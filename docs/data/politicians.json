@@ -4,9 +4,17 @@
   "20035143",
   "20035553",
   "20035780",
-  "20036864"
+  "20036864",
+  "20037991"
  ],
  "buys": [
+  {
+   "who": "Nancy Pelosi",
+   "filed": "2026-12-11",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+   "unreadable": true,
+   "doc": "20037991"
+  },
   {
    "who": "Terri Sewell",
    "filed": "2026-11-18",
@@ -29,5 +37,5 @@
    "doc": "20035553"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-15"
 }
