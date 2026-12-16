@@ -535,18 +535,18 @@
  "done": {},
  "account": {
   "currency": "GBP",
-  "value": 4807.77,
-  "cash": 4807.77,
+  "value": 4793.65,
+  "cash": 3851.65,
   "realised": -168.48,
-  "unrealised": 0.0,
-  "time": "2026-12-15T20:50+00:00"
+  "unrealised": -12.69,
+  "time": "2026-12-16T20:38+00:00"
  },
  "rules": {
   "trade_gbp": 1000.0,
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-16T20:38:28+00:00",
+ "updated": "2026-12-16T20:38:31+00:00",
  "day": {
   "date": "2026-12-16",
   "buys": 1,
