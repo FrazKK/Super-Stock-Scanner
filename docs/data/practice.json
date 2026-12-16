@@ -173,22 +173,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-18T15:01+00:00",
-   "text": "Added CLRO to today's list at 10:01 New York: 1.3x a normal day's volume in the last 30 min; news: to be read: 8-K CLEARONE INC: 1.01 material agreement, 3.02 unregistered share s"
-  },
-  {
-   "time": "2026-11-18T15:01+00:00",
-   "text": "Watch list sent: CLRO, HIHO, TGT"
-  },
-  {
-   "time": "2026-11-18T15:03+00:00",
-   "text": "TGT: Claude: catalyst (strength 3/5): Q3 comparable sales rose 5.6% on 5.0% traffic growth, the strongest in years, and full-year sales guidance was raised about a point, but the $0.50 EPS boost fro"
-  },
-  {
-   "time": "2026-11-18T15:18+00:00",
-   "text": "Added BRBR to today's list at 10:17 New York: 0.4x a normal day's volume in the last 30 min; news: to be read: 8-K BELLRING BRANDS, INC.: 2.02 results, 7.01 Reg FD release"
-  },
-  {
    "time": "2026-11-18T20:51+00:00",
    "text": "Day trading finished: 0 trade(s), total +\u00a30."
   },
@@ -491,6 +475,22 @@
   {
    "time": "2026-12-15T20:50+00:00",
    "text": "Day trading finished: 0 trade(s), total +\u00a30."
+  },
+  {
+   "time": "2026-12-16T15:01+00:00",
+   "text": "Added JBL to today's list at 10:01 New York: 0.6x a normal day's volume in the last 30 min; news: to be read: 8-K JABIL INC: 2.02 results"
+  },
+  {
+   "time": "2026-12-16T15:01+00:00",
+   "text": "Added WOR to today's list at 10:01 New York: 0.6x a normal day's volume in the last 30 min; news: to be read: 8-K WORTHINGTON ENTERPRISES, INC.: 2.02 results, 8.01 other events"
+  },
+  {
+   "time": "2026-12-16T15:01+00:00",
+   "text": "Added IMMR to today's list at 10:01 New York: 1.1x a normal day's volume in the last 30 min; news: to be read: Immersion Corporation Reports Second Quarter of Fiscal 2027 Results "
+  },
+  {
+   "time": "2026-12-16T15:01+00:00",
+   "text": "Watch list sent: IMMR, JBL, WOR"
   }
  ],
  "done": {},
@@ -507,15 +507,17 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-15T20:50:33+00:00",
+ "updated": "2026-12-16T15:01:45+00:00",
  "day": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "buys": 0,
   "sold": {},
   "skip": {},
-  "finished": true,
+  "finished": false,
   "list": [
-   "NET"
+   "JBL",
+   "WOR",
+   "IMMR"
   ],
   "watch_sent": true
  }
