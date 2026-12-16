@@ -1,45 +1,6 @@
 {
  "started": "2026-10-31",
- "open": [
-  {
-   "id": "america-WOR-2026-12-16-1",
-   "status": "open",
-   "ticker": "WOR",
-   "t212": "WOR_US_EQ",
-   "name": "Worthington Enterprises, Inc.",
-   "market": "america",
-   "exchange": "NYSE",
-   "ysym": "WOR",
-   "source": "daytrade",
-   "methods": [
-    {
-     "method": "daytrade"
-    }
-   ],
-   "bought": "2026-12-16",
-   "bought_at": "2026-12-16T15:05+00:00",
-   "ref_price": 64.12000274658203,
-   "qty": 19.0,
-   "why": "Broke above its opening-range high ($63.81) at $64.12. In play: 0.6x normal volume, normally moves 3% a day. Stop $60.91. Claude: catalyst (strength 4/5): Official Q2 FY27 results beat consensus by about $0.19 adjusted EPS, with 16% sales growth (10% organic), 33% adjusted EBITDA growth and raised cash returns, an",
-   "initial_stop": 60.914002609252925,
-   "risk": 3.206000137329106,
-   "high": 65.41,
-   "high_time": "2026-12-16T15:44:17.927322+00:00",
-   "order_id": 59600677193,
-   "entry_t212": 64.14,
-   "unit": 1.0,
-   "entry_local": 64.14,
-   "cost_gbp": 954.69,
-   "stop_local": 60.933,
-   "price_t212": 63.24,
-   "value_gbp": 941.76,
-   "pl_gbp": -12.93,
-   "stop_order_id": 59600677200,
-   "stop_t212": 60.93,
-   "stop_breached": false,
-   "last_check": "$63.24 (-1.4%), high $65.41, stop $60.93"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "ticker": "PLBY",
@@ -208,17 +169,30 @@
    "reason": "Stop-loss order filled",
    "bought_at": "2026-11-17T15:01+00:00",
    "sold_at": "2026-11-17T20:05+00:00"
+  },
+  {
+   "ticker": "WOR",
+   "name": "Worthington Enterprises, Inc.",
+   "market": "america",
+   "source": "daytrade",
+   "methods": [
+    "daytrade"
+   ],
+   "bought": "2026-12-16",
+   "sold": "2026-12-16",
+   "days": 0,
+   "entry": 64.14,
+   "exit": 63.41,
+   "cost_gbp": 954.69,
+   "proceeds_gbp": 944.27,
+   "pl_gbp": -10.420000000000073,
+   "pl_pct": -0.010914537703338332,
+   "reason": "End of day: sold 10 minutes before the close.",
+   "bought_at": "2026-12-16T15:05+00:00",
+   "sold_at": "2026-12-16T20:51+00:00"
   }
  ],
  "log": [
-  {
-   "time": "2026-11-19T20:51+00:00",
-   "text": "Day trading finished: 0 trade(s), total +\u00a30."
-  },
-  {
-   "time": "2026-11-20T15:01+00:00",
-   "text": "Added BSP to today's list at 10:01 New York: 0.5x a normal day's volume in the last 30 min; news: to be read: Bending Spoons SpA reports results for the quarter ended September 3"
-  },
   {
    "time": "2026-11-20T15:01+00:00",
    "text": "Watch list sent: BSP"
@@ -530,29 +504,39 @@
   {
    "time": "2026-12-16T15:05+00:00",
    "text": "Bought 19 WOR at 64.14 (cost \u00a3955)."
+  },
+  {
+   "time": "2026-12-16T20:51+00:00",
+   "text": "Sold WOR (about -\u00a310). End of day: sold 10 minutes before the close."
+  },
+  {
+   "time": "2026-12-16T20:51+00:00",
+   "text": "Day trading finished: 1 trade(s), total -\u00a310."
   }
  ],
  "done": {},
  "account": {
   "currency": "GBP",
-  "value": 4793.65,
-  "cash": 3851.65,
-  "realised": -168.48,
-  "unrealised": -12.69,
-  "time": "2026-12-16T20:38+00:00"
+  "value": 4792.87,
+  "cash": 4792.87,
+  "realised": -180.54,
+  "unrealised": 0.0,
+  "time": "2026-12-16T20:51+00:00"
  },
  "rules": {
   "trade_gbp": 1000.0,
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-16T20:49:06+00:00",
+ "updated": "2026-12-16T20:51:14+00:00",
  "day": {
   "date": "2026-12-16",
   "buys": 1,
-  "sold": {},
+  "sold": {
+   "WOR": "2026-12-16T20:51:08.135461+00:00"
+  },
   "skip": {},
-  "finished": false,
+  "finished": true,
   "list": [
    "XENE"
   ],
