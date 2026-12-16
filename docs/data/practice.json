@@ -31,13 +31,13 @@
    "entry_local": 64.14,
    "cost_gbp": 954.69,
    "stop_local": 60.933,
-   "price_t212": 64.2,
-   "value_gbp": 956.9,
-   "pl_gbp": 2.21,
+   "price_t212": 63.38,
+   "value_gbp": 944.84,
+   "pl_gbp": -9.85,
    "stop_order_id": 59600677200,
    "stop_t212": 60.93,
    "stop_breached": false,
-   "last_check": "$64.20 (+0.1%), high $65.41, stop $60.93"
+   "last_check": "$63.38 (-1.2%), high $65.41, stop $60.93"
   }
  ],
  "closed": [
@@ -546,7 +546,7 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-16T15:56:23+00:00",
+ "updated": "2026-12-16T16:06:28+00:00",
  "day": {
   "date": "2026-12-16",
   "buys": 1,
