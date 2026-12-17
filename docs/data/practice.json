@@ -528,19 +528,14 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-17T20:38:53+00:00",
+ "updated": "2026-12-17T20:39:23+00:00",
  "day": {
   "date": "2026-12-17",
   "buys": 0,
   "sold": {},
   "skip": {},
   "finished": false,
-  "list": [
-   "OCC",
-   "IA",
-   "KMX",
-   "WOLF"
-  ],
+  "list": [],
   "watch_sent": true,
   "claude": {
    "IA": {
