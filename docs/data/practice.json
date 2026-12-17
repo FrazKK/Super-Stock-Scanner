@@ -194,14 +194,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-23T15:34+00:00",
-   "text": "Added DWTX to today's list at 10:34 New York: 1.5x a normal day's volume in the last 30 min; news: Dogwood Therapeutics Announces Halneuron\u00ae Meets Primary Endpoint with Statistica"
-  },
-  {
-   "time": "2026-11-23T15:34+00:00",
-   "text": "Added BNAI to today's list at 10:34 New York: 7.5x a normal day's volume in the last 30 min; news: to be read: Brand Engagement Network Reports Third Quarter 2026 Results"
-  },
-  {
    "time": "2026-11-23T20:51+00:00",
    "text": "Day trading finished: 0 trade(s), total +\u00a30."
   },
@@ -512,6 +504,14 @@
   {
    "time": "2026-12-17T15:04+00:00",
    "text": "IA: Claude: catalyst (strength 3/5): (reply cut short)"
+  },
+  {
+   "time": "2026-12-17T15:18+00:00",
+   "text": "Added WOLF to today's list at 10:18 New York: 0.4x a normal day's volume in the last 30 min; news: to be read: 8-K WOLFSPEED, INC.: 1.01 material agreement, 3.02 unregistered shar"
+  },
+  {
+   "time": "2026-12-17T15:20+00:00",
+   "text": "KMX: Claude: no catalyst (strength 2/5): (reply cut short)"
   }
  ],
  "done": {},
@@ -528,7 +528,7 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-17T15:12:04+00:00",
+ "updated": "2026-12-17T15:22:18+00:00",
  "day": {
   "date": "2026-12-17",
   "buys": 0,
@@ -538,13 +538,18 @@
   "list": [
    "OCC",
    "IA",
-   "KMX"
+   "KMX",
+   "WOLF"
   ],
   "watch_sent": true,
   "claude": {
    "IA": {
     "ok": false,
     "reason": "Claude: catalyst (strength 3/5): (reply cut short)"
+   },
+   "KMX": {
+    "ok": false,
+    "reason": "Claude: no catalyst (strength 2/5): (reply cut short)"
    }
   }
  }
