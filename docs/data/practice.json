@@ -194,22 +194,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-20T15:01+00:00",
-   "text": "Watch list sent: BSP"
-  },
-  {
-   "time": "2026-11-20T15:17+00:00",
-   "text": "Added GLOB to today's list at 10:17 New York: 0.4x a normal day's volume in the last 30 min; news: to be read: Globant Reports 2026 Third Quarter Financial Results Globant (NYSE: "
-  },
-  {
-   "time": "2026-11-20T20:50+00:00",
-   "text": "Day trading finished: 0 trade(s), total +\u00a30."
-  },
-  {
-   "time": "2026-11-23T15:01+00:00",
-   "text": "Added KYMR to today's list at 10:01 New York: 1.1x a normal day's volume in the last 30 min; news: Kymera Therapeutics Announces Positive Results from BROADEN2 Phase 2b Clinical T"
-  },
-  {
    "time": "2026-11-23T15:01+00:00",
    "text": "Watch list sent: KYMR"
   },
@@ -512,6 +496,22 @@
   {
    "time": "2026-12-16T20:51+00:00",
    "text": "Day trading finished: 1 trade(s), total -\u00a310."
+  },
+  {
+   "time": "2026-12-17T15:01+00:00",
+   "text": "Added OCC to today's list at 10:01 New York: 4.1x a normal day's volume in the last 30 min; news: to be read: OPTICAL CABLE CORPORATION REPORTS FOURTH QUARTER AND FISCAL YEAR 202"
+  },
+  {
+   "time": "2026-12-17T15:01+00:00",
+   "text": "Added IA to today's list at 10:01 New York: 0.7x a normal day's volume in the last 30 min; news: to be read: 8-K INNOVATIVE SOLUTIONS & SUPPORT INC: 2.02 results"
+  },
+  {
+   "time": "2026-12-17T15:01+00:00",
+   "text": "Added KMX to today's list at 10:01 New York: 0.5x a normal day's volume in the last 30 min; news: to be read: 8-K CARMAX INC: 2.02 results"
+  },
+  {
+   "time": "2026-12-17T15:01+00:00",
+   "text": "Watch list sent: OCC, IA, KMX"
   }
  ],
  "done": {},
@@ -528,31 +528,18 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-16T20:51:14+00:00",
+ "updated": "2026-12-17T15:01:53+00:00",
  "day": {
-  "date": "2026-12-16",
-  "buys": 1,
-  "sold": {
-   "WOR": "2026-12-16T20:51:08.135461+00:00"
-  },
+  "date": "2026-12-17",
+  "buys": 0,
+  "sold": {},
   "skip": {},
-  "finished": true,
+  "finished": false,
   "list": [
-   "XENE"
+   "OCC",
+   "IA",
+   "KMX"
   ],
-  "watch_sent": true,
-  "claude": {
-   "IMMR": {
-    "ok": false,
-    "reason": "Claude: no catalyst (strength 2/5): (reply cut short)"
-   },
-   "WOR": {
-    "ok": true,
-    "reason": "Claude: catalyst (strength 4/5): Official Q2 FY27 results beat consensus by about $0.19 adjusted EPS, with 16% sales growth (10% organic), 33% adjusted EBITDA growth and raised cash returns, an"
-   }
-  },
-  "bought_list": [
-   "WOR"
-  ]
+  "watch_sent": true
  }
 }
