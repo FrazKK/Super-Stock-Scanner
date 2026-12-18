@@ -194,10 +194,6 @@
  ],
  "log": [
   {
-   "time": "2026-11-25T15:01+00:00",
-   "text": "Watch list sent: none"
-  },
-  {
    "time": "2026-11-25T15:17+00:00",
    "text": "Added BNAI to today's list at 10:17 New York: 0.8x a normal day's volume in the last 30 min; news: to be read: 8-K Brand Engagement Network Inc.: 1.01 material agreement, 3.02 unr"
   },
@@ -512,6 +508,10 @@
   {
    "time": "2026-12-18T15:21+00:00",
    "text": "CCL: Claude: catalyst (strength 3/5): Official Q4 release beat September guidance by about 20% on adjusted EPS, with record full-year revenue, yields and a 33% dividend raise, but at a roughly $40B "
+  },
+  {
+   "time": "2026-12-18T15:24+00:00",
+   "text": "ARQQ: Claude: no catalyst (strength 1/5): FY2026 revenue of $990,000 was already flagged in the 8 October preliminary range, so the results are in line with known figures, tiny against a $313m market ca"
   }
  ],
  "done": {},
@@ -528,7 +528,7 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-18T15:21:59+00:00",
+ "updated": "2026-12-18T15:32:06+00:00",
  "day": {
   "date": "2026-12-18",
   "buys": 0,
@@ -548,6 +548,10 @@
    "CCL": {
     "ok": false,
     "reason": "Claude: catalyst (strength 3/5): Official Q4 release beat September guidance by about 20% on adjusted EPS, with record full-year revenue, yields and a 33% dividend raise, but at a roughly $40B "
+   },
+   "ARQQ": {
+    "ok": false,
+    "reason": "Claude: no catalyst (strength 1/5): FY2026 revenue of $990,000 was already flagged in the 8 October preliminary range, so the results are in line with known figures, tiny against a $313m market ca"
    }
   }
  }
