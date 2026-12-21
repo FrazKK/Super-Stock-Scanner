@@ -1632,35 +1632,363 @@
    ]
   },
   "uk": {
-   "date": "2026-12-18",
-   "time": "Fri 18 Dec 08:45",
+   "date": "2026-12-21",
+   "time": "Mon 21 Dec 08:45",
    "picks": [],
    "quiet": [
+    {
+     "ticker": "STAF",
+     "name": "Staffline Group plc",
+     "exchange": "LSE",
+     "ysym": "STAF.L",
+     "market": "uk",
+     "price": 41.0,
+     "low": 38.969,
+     "currency": "GBX",
+     "change": 0.05128205128205128,
+     "vol_x": 1.98,
+     "vol_basis": "first30",
+     "vol_day_x": 1.98,
+     "buy_pct30": null,
+     "buy_pct": null,
+     "rvol_time": 0.5519753723409782,
+     "value": 57297.09,
+     "mcap": 44859800.0,
+     "sector": "Commercial Services",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": true,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:STAF&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Director/PDMR Shareholding",
+       "date": "2026-12-18",
+       "url": "https://www.investegate.co.uk/announcement/rns/staffline-group--staf/director-pdmr-shareholding/9934177",
+       "source": "RNS",
+       "official": true,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": false,
+     "sellers": false
+    },
+    {
+     "ticker": "OMU",
+     "name": "Old Mutual Ltd.",
+     "exchange": "LSE",
+     "ysym": "OMU.L",
+     "market": "uk",
+     "price": 68.0,
+     "low": 66.56,
+     "currency": "GBX",
+     "change": 0.014925373134328356,
+     "vol_x": 1.23,
+     "vol_basis": "first30",
+     "vol_day_x": 1.23,
+     "buy_pct30": 0.0,
+     "buy_pct": 0.0,
+     "rvol_time": 14.509497768529458,
+     "value": 163001.44,
+     "mcap": 2952043635.87169,
+     "sector": "Finance",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": false,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:OMU&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Old Mutual Rewards informs members of third-party data security incident - Novus Press Bulletin",
+       "date": "2026-12-21",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT1VGZjVWaHp0ZWkwMUlJM09qVE12WmdWNExNbWZOS29DNTJmbThtb096b2pIR1BGVHl3ZHEzQVk1aHktSHp3UU1KaVJDT1g2ai1DRFp4djBpREdlNjdZNmZBazJ0dnF3ajJjZGdidDRtbHNtSVdQeVp5MFp6VEE1ZE5raGFEWDNMRmxTUEk5RWpWVFU1TlpZcnVRQUw2OEZsT2JVQmpNeFlwekYwUTZF?oc=5",
+       "source": "Novus Press Bulletin",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Old Mutual Donates Free Annual Life Insurance To School Teachers - DailyGuide Network",
+       "date": "2026-12-17",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXBaLVlBNTdfVWpQdDd6MUR3R3lzQ1JhTWhBbUZlMVNmdUd1QW5YTThvUzB4QnptWnZ6amFFRzNiYnlMSnRuTUxsb0ZwWGduTmxYWXpDWVJYcDdhS0dHdGdvanJjWTQ3VVo3Z2h3aDRRWTE4TVpZY19sSDdmMElsMkw3dUtoX0I3U3RrOUxSY01YUDJvUGZYRVJUQQ?oc=5",
+       "source": "DailyGuide Network",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Old Mutual - DailyGuide Network",
+       "date": "2026-12-17",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0phOHY4a29xa2IwX0pfbzZSV2J5Z3dYUl9wZmVWN3dxTGk0SkljazlRa05xbFpYSWFnemx4RUM0WURMZEZERDFxdjNLbTN5bGpHS09YV19QNnZhNGNGOEVnN1VIZmZGek1yUC1lOGQ3bEQzRER6X3NoSGRtblByRk1penAxSUxpZklTTnhJQUNIc2RXdDBHYkZpNU80eG9rQmpGb3BVWXB4ZUtX?oc=5",
+       "source": "DailyGuide Network",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": false,
+     "sellers": true
+    },
+    {
+     "ticker": "KLSO",
+     "name": "Kelso Group Holdings PLC",
+     "exchange": "LSE",
+     "ysym": "KLSO.L",
+     "market": "uk",
+     "price": 4.04,
+     "low": 3.8,
+     "currency": "GBX",
+     "change": 0.010000000000000009,
+     "vol_x": 1.12,
+     "vol_basis": "first30",
+     "vol_day_x": 1.12,
+     "buy_pct30": null,
+     "buy_pct": null,
+     "rvol_time": 2.5782325656680105,
+     "value": 40792.4456,
+     "mcap": 21853679.0,
+     "sector": "Commercial Services",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": false,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:KLSO&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Kelso resident lost nearly $48K in alleged FBI impersonation scam, authorities say - Longview Daily News",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb3VaX0lNV3JsVUxDcVBMRUZibzhSQi1hS1k1aXRVMU9QdjNNYnNtbTJlVGlZb1YxdDlwcE9uRmJoaHdnUzBmUENOQmNHUEJhZDJkOU9uSkxPalVPN2ozZ1dTdDF1OWVHcXpDM1B5SlJfR09JOGMwMEU0U2QyUnpRclduZ0YzRjlKYlFDdHpobXY4QUE?oc=5",
+       "source": "Longview Daily News",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Kelso resident lost nearly $48K in alleged FBI impersonation scam, authorities say - ncwlife.com",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaHRRQWN6b1JBZ1J0MHpiQmRJUHJ1a3RpSno1MlYyQUdNNjVJdUFpUEhCb0U4bzBPT05NX1lfYkt4MFlLSEdqODFtTGE1YW9LRUVNN2M5UGdBZ0pnY1VFN0RaTkhQU1pGakdTUExkTHp2UFVLVW5YNVpXdXBBUGtveEZNeGJlaFdLOTczU20zejdxSHJSNlJma3ZXQzRCS2wxbTNReVVxYS0taV80SnI0WGpnXzkzWWdjME40X0lfdG5NM3JfQm0yRkc5aU1UNXhBR0xpZWxMcHR2cEowcGdhYTNyelVtRkkycTFJYUYzZHZRM1JnMmtmRXQzY0dzQQ?oc=5",
+       "source": "ncwlife.com",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Kelso vs Heritage JV Baseball - Mar 22, 2027 - Sports Illustrated",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTml0eV9JZV9CSXE1RXlsRlN4cGlWNEJEM0xfQ1Jkd2pmaTBMYWJGbEt6eE1JSS05dE5xSFBWTnh6Y0g3MGFnUjh5RU5uUWtvckw2QlRlU3hZNjJ1OE83YXJCZnlZTW1DNmk0UG1pNEJqei1lRTAtVGdiMlFqaFFNVzdKY0FBVkN1Mkx0MnRvZWN0QQ?oc=5",
+       "source": "Sports Illustrated",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Kelso boys swimming takes five events at home meet - Longview Daily News",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd3YzWFBrOEJuZG9XUWdNdDN0QUM5a2FKcGFYazlyUGNOdGpCaWZWVkdzX1FaVWdDdDNpZklNeHJ5UTB4MWFSTTh6SWs1VkF6czhVRk9wTE0zZE5fbnNGbDROUXpjN0ZpODF5bV9sYW5XYmx2QmJoUXB2V2dLaUVyYmxsb2tMZ1RBVk5iNA?oc=5",
+       "source": "Longview Daily News",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Kelso resident lost nearly $48K in alleged FBI impersonation scam, authorities say - Omak-Okanogan County Chronicle",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZmhxcmRxUFRzTG16elBXNURKRlM1Q1FVc3VfMHFIVy1mcEs2dElDRzdRcE1ZUzBabkFlY3d0Y2V0MEZGSUo1YVBGVFBuVUtLNGZfelFyUjc1TEoyd3FDM1VsUWlyNEwtbHJEWktTRWd4RTJFaEk0aUEtZGkyY0xkQWNDcTVUOUFWV0dLalpPaUdESlRwbVVQNGhvR0U2QlBOdHFTSnVBSHE4OHVsaXdLZjM1VktvZG80MjBxWVZ2NFJkSTJ5d1k0QVZ6eEFtNEdBQ29iYnFUeXFwQV9aZ3k2YkRQMFhaRkpxWm9DeU1haEV6TjBXUzN6VDVRYnBiMm5Y?oc=5",
+       "source": "Omak-Okanogan County Chronicle",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Kelso vs Woodland JV Girls Basketball - Jan 7, 2027 - Sports Illustrated",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFgtNUlKRDdYVXBhUWdMQUliNUdkVTBtaUJpWDRVbjdINzJpeFY5MFlOMTkwRU5LaXRiZW12MUY5bGtsTXlWWHBaWFd4Y3dYOXVHRnY0X1MyNnp0Nm1zOUtpc3VLQ0FUNXBvYThGT0ppSTlCRy1QaGtfa2xsSHI0X3JzTHN5a0ZqRUJjV1lDb1R6dlVlMkt4YlEzY3g?oc=5",
+       "source": "Sports Illustrated",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Kelso vs Heritage Girls Basketball - Feb 5, 2027 - Sports Illustrated",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU1FXd0d2eWtZUmZrR0VneF94ZDQtR2dYMGZCNVdKWVpXOG5LSVh0M0ZlZGV4TFR4dWRnMFNHSVpZSTRfLVFIV1F1YXo5SFd1cTFCRXZ5XzZhUTlvR0pvQllndC1jcnkzZXdIU2lzdjlHQmVPOU9zZFhnT1NZcUxNWTdnV2toaS00aW1RNVI2RnFRa3RnRjRsWTlIREg?oc=5",
+       "source": "Sports Illustrated",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Kelso Varsity Baseball @ Heritage - MaxPreps",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLXdIN0trZTd4elhhbVBXVFlUcHk3QkJfR0lOVTBRcm94NFZUV1hJUjNlXzA0OXo3bDFzLVN6bzBYVkowRzhoVHRhcWpBLXJ6SkttZzltNHJWcUFhNjhZVW5rOEctWERwS3llOHcxRV9neW5zUXlLdGwzR0RWTGkzM1ZLdkdIUFpsR1BFNUVLN01qdDNZd3o4X3pQWTBqLU1fT0hETXh6UUpOY0JWTUE2NUpva2FFMU1jeUw0?oc=5",
+       "source": "MaxPreps",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Kelso rugby players bare all to raise \u00a31,500 for prostate cancer charity - The Southern Reporter",
+       "date": "2026-12-19",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2lobU1OYk8tOGR0cVZOa2l5VEFiTklPdHZsdUl2WVlNRnZhZ3Nta0JOVlh2aWo3WnJ3RHdvakFDcDJSTkRPUlJsSENRSDBDZ2lzWEFjeXNTdTBHb0hVZ2QtTzRpNVc1RVIyVHRrRWpNeUVOWXlhNDRIVEpwbWpLN0NpV1JLMzhPempCN1FRaU00ZnU3bnAwZWdqb0FlQ0NpVzd0SXBmbW5UeGhrdjU2QW82V3BUTkhtZEVMbmdqUmM?oc=5",
+       "source": "The Southern Reporter",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Donna Dates a Kelso (2002) - IMDb",
+       "date": "2026-12-19",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeFV1NVBYNnA1b01XdnlkUVZ5cFpUV1NlRGxaSk15UjJkandiS0NGWVNLVmFzSTB2RE1aa3BrRVotMHdpV3FfM0tnT3NlVHE2QTFZdnpTLUVuaVI0VWx3RkxBTnRMTGRYYjdxNE1Fbk1VQ0J2VWJudWE2UDM0ZEpOZXFfU1VTOGc?oc=5",
+       "source": "IMDb",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": false,
+     "sellers": false
+    },
+    {
+     "ticker": "TRT",
+     "name": "Transense Technologies PLC",
+     "exchange": "LSE",
+     "ysym": "TRT.L",
+     "market": "uk",
+     "price": 66.0,
+     "low": 65.1,
+     "currency": "GBX",
+     "change": 0.09090909090909091,
+     "vol_x": 0.98,
+     "vol_basis": "first30",
+     "vol_day_x": 0.98,
+     "buy_pct30": 0.525,
+     "buy_pct": 0.525,
+     "rvol_time": 6.906332664053287,
+     "value": 42906.6,
+     "mcap": 9208030.0,
+     "sector": "Electronic Technology",
+     "holding": false,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": true,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:TRT&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "New Agreement Secured for Translogik Division",
+       "date": "2026-12-21",
+       "url": "https://www.investegate.co.uk/announcement/rns/transense-technologies--trt/new-agreement-secured-for-translogik-division-/9934957",
+       "source": "RNS",
+       "official": true,
+       "tone": "neutral"
+      },
+      {
+       "title": "Transense Technologies Secures Fyrqom Supply Agreement for Digital Tyre Inspection Tools - Yahoo Finance UK",
+       "date": "2026-12-21",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM3ZwZzFzX3QzZHNfZzd1OUpoOUhQckRxSVpPSGUtYlhaZGgybWJKOFRENEdwWGhZd1NReWxfU0hYNVZ0bEx5a2VQZGl1clA1NS1tYThra3YwX2wzbDFoZkhQelZ2RXdtWXJObXlHTFpGcndRdno3S0pic3RmU1Z5aWxWOUl6U1pOYk9oUW5NajRJUWdneHd4Sw?oc=5",
+       "source": "Yahoo Finance UK",
+       "official": false,
+       "tone": "chatter"
+      },
+      {
+       "title": "Transense Technologies Says Translogik Secures New Agreement - TradingView",
+       "date": "2026-12-21",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ3lyeG5iWV9ITk4wazUtNHJ2SDFMMllXQ0RNalROenYya1Z1Y04yZmFHdkZkWjh0ZE5IQjRwRWdYYTRfcHpmMEcyODN0OXdRNVlYNDJSdkpKMWc0YXh1dVh1UlRJVHluN0ItN0RWbnFHY3FwVGhZNnRqdVJmaThFX1padlltcXB5RVI4R1Zkci1hQkhaZDV5d0l6d2FTbFJiUHhNMHVZRVA5VHJHV01tX3ZCcDJZM2VaZXJBa2hOUTRybU04WGxHdlBn?oc=5",
+       "source": "TradingView",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "TRT Forecast \u2014 Price Target \u2014 Prediction for 2027 - TradingView",
+       "date": "2026-12-16",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ibkJRRFoxZVJRd3l5Qk42WmhhUFJDTVdRUVlZLU85RmEzN256QjJ4U2ptV2lLWkRmb2tYVGZOc05iaXgwWEp6MER4anlIZmI5Ty1walRiUG02d0xhOWY0ajFCUTlWR3pPVC1PZFVDZ08tbjBi?oc=5",
+       "source": "TradingView",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": false,
+     "sellers": false
+    },
+    {
+     "ticker": "THX",
+     "name": "Thor Explorations Ltd.",
+     "exchange": "LSE",
+     "ysym": "THX.L",
+     "market": "uk",
+     "price": 55.0,
+     "low": 53.67,
+     "currency": "GBX",
+     "change": 0.018518518518518517,
+     "vol_x": 0.58,
+     "vol_basis": "first30",
+     "vol_day_x": 0.58,
+     "buy_pct30": 0.969,
+     "buy_pct": 0.969,
+     "rvol_time": 3.4325350826728944,
+     "value": 65960.95,
+     "mcap": 350840637.4699984,
+     "sector": "Non-Energy Minerals",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": true,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:THX&interval=D",
+     "lists": [
+      "Magic"
+     ],
+     "owned": false,
+     "news": [
+      {
+       "title": "Is Thor Explorations (TSXV:THX) Still Below Fair Value On Earnings? - Simply Wall St",
+       "date": "2026-12-19",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWWdHcFZadkZJOVJiN0FsTmRfUWFVTXdxZVZMTk5ydzRmVnJTZWMtV0xoNmdtTklXbGowejRiajlSYU9ReGFJSmhac0NCNm1aOU1iWDJIeWtmdWxOVnNPcENYOE1Bc3c5OXJIVS1xbFd5OEFnNTVxeF8yOWpJTmRNYmdCMXlPbmNGM0NIVWc2NTRmaWdPdWZDOWRJWllhMGRHOUZOWlFaTmRSWmZVTFFGdnRjeTVtUzNhYjc1SEEwR3hjRzJrM1M3MndXN3lDaHRVNlFrTWlYUnHSAd4BQVVfeXFMTVdHQ2pNUWpBTnc0dTZYUm5YUDBNLXNMTl9pcFZLZTg4cG9mZk1TRUpjZzZwNVVqUHVrR2ZKaU93RUQ4cmFDRU40bmhwam41bUJ0WUxqRmNRTlJfdjlBQ1VOUFNFMWNFSENVLWNZWlpRVW5YVTg0RWR2OHA1c2lQbVphcE84RjdvaHhobkxrdldHSFlDMGtLRmhOWklIUDYtdGtCb01uRms2cGM0dzJjWmxCbUw5bDlUcGNWQkphZnlvZjNMMDYwRnZoT1J0bXE2MmtZSVdQeFc3aHBFTmxn?oc=5",
+       "source": "Simply Wall St",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Thor Explorations Ltd. (THX.V) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+       "date": "2026-12-18",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01RDJpcExGamtXT1NSUFRXb2JqSVJDNl9mb051aWU5WVJzaVNGRjczOEFOY2VGc2hBREZIMDF5OVFBYXY3MTMyUXVuTmJpOFJOLVA0?oc=5",
+       "source": "Yahoo! Finance Canada",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Thor Explorations Stock Gains Momentum as Segilola Gold Production and Douta Development Opportunities Strengthen Growth Outlook - kalkine.ca",
+       "date": "2026-12-16",
+       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVHlYS2gtaXdrblh2TzFydEE3NHpwRDYtU0kzVVJQYmx5SWRwdlp2QU04Z0d3Q204dlE4WkhubVhicm5SeWlEN1B1MngtQ0V0OXBsYl9RV2YzekFwTGRkWWltQjB1Vi1xODdqZHN2M3hFX3VSWU5mcXlNWWlaSjVKRVp6cnBkdGswX1IteEN6bFo3a3dfT2Y5a0ttRHU4LWRTREdaM1J3cHhEVl9kQUhXN3lYOWliYjVXM2NmR1A0bGdIYlMzMEROZXRGNDNncXNaYTZGSzNxMVUxcWhQY2k3MjNJYkRndHAxV2doNmdlU0I?oc=5",
+       "source": "kalkine.ca",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": true,
+     "sellers": false
+    },
     {
      "ticker": "CCT",
      "name": "Character Group plc",
      "exchange": "LSE",
      "ysym": "CCT.L",
      "market": "uk",
-     "price": 306.0,
-     "low": 300.0,
+     "price": 320.0,
+     "low": 310.0,
      "currency": "GBX",
-     "change": 0.023411371237458192,
-     "vol_x": 5.86,
+     "change": 0.02564102564102564,
+     "vol_x": 0.55,
      "vol_basis": "first30",
-     "vol_day_x": 5.86,
-     "buy_pct30": 0.785,
-     "buy_pct": 0.785,
-     "rvol_time": 95.69419115072878,
-     "value": 158823.18,
-     "mcap": 51618311.0,
+     "vol_day_x": 0.55,
+     "buy_pct30": 0.85,
+     "buy_pct": 0.85,
+     "rvol_time": 1.4668961144823838,
+     "value": 25913.6,
+     "mcap": 53862583.0,
      "sector": "Consumer Durables",
-     "holding": false,
+     "holding": true,
      "extended": false,
-     "near_high": false,
+     "near_high": true,
      "longterm_down": false,
      "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:CCT&interval=D",
-     "lists": [],
+     "lists": [
+      "Minervini",
+      "Magic"
+     ],
      "owned": false,
      "news": [
       {
@@ -1696,12 +2024,44 @@
        "tone": "neutral"
       },
       {
-       "title": "Character Group plans \u00a315 million shareholder payout as profits surge fivefold - Proactive financial news",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb3VoaDdxU2luSi1EekV4Q1g4T3V4SXlOc2VmQmVySTVFOGVKczZuS21Na1B3MzdrLWhZemtPRzJodnBTWVlqd0NEaHduQXJkRl9LalgzbkRfMHp0TDdCX0VjNzVOanJnOGVZYkZZSF8zSHdqTUhHQ1lOc0lGT2ZnR1NFYWh1ZTl5clZvQ1AyRnpfY211ZzNuUEQwaENNdTRIMTRpRUtvWjFWaFJ0bzRaN1FHYWcwS2t4QzJDYUZHa0Z0MHozeDl1VG5TS2h4SGprTHlta0xiVXBlNV9vRG1TRERB?oc=5",
-       "source": "Proactive financial news",
+       "title": "Character Options announces three key promotions - Toys n Playthings",
+       "date": "2026-12-21",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVVdidnZTQTdyWWtJZ3RXRFdITHprQXBVVGNUN09xUl9ldDN3a2tXRFBJc0t0V1FNUnNCUEdRNVlmWTFqOS0wTGxaNDhsSWc3ZGZSYW1iTTBUdVozQXRpSVVKWnZlYnk3cEt3eC1JZ25mWWlMWkp1VWJ3bVdBVVpWbkQtb0xCN2g4dW1r?oc=5",
+       "source": "Toys n Playthings",
        "official": false,
        "tone": "neutral"
+      },
+      {
+       "title": "Character.AI's buyer faces state rules covering 190 million accounts - PPC Land",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjVOZ1FnVkxvMEdMM3RrYXdVZjR1bzlTRERJN1FWRk1ZT2lZMGRCWURaTnJPOXlpOC1obDRnSHlHajFPclp2WENJUjhUTEhFVzNIZUl5ZmFlM1FpSnZVYVlJVnQxTkxKeG5YU2xVa1VteWFjRXJkdm5JVzVNaFFqY09lVklTdzVxQ3pkTkx3?oc=5",
+       "source": "PPC Land",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Character Group (The) PLC Stock | Price | Dividend | News (913633, GB0008976119) - extraETF",
+       "date": "2026-12-19",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iTGRPaUhCRmFtWTZPcVRwcXc2dWd2UnNGbGlMWHczZUhTTURQaUNxc091SlhYWVlfU2t3QUtoM01hcWtOQVJfRml4V2E4bDVkYVhYeXk4bWk5bWsyNDc4?oc=5",
+       "source": "extraETF",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Character Breakdown: The Cast of GALILEO Unpacks Their Roles - BroadwayWorld",
+       "date": "2026-12-19",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcU9DMnhTTFpCRWlNY0NQMjN1eUIwWE51d2d1bzFpSldCSHVTNjRYazVwS2FjaFVmNTd4S1FRZ0l0dGdaY2xsZ01reHE5SnczRW80VmoxVzB2OG8tZTZYWnloN3dQNGdNblFidEhOOTBza1V1SWFDTzBMZDdIMm1rdE1hU1hCZHVQZk9wYlZlRVRJamVFdHk3OExnX0lteHdmajRsRTNYUlZ1Zw?oc=5",
+       "source": "BroadwayWorld",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Character Group to seek approval for c.30% buyback as cash surges past \u00a320m - Stockopedia",
+       "date": "2026-12-18",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQnI5aUpHUkdqLVVsNlk5VENkY2IyWHBMUjlKaFRCQTBsclZEVTRQSC1GX3RvQUdTdzlwc3VvdWRkY255c18xZHhiU2l3YlQ4TU1yN1BEQVdwRDNKc0N4dzdFX1BMZldkZVVEemFsX2h5WngzejljWWxMb1BLY0RfdGE5QUZRclN0X05OaEJ4c0h6dG9EMVM1RDdQa3psNVlORVljMWRlZzlhU1duTWtZbzZVazlKSVo5?oc=5",
+       "source": "Stockopedia",
+       "official": false,
+       "tone": "chatter"
       },
       {
        "title": "Profits up at Character Group as games and giftware distributor \u201cwell positioned\u201d for 2027 - Insider Media Ltd",
@@ -1710,218 +2070,73 @@
        "source": "Insider Media Ltd",
        "official": false,
        "tone": "neutral"
-      },
-      {
-       "title": "Character reports strong profit growth up to 6.1m - Toys n Playthings",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2xydDdwZ1dSNDl2WEZoeFF4enItUzVXU2otcWdYcUNESmZ3YmpaV0ZyN2lUa09sRUVWTE9ybzZISDNlUnhwVG1ieGdzNmNvM0FqcmFzN3U3V3FPX3FidWpJYktHQzNhNFFwMWtTNTkxbFhvZ1NGa1BRNW5IUUlRVUM3SlMyWF9Mdkd6Tw?oc=5",
-       "source": "Toys n Playthings",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "REG - Character Group PLC - Annual Financial Results - year end 31 August 2026 - TradingView",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaUROazZkc2pnSjhmbkU4NUdna3lXTEQ2amFJd2wxN1UxRk1leGRWVHRwTlhIejU1R0NqY055RHlGXzE4T3h3RVNwRDl5cFpHWDVHLTZyS2lfaUtUTkJxUXh3THo0THJHdGVQaXd1dlVMRWZEeTJYRjRXenUxc0JEdzg0c2dveFlpZUpQLUxBMkRCdkZhaGVKNUtLWWh5bUtPckhIOGxiN3FWNi1PMGc0RWRldzIzMUZEZ2dnRU5neVJqYUJJeUZ6WWlKVm05bUg5TkVuOFo3V2FmN0JVTXhaYkd3?oc=5",
-       "source": "TradingView",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Lily-Rose Depp Drew Inspiration from Gorillas for \u2018Werwulf\u2019 Character (Exclusive) - Extra",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckR3YTVCWHRiT3hpdm1hN2FoTWh6cVFrUUpGN1pCblpVNE9wUlZpbjZ3Nm5iN0FWZ0ZjdGZsUXFITGt2QmxreHVSZFBEa25RQmlFNXBFUDFxcmEwNVc0YURkdlF5WlVEYVJLM0ZtY2R3VlpwUFdaNHRqdTBmUWUySTRUM2RpZW1xZEFTUFlXbXlOVjE1MmI0YThwOXE4MWdiNnRiV1d3MXZUQjV0VUE?oc=5",
-       "source": "Extra",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Character.AI Approved For $20M Ch. 11 IP Deal With Disney - Law360",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONkpNQjBoR2lBRmo2b1lqOXZUOG9YNVF1RFJWZTdSSVNETnB3c0g1WHR6c1BqMXR6Ukx5bTFqaE94bG13a0Z5LWFvZGlUeVBxWFhuLTllMGtsNGVVZnBzaWc5bHVRU2pJSHd2VFJBREJZVTVsTzNMUGtPRHpfSXNFUGlfUVF5VmVpYTZaQ3dpSHpaSUVlZFZDdy01SURIaTh6bUgtX1U1R1NuQlhKV3BjeFlzWlFyWkR3VUVsZWl6Mm5tZ9IBckFVX3lxTE1RYWxEQjdrMnhjMXlBQmJhRG9SSDhrbFIwTGRRR2gwUy1RbmlmRU5vQUhLX09PUi1NNElkcTBYM2xUSHBpVHJ1NnFJc0NrOEJZb0FQNE9zakRjNzNFZU5fd0FRRG9ySnJscGhoREJkVUY1UQ?oc=5",
-       "source": "Law360",
-       "official": false,
-       "tone": "chatter"
       }
      ],
      "buyers": true,
      "sellers": false
     },
     {
-     "ticker": "SOLI",
-     "name": "Solid State plc",
+     "ticker": "LTHM",
+     "name": "James Latham Plc",
      "exchange": "LSE",
-     "ysym": "SOLI.L",
+     "ysym": "LTHM.L",
      "market": "uk",
-     "price": 210.0,
-     "low": 206.8,
+     "price": 1188.0,
+     "low": 1120.0,
      "currency": "GBX",
-     "change": 0.04218362282878412,
-     "vol_x": 1.57,
+     "change": 0.042105263157894736,
+     "vol_x": 0.4,
      "vol_basis": "first30",
-     "vol_day_x": 1.57,
-     "buy_pct30": 0.218,
-     "buy_pct": 0.218,
-     "rvol_time": 42.60337835252394,
-     "value": 284165.7,
-     "mcap": 114770799.0,
+     "vol_day_x": 0.4,
+     "buy_pct30": 0.408,
+     "buy_pct": 0.408,
+     "rvol_time": 10.6626763574177,
+     "value": 59257.44,
+     "mcap": 226752574.0,
      "sector": "Distribution Services",
-     "holding": false,
+     "holding": true,
      "extended": false,
      "near_high": true,
      "longterm_down": false,
-     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:SOLI&interval=D",
-     "lists": [
-      "Weinstein"
-     ],
+     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:LTHM&interval=D",
+     "lists": [],
      "owned": false,
      "news": [
       {
-       "title": "$37.1m European defence communications order",
-       "date": "2026-12-18",
-       "url": "https://www.investegate.co.uk/announcement/rns/solid-state--soli/-37-1m-european-defence-communications-order/9932489",
+       "title": "Grant of Options",
+       "date": "2026-12-21",
+       "url": "https://www.investegate.co.uk/announcement/rns/latham-james---lthm/grant-of-options-/9935100",
        "source": "RNS",
        "official": true,
        "tone": "neutral"
       },
       {
-       "title": "Solid State Secures $37.1 Million Communications Order for Swedish Navy Defence Programme - Yahoo Finance UK",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNMndfWklaazA5M1p3T3Jlekhod2Q1djZEVnNwU2hYdjdMbUw4MGpnblQwQmNJeEsyNURpMkM0bEN1X3ByT3JHeDRMTEVVS1hqRjFaU0tOQ3Z4TGt0VndKQ3BNcVBEOG5LNThPYzN1Z2d4VFN5S3ZvMzJDQnFRQQ?oc=5",
-       "source": "Yahoo Finance UK",
-       "official": false,
-       "tone": "chatter"
-      },
-      {
-       "title": "Solid State secures \u00a327m Swedish Navy communications contract - TheBusinessDesk.com",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY2swaXF5d0wzUGhRSnhDZ0gwSW40NTNRbDU0SjNDWmNZNnFWalBVRFh1d2taUXNSTkhKTFNpcGRrQW9FdC1MdXRSYUNGMW84bVgwSGl5bERPTmtZOEtXbDVYN25hazRKWGdzWW1EVDZKRnhKbFNleXpSU1drdVJkbFpFaHJVUGtiYVlld3RUVTZ4OVRQdFhkYnRFcV9tLXFMQXRnejZCR0daeEFpejdLTzY1aDItZFpodlE?oc=5",
-       "source": "TheBusinessDesk.com",
-       "official": false,
-       "tone": "chatter"
-      },
-      {
-       "title": "Solid State Secures $37.1 Mln Communications Order For Major European Defence Programme - TradingView",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdXJnSXVzeUFMTDU0b085SHhwb3lMRXM3VklZajh0R1Z1eE9Yak9pay1mSW9TakJpbUtSVDBYM01GNkI4Nm1vcE5kVVBiME1jNFUxeHEzMERtSU5ORnU0QmtpMW95V0xjbzdVS3hRbFRfU3E0T2NLZ3hLdWZXaGh5ZE9QbkxSelhINGJDRkFUd2VBRTZabmRtcm5wQ2NiUFRUaDRkQWFyUkpoLU8zTVVCWEx5amNabGJqYmtjRXVkZVhuOG5FY3l4MVUweTBMUXM3blVnelZxc0FKN25RME5ReThUM1AyNVZaZWVxbQ?oc=5",
-       "source": "TradingView",
-       "official": false,
-       "tone": "chatter"
-      },
-      {
-       "title": "Solid State Logic is Shaping the Future of Audio Production at ISE 2027 - CES | Twice",
-       "date": "2026-12-17",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObkVUOThmbXFzaUVOMTEzVk5ZbmRfTXhBQlcyTTNwZ3JsUVNlNGhyd3c2T2NOdVBOZzFGb0hLMGpoS1ltM1NVMGVGVjB3WkpDWVBkMlFaZEUzWVo2N0FzNXl2WHNsWmRiV3dhUjFjS1dhel96R2toYjlGTDF0emJoUjJiNzlnUFA2NlFNNVBjUjNDTmdKMzBjTnJEVmJZamZQLXhHSQ?oc=5",
-       "source": "CES | Twice",
+       "title": "James Latham plc Stock Price Today | LTHM/GBX Live Chart & News - Traders Union",
+       "date": "2026-12-20",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JVndFbnZGNVllYlF6bjhueGR6VDZ0MHVlcm16bmIxc0dVcXpfSGdTTjk3UmtqSlRuZlpRR2VBSWw2UHZIUHhLMkpScmhGM01rRVBLSmcxZkg1bzBBX1g1bA?oc=5",
+       "source": "Traders Union",
        "official": false,
        "tone": "neutral"
       },
       {
-       "title": "Solid State Logic Announces SSL 360\u00b0 V2.2, Further Advancing Its Ecosystem Of USB Interfaces, U Series Controllers, & Plug-Ins - Live Design Online",
-       "date": "2026-12-16",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORjRNRjg2Wk1tckZ0VDJ6M3Z5SVdEWjNPM2FmaHMxU2RSOU1wR1A2cXlWZVIxb05sbEFjeEJFaU8yUlZCTU52bUx3cGJyQWVLLWZaNmp5RENITG41VHpmRGJGX2dMdWJBWE9xaXpqb3g3eHgzQkc2SFI4ZF9HcHFlbjZkUHBjZlc1ZU1Vc0dzUHdUaG9pR3Z3LWQ4ZWoxaVNfV0NUMXpnVXhveERQRVdVTWtaSzF2eU9sTXYzODc0T2ZZV1JOYndoaw?oc=5",
-       "source": "Live Design Online",
+       "title": "James Latham plc (LTHM/GBX) Stock Price Prediction for 2027, 2030-2040 - Traders Union",
+       "date": "2026-12-19",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4VE16VFA4b2RUMUxiZkxhTWFLaGxPbHE3WnpHQ2VrdkQtcUFFbmNRZVpPb0J6LXd1NTNSOXpva1oyR1ZaRWdBQi1OMGdyZ3FpeEFYc1N1WkpTNGRBNmdfR1ZEUGY?oc=5",
+       "source": "Traders Union",
        "official": false,
        "tone": "neutral"
       },
       {
-       "title": "Beyond the FTSE 100: Solid State (LSE:SOLI) Profit Surge and Defence Demand Lift Growth - Kalkine Media",
-       "date": "2026-12-16",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQno5RkdSVlZRYnplUGw1WmhtU004SmtBaExOR0g0QnhMalIxX0I4MS1lZ0xJUGx2bjlZa3d1b1NJeUF6dkYtd1ZJUzRfOUpLWDMxYzBiMzFTdWFETnlKVS00M3hGWDJDMnprX2c4cUhqVkpEaTlUTEY4emROc0xJSW5tMl9PaGFWc3FQUnp1Yll5T2ZUekFWUW1UZURjMU5pcTk2MGRQTXYxNE51NHUzTzBnbVphcktmcmFOcGJfeVFETm9hMEdJeQ?oc=5",
-       "source": "Kalkine Media",
+       "title": "Live James Latham plc (LTHM/GBX) Technical Analysis - Traders Union",
+       "date": "2026-12-19",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83V0drS3lkTGNmNEFDMWZLWGlRTUxCX3ptZ3hDV0xyWmJSNDJ1ajFfbzVuUE10N2xHTk4yNWdMSy1qN2h6SzhHU0tUSmlGUkhWY1BYZHNFU2pwY2hVdTdTV1k1TE94OUMtN29BdkNOZw?oc=5",
+       "source": "Traders Union",
        "official": false,
        "tone": "neutral"
       }
      ],
      "buyers": false,
      "sellers": true
-    },
-    {
-     "ticker": "YCA",
-     "name": "Yellow Cake Plc",
-     "exchange": "LSE",
-     "ysym": "YCA.L",
-     "market": "uk",
-     "price": 547.5,
-     "low": 545.5,
-     "currency": "GBX",
-     "change": 0.04285714285714286,
-     "vol_x": 1.28,
-     "vol_basis": "first30",
-     "vol_day_x": 1.28,
-     "buy_pct30": 0.456,
-     "buy_pct": 0.456,
-     "rvol_time": 28.794229820593078,
-     "value": 7565108.625,
-     "mcap": 1295498964.0,
-     "sector": "Non-Energy Minerals",
-     "holding": false,
-     "extended": false,
-     "near_high": false,
-     "longterm_down": true,
-     "chart_url": "https://www.tradingview.com/chart/?symbol=LSE:YCA&interval=D",
-     "lists": [],
-     "owned": false,
-     "news": [
-      {
-       "title": "Disclosure Table",
-       "date": "2026-12-18",
-       "url": "https://www.investegate.co.uk/announcement/rns/yellow-cake--yca/disclosure-table/9933323",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Possible Combination with SPUT",
-       "date": "2026-12-18",
-       "url": "https://www.investegate.co.uk/announcement/rns/yellow-cake--yca/possible-combination-with-sput/9932574",
-       "source": "RNS",
-       "official": true,
-       "tone": "neutral"
-      },
-      {
-       "title": "Yellow Cake in \u00a31.46 billion takeover talks with Sprott to create uranium giant - Proactive financial news",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSHJESHplRHl4bGNPczVTekFMa3M4WVhPZE9pbVJjQ3Mta2hDbjFMcEtZYkM5dHdDdFowTWZNQ3psdUhrUlRfNzZzR0prY3M3aHZTR2ktZkJrUTFwbFB5R0g5S1VqX2lmejlEZTV4cWVIcnlPQVU1SU9lU0NPd2NsZEh5V29SSWRRZFNnZEpoOHpTQVF5ZzJaVVVBbEpPYktvd25salNKcUJLMFVSVEctMm9tUjR1RkwycmZVSnNmZ0FCZi1hT0ZOakhwaHYxMnRkdGJIbGsyR0wtMEUzX3B1VlJLUQ?oc=5",
-       "source": "Proactive financial news",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Yellow Cake in Advanced Takeover Talks with Sprott for $1.87 Billion - Global Banking & Finance Review",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ0FGZ1UzZ3BqZjhoQ2Vha3ZSTHVkSW1malpoMHFnMGdTSHNCM2RGSUo0dVJYeC1ONDctQzRza09OODRsbmdzTXhSTzNQclBYdDEtN1NrZm54NUhsR1dIX2Y1aEZSMC1wWDd5aXd3YjVZLVU2ZnFGY3FqMU13NDNZRFR1bmRnY2Z6dWVSWW93V2ZvcVp0S1kzT3ItSkxOUFZU?oc=5",
-       "source": "Global Banking & Finance Review",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "REG - Yellow Cake PLC - Possible Combination with SPUT - TradingView",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVWo3UFVIZzBiX3dIMklzTWpEbWxMRHVpdllMb2taUkNzQklvbW1yazdSbXdyY3FRd0VaV3hNcHY1ZEM2a1pmUVk5OU5JXzBrTlE2VTZjTEhnakhEaGQ4QWpNaGUtd1hsQzNzaUxiRHF2SG53U1N6NzFlNkFkdkRWSXJDbXZreWNYTXV6SC1zQU1EZVMzQm5HbWtSa1dwMmtjdVpUQWd2Q1RtREc4UkxtNU9CMGNwdHhNOG0ta0RGWnpVZEc5?oc=5",
-       "source": "TradingView",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Yellow Cake is in advanced talks with SPUT on a possible combination that values each share at about \u00a35.81, or about \u00a31.46 billion in total - marketscreener.com",
-       "date": "2026-12-18",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVTZVR0NIX0NPLTdjTXlrWFpRVkpXaTJ4Tmt2VEEyaThYUFRLdTFaOWFtQ2RSdFNHOWU2YUw4a3poRG9ibWx3TXo3M1FheVQyZFBmMTlzYm9QNk1sM015THRud2M5TDdSSTNMamotdnhQRGxGQ3pRRHNkdWVqQzVMVGpCZ1RnSDduWEpURlZaQ2lEN2ljMHJDMjhGTlNBci1ZdGNQQzdWeXIyVE9vYXR3Z2R3S2ZKdEdFNW9NREpTYS14RGx4V1ptSGQyN3dlSE5IMUJISlNhN0Q3U0Q5NVhzR3JEclMxREZm?oc=5",
-       "source": "marketscreener.com",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Yellow Cake Mix Is Even Cheaper At Aldi Than Dollar Tree - Tasting Table",
-       "date": "2026-12-16",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXBvTXlidVZzcWJJYlFOWW1oZ1BlaUxTTW1IaGZST21IRERRS09Vb3FwVG1rWnRyMkdyZ1pNLTlfRjBpNThFOTZXdVZiUzVkWE05LWhFNlc0WExzYUJkWFhvWl8tTkRpZG5CSEhpLUZfcFRoVlNmY2s5UUh2N0E1by1TZm9SaVlmLUIw?oc=5",
-       "source": "Tasting Table",
-       "official": false,
-       "tone": "neutral"
-      }
-     ],
-     "buyers": false,
-     "sellers": false
     }
    ]
   }
