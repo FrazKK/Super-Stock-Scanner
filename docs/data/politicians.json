@@ -5,9 +5,17 @@
   "20035553",
   "20035780",
   "20036864",
-  "20037991"
+  "20037991",
+  "20038106"
  ],
  "buys": [
+  {
+   "who": "Dwight Evans",
+   "filed": "2026-12-23",
+   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+   "unreadable": true,
+   "doc": "20038106"
+  },
   {
    "who": "Nancy Pelosi",
    "filed": "2026-12-11",
@@ -37,5 +45,5 @@
    "doc": "20035553"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
