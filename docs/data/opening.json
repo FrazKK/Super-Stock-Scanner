@@ -1,14 +1,793 @@
 {
  "markets": {
   "america": {
-   "date": "2026-12-25",
-   "time": "Fri 25 Dec 10:15",
+   "date": "2026-12-28",
+   "time": "Mon 28 Dec 10:15",
    "picks": [],
-   "quiet": []
+   "quiet": [
+    {
+     "ticker": "SPPL",
+     "name": "SIMPPLE LTD.",
+     "exchange": "NASDAQ",
+     "ysym": "SPPL",
+     "market": "america",
+     "price": 3.073,
+     "low": 2.8,
+     "currency": "USD",
+     "change": 0.4427230046948358,
+     "vol_x": 9.86,
+     "vol_basis": "first30",
+     "vol_day_x": 9.88,
+     "buy_pct30": 0.301,
+     "buy_pct": 0.306,
+     "rvol_time": 509.4324139763934,
+     "value": 80584274.652,
+     "mcap": 20844572.0,
+     "sector": "Technology Services",
+     "holding": true,
+     "extended": true,
+     "near_high": false,
+     "longterm_down": true,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:SPPL&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "6-K SIMPPLE LTD.: 6-K report",
+       "date": "2026-12-28",
+       "url": "https://www.sec.gov/Archives/edgar/data/1948697/000149315226058293/0001493152-26-058293-index.htm",
+       "source": "sec-edgar",
+       "official": true,
+       "items": [],
+       "tone": "neutral"
+      },
+      {
+       "title": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFNBM3lBRkl6blpnNFc1NXNqVHZ3RUtRRW9xS25YbXJDUkdrRkZGUUNIbW0teTNFMFF0TXEycXFJSXU3Z0hjbGJFUDJka2dRMXNnNkRoZVpGdElnNXZ4ZjJtd3ZzYVNBWldoU0J6ZUpScU1YSEZQS2x4YnhjZjhKREJmV244dkh5NXJETU5VQzRvQ3NwT2pyMTBHRFk1YWJoN1I5YWF3UDZYaHhoVUE3RlNKaEZ6OVVZMVN2ai03WkRlUDhBOUhqbEo2dEE0MllGVE9YY2d1b3dRRmQ0TVlQUHZkM3pUQkhuSzdGTkk4NFl1XzZXUzl6eUtoQUs?oc=5",
+       "source": "globenewswire",
+       "official": true,
+       "items": [],
+       "tone": "neutral"
+      },
+      {
+       "title": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc. - GlobeNewswire",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFNBM3lBRkl6blpnNFc1NXNqVHZ3RUtRRW9xS25YbXJDUkdrRkZGUUNIbW0teTNFMFF0TXEycXFJSXU3Z0hjbGJFUDJka2dRMXNnNkRoZVpGdElnNXZ4ZjJtd3ZzYVNBWldoU0J6ZUpScU1YSEZQS2x4YnhjZjhKREJmV244dkh5NXJETU5VQzRvQ3NwT2pyMTBHRFk1YWJoN1I5YWF3UDZYaHhoVUE3RlNKaEZ6OVVZMVN2ai03WkRlUDhBOUhqbEo2dEE0MllGVE9YY2d1b3dRRmQ0TVlQUHZkM3pUQkhuSzdGTkk4NFl1XzZXUzl6eUtoQUs?oc=5",
+       "source": "GlobeNewswire",
+       "official": true,
+       "tone": "neutral"
+      },
+      {
+       "title": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc. - Nasdaq",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzl4UjdUSjVnYmgwTkJKb2gweW9wSlNvb1dzQnRVbEFDVWw2VVgwU1NmV2tScmVQU3VMUHd3UWRMWE5vUjh1WldaTUtjQkFzaXhMVFBEYmd6cTI3MjMwT21RQ1lzRUxLVDNrS3NqOXNwYy1uLTdYbGVjQzFBM1FsYVU0UlkwQnhZY2JZN21fRC1jbkl4QW95RVVZbF83aVQtSWV0UkhfSjhhcjY3MzJXWXA3WVFNdUhpU0hnNg?oc=5",
+       "source": "Nasdaq",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "SIMPPLE Penny Stock Surges as Robotics Company Plans AI Business Pivot - Benzinga",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNzdZTEpsQlZtbTQ4TWpZeURwRUtGVlVDeXBfM3RlbUNDS1EzR1F3VUJGd21jX1FzNVVkcVpPN3d2OWplUXBfcjBKUmlxb01GVWZQOXNNVlZBVUtlSzdOSXBkeWdSbGxJeTE3RnlveVMwek8zaFNxSXhfWWZfZUhSNXJWbUpvOXJJczRkc2dzVlkxOFY4VmtvS250VFRvQVVsZHpaQy1lNlJCQzc4RlZlTWlaNjJFWVVMZmRkOWFCQVpFMkZod3MyWVZnbw?oc=5",
+       "source": "Benzinga",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "SIMPPLE Ltd. (SPPL) Begins AI Platform Development, Plans Pivot From Q2 2027 - TradingView",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUEswN0pqUURDQTBFQ3NRRnIyaU5GdWZSM0F2Z0dLTzA2MUxIOE1LQlR3QTE5YVVNRGsyUXlqVW5PWmpIX252d29MN1dCRjF3QVpSNWFGZ2czTGVQLVp4dGdDX2R6Q1pFVm1rZVp6TkNEd0NRSEdqRTFFYWVfR21OR3RJOFZlR1JwUzhyTmxpSEFuNkRXZ2I1bENMb2pZUzhPb0ZuUTRzbVNHWnJnNEpDcDFZVThHNjdnLWRkdHhPUE45MnFOT0xZbUF6cTBIQTQ?oc=5",
+       "source": "TradingView",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Simpple Ltd. starts AI platform development via U.S. subsidiary - StreetInsider",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWk1xQS1aeTZ5U2JPVlAyNGZaWVg5ZGpHcnRna2pFWkhNSDl2X1BjcDBFaDR3MmZnRTVuSzNkdUducEpKNEwtcUdqZGhMNDhGWlpfZDFEdVR4dHdvSHQ2dHpHUkpQZjlDSWpRZVVGbDV1Q3UxbjQ3d0d3ZU1sTlRSeHRzM3d0SEJkMS1xblJJTDg5eldncG1HandWczZIRmtCMWpBWFNEa3NEUHZPT1JzWFp6amxUMmoxZi1CWXQ1dw?oc=5",
+       "source": "StreetInsider",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "SIMPPLE (SPPL): Starts AI platform build via VectNex, pivot from Q2 2027 - Quantisnow",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQekJBNVdWQzkyMFdOZjAyM1ZRV2o2Nm1pWUFqVFF4WDg3b1JxLWczZ3dncjNzQnVnZXd6djBINF9rWndPbGxyMFdhZWVsM2N3RmlGT0NKVDloeXY1dzg0M3Y3MHk3UDVGUlVtc3k1TnNwdjlfYkJCQ2RqTHRuWXhGakxB?oc=5",
+       "source": "Quantisnow",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "SIMPPLE Ltd. Announces Development of AI Model-as-a-Service Platform Through Subsidiary VectNex - Quiver Quantitative",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzdWN0RETDJZNHFGbDJOQXZiZkNCbXoxMlJfQ0E0WTg1RUE1ZUhOWTZWRU9VQmxwYjNZUE4zRG13eC1NQW9lbERqTEdxc0ozWVFMd3lhOWJGeFhha1p4aEVWbkJEbHY2czA3alVzOElKNHJFSW1oeUZMSjE2clk2VFRGejZ1dWpsNkVqcy1zUEhjMlBKdlBhSnRQaFJMR0JySTNOaGtqdWhleUhnakVBMW92eTI4Smx2YWM3XzEtRjFfUzBoWVNj?oc=5",
+       "source": "Quiver Quantitative",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "SIMPPLE\u2019s VectNex Begins Building AI Model-as-a-Service | SPPL SEC Filing - Form 6-K - StockTitan",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdTNKTVU0Y1Z5TWFSZVBZRzZ5Y1FndDdGcEJhYmN1N1A5a2ZoYklHOVQ2a0g0S0JEcDFoNG9nYkt2UFl3WkFUNmJPd3h1NTFCcFByMHFsbFZkcWxlRzFuc0FLdnkwd1gwY2MyV0NCNGNwWjNlNHQwakRibVFyMkJzVWg3UHZfeUlYYUZlWTJSMUJWOERMOGNlWkNuQ0VJbTBxRmpIXzcxRGF3X1U?oc=5",
+       "source": "StockTitan",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": false,
+     "sellers": true
+    },
+    {
+     "ticker": "HCWB",
+     "name": "HCW Biologics Inc.",
+     "exchange": "NASDAQ",
+     "ysym": "HCWB",
+     "market": "america",
+     "price": 2.18,
+     "low": 2.0,
+     "currency": "USD",
+     "change": 0.15957446808510653,
+     "vol_x": 1.67,
+     "vol_basis": "first30",
+     "vol_day_x": 1.67,
+     "buy_pct30": 0.319,
+     "buy_pct": 0.388,
+     "rvol_time": 5.623238209937882,
+     "value": 429069.78,
+     "mcap": 5903083.0,
+     "sector": "Health Technology",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": true,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:HCWB&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Hcw Biologics Stock Price Forecast. Should You Buy HCWB? - StockInvest.us",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VZ216MjJKaFU4TmtiTUtPMzcxSW9KeU5kQmcwYzlHdFJCeGt2ckx2T3AtVFlIM0JtWnRqbFRBaWxRV3RiTkFnNg?oc=5",
+       "source": "StockInvest.us",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": false,
+     "sellers": true
+    },
+    {
+     "ticker": "EHGO",
+     "name": "Eshallgo International Inc",
+     "exchange": "NASDAQ",
+     "ysym": "EHGO",
+     "market": "america",
+     "price": 4.5899,
+     "low": 4.2,
+     "currency": "USD",
+     "change": 0.33427325581395356,
+     "vol_x": 1.29,
+     "vol_basis": "first30",
+     "vol_day_x": 1.29,
+     "buy_pct30": 0.689,
+     "buy_pct": 0.671,
+     "rvol_time": 51.84997563857455,
+     "value": 59599089.5766,
+     "mcap": 4060971.0000000005,
+     "sector": "Distribution Services",
+     "holding": false,
+     "extended": true,
+     "near_high": false,
+     "longterm_down": true,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:EHGO&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Morning Market Movers: EHGO, JDZG, RGP, CMRC See Big Swings - RTTNews",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeW9TSjBBWlRTUk90R3J5bXBYcUhjTHdVdzlwcDJLM25fenlsYU53cllxbXV1STFseTFoWldaeGdsbS12YlJnLWZ3R251ZEVNaW1hWDZUdlN5Unk5c1pBOURxcDI1NHp0bVduNm1LYnk3NmhuOTJTNzJ0QXhmLXNNaGRmd0I1bVlvUkctVkdGS09mN3daWF9B?oc=5",
+       "source": "RTTNews",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "EHGO stock soars as thin-float momentum appears to outweigh limited fresh corporate news - Quiver Quantitative",
+       "date": "2026-12-23",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRURZc0gxUUpCVmk4UUhLZTlCdWlJaGlXUF96QnB1SkFhM1ZSWjRLcjZiVGxnRVFHYmNuZjVWTXZJNlpRZzNucDlQRU4yc0JnMmZ3WmVXV1JNSzREVXlET2l3emhhWVd0SVpkMmZIY1lDUHhXYVBqWEl5THc5UF8tRThMazlkSXgxSTRkWlQwVnQxenVwZ19KWTFka1JsSm1IQ0dSRmZ0OGdoRUQyR3I2REZtV3IxeW1Gc2JsMWl3?oc=5",
+       "source": "Quiver Quantitative",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": true,
+     "sellers": false
+    },
+    {
+     "ticker": "NFE",
+     "name": "New Fortress Energy Inc.",
+     "exchange": "NASDAQ",
+     "ysym": "NFE",
+     "market": "america",
+     "price": 5.2,
+     "low": 4.48,
+     "currency": "USD",
+     "change": 0.1845102505694762,
+     "vol_x": 0.91,
+     "vol_basis": "first30",
+     "vol_day_x": 0.91,
+     "buy_pct30": 0.626,
+     "buy_pct": 0.604,
+     "rvol_time": 8.312640353376416,
+     "value": 1605994.0,
+     "mcap": 71651621.0,
+     "sector": "Utilities",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": true,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:NFE&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "8-K New Fortress Energy Inc.: 8.01 other events",
+       "date": "2026-12-28",
+       "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000192/0001749723-26-000192-index.htm",
+       "source": "sec-edgar",
+       "official": true,
+       "items": [
+        "8.01"
+       ],
+       "tone": "neutral"
+      },
+      {
+       "title": "New Fortress Energy stock jumps as FLNG 1 resumes LNG output - Investing.com",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckhFdEc4RTdhZFh2OVhCSDFsQ1k3YU9oOXR0d3Ricml3LVhMMmhaU01ETV9aTHZJWkdncXcxcklUZE1HMlY3a3k2RHFPLXNrclVWU3dVX2dPM2tPSm9XR0NNVGxBcDdIMXFmbkdod2xtRk5fYWUyN0E5UkN4RG5HUDF1WDRJbk9fdlVSM2VndGJrbFZWSEhPNGN3dzFCQW5yc1p0UFY0eEZTSmNRVENhbUFDNFBzS2po?oc=5",
+       "source": "Investing.com",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "New Fortress Energy Inc. (NFE) FLNG 1 Resumes LNG Production - TradingView",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQVNVNVlwUUhEV0V4MlpWRFVXejhBcGI5SDdzYmRyZUdMR1B5blhUbVRCYWdlWEFHVllhZ3ZOclh1NWVNelRGdVMtLV9uQ3RuS2hpcWMzUk5rWHNnb0ZxLTJLcGFxU0YxWlhBUkZRMEY4SU14VjdZNUF5eWJXVTBTYl9MZ2lhX3RCbDNfcTc4eDdXanFRdE1kNHUwTDBuek9MVHg5QWE3c0V4U0stS1RDeDEzYXhuYTNpckJv?oc=5",
+       "source": "TradingView",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "New Fortress Energy stock jumps as FLNG 1 resumes LNG output - StreetInsider",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNalUwLUJtby1BOWZNbUs5VjBlZWJpbGZDeE52Y0Q4SGVLZkREVDBpOU1aMk9kMkNpRE9qdFZ0ZGdPUHdLaUVPSnZoT19jcjdJbnNwaTRMLWNsS1dsVkNjbGtTcUVwOFBMcVZQdXVobDRDejhTdmVITmpuMXlXSXltRlRndDNaWkwya1drdVNHemJqclBkczMzamhYNkRnWUpDZkh0RVpnRkNxSkFIWDZrT1F4ZjM?oc=5",
+       "source": "StreetInsider",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "New Fortress Energy\u2019s FLNG 1 Resumes LNG Production - StockTitan",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOclAxdGFVVnlyQmZGbVRnUWxqWHl6S2JwRlRmNWpsaElCWHc3Z1UzLW4tVE9ueGdXenVmU2xZN0FRcnliNk9WZmZ6MzZBdS16cFYzUmtPQ3BLNXd1X0JvV0ZaMG5xbk5XZUdnQnNYenpOd2s0cDB4aG9MeVVyQ1ZDN1dIVHVBR1Z1RWR4V2hiQjVhR1lLZGN5TWc1aVFPME1FTEtfSTJsbmQ0Y3c5WmdYLXNXYzctUQ?oc=5",
+       "source": "StockTitan",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Form 8-K New Fortress Energy Inc. For: Dec 28 - StreetInsider",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjlXVktDSENuT1RHUml6aDJ4WXVXdExpb2VSWVBqM2pSVlFMell0UzRuTVRHYlRMLUFJU0NNN1NuQXFkaHNFZUp1RlpGN01SM2lodE5YajdjZTZEOFJkUXp0eWhZUkFWV21PLURVLV9yRXF0MGp0UjRWR3R3VEQ2cC1PVFp1MDdSTkd4TTdTUkl6cGp0OEVrdFVfWGI3Q1k3WFNVV01R?oc=5",
+       "source": "StreetInsider",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "New Fortress Energy's FLNG 1 resumes LNG output off Mexico - StreetInsider",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGY5bTVnN3VhMDlLN2lnM21YOTZHR2dLMzZVUHY0aXVvMnFMNDZ5aGRKMl9MMWozbGFTMlc2UDNUV1U0ZkJrUXRtMlFiZTdXS2NzSUE1VFYzRUF6Ylk3V2tNRWhLQy1nTlBDanNic3ZYQUNJaHFmYWFYeWhidW5BY1RXejQyRVFqNU9WMEFRNng3Zm1URVpiay05Zkl2VDN2bmFOd3ZLTmREQk1FTjVXRmFocnQ4dE0?oc=5",
+       "source": "StreetInsider",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Form 8K New Fortress Energy Inc. For: 28 December By Investing.com - Investing.com UK",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLXMyYmZXcmlGOXAwak9LVERPdlZ2R1dVdVoyMjZTLXNrMnlOd01DaHdGUm1LNXhGY2FteU90ZVUyNU5sMTROQm5YbEUzZngxM1JDbDh3dnYwakZpeU5Vb2pubkFiM0swMzdWWkI5U1ZRcVBVQ0RNaHNnWkNaOUR5dmNvYkF6U1kzRWRmZkY1WHZ5YjR0Y0VXcXh2SG9xaExyQmVlZ3UzS251WFFu?oc=5",
+       "source": "Investing.com UK",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "New Fortress Energy's FLNG 1 Is Back Online and Producing LNG Offshore Altamira",
+       "date": "2026-12-28",
+       "url": "https://finance.yahoo.com/energy/articles/fortress-energys-flng-1-back-142000641.html?.tsrc=rss",
+       "source": "Yahoo Finance (source unknown)",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "New Fortress Energy (NFE) Stock Forecast & Price Prediction 2026\u20132030 - CoinCodex",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GUGxKV2JtdHVhS3ZaTDBfZ2EyT0hUOFQ5YzU3RC1iLUVZQXNhR19CZjZseW9KWlFCTG42ZHJiQ2E3UUJWSXdTbWJOS2QzVFJTN1UtanJkN091MXM2enc?oc=5",
+       "source": "CoinCodex",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": true,
+     "sellers": false
+    },
+    {
+     "ticker": "EGG",
+     "name": "Enigmatig Limited",
+     "exchange": "AMEX",
+     "ysym": "EGG",
+     "market": "america",
+     "price": 13.2299,
+     "low": 12.795,
+     "currency": "USD",
+     "change": 0.017684615384615434,
+     "vol_x": 0.83,
+     "vol_basis": "first30",
+     "vol_day_x": 0.83,
+     "buy_pct30": 0.456,
+     "buy_pct": 0.474,
+     "rvol_time": 5.811028231845686,
+     "value": 11020096.5731,
+     "mcap": 364067605.0,
+     "sector": "Commercial Services",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": false,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=AMEX:EGG&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Enigmatig Limited Market Cap \u2013 AMEX:EGG - TradingView",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fdEI1d3VobjVuM0hiTlpqSHQtTE01eFlNNFZJeHdWbEM4MUFxd0lGanZGRml2YUstVDdJYXhQMVBwUkpWeG56b0ZWbWRFdnFNZ1dGMFlkUndVY0liWFhfSWxGN0otbmlrQ2hTWVMxdjN5RDhFSnc?oc=5",
+       "source": "TradingView",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Enigmatig Limited (EGG) Stock Price and Data - Business Insider",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41R1ZzUGg3REJueTdtcnVZZE1HRko0WTlmSlZsT243c0g1OWpuTEVKSDUyS042R3NKaW1JNExXMEE2QUljS2VPRzM4NVNxMks0Ry1VRlJZR294Mnp3cEZRc3dETEIzY2M?oc=5",
+       "source": "Business Insider",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": false,
+     "sellers": false
+    },
+    {
+     "ticker": "XHLD",
+     "name": "TEN Holdings, Inc.",
+     "exchange": "NASDAQ",
+     "ysym": "XHLD",
+     "market": "america",
+     "price": 2.4299,
+     "low": 2.3,
+     "currency": "USD",
+     "change": 0.008257261410788301,
+     "vol_x": 0.76,
+     "vol_basis": "first30",
+     "vol_day_x": 0.76,
+     "buy_pct30": 0.629,
+     "buy_pct": 0.622,
+     "rvol_time": 3.7605770129961735,
+     "value": 3370900.6441,
+     "mcap": 40847527.0,
+     "sector": "Commercial Services",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": true,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:XHLD&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Owlswald and Spicie Forrest\u2019s Top Ten(ish) of 2026 - Angry Metal Guy",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcFdDV2dLN182U25LOGNCQkh1Uzh6MW1WR1VyM3Rhdk9RelpNbFI0Q0Q0WFZlUW1XYzZNYnBuYVY0eTJ6ZXhtdEM3ZjR1OEF1OUE5RHRGMXc2cmdPaHpUcGVWckNpN1lnVFlicFI1aWpYb3kzU01lRjI5aVpNY0tsMTQya2k?oc=5",
+       "source": "Angry Metal Guy",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Ten Top Smithsonian Stories of 2026, From a Lock of Thomas Jefferson's Hair to a Covid Climate Mystery - Smithsonian Magazine",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUWxYX0JSSTR1R1FwQ0FQc0x0R3ZMRE44MmJ1XzZXRkE4eHl1RThpNy1BS1RtQUQ4Q0h0VGRtWWZFOEhqWlJLOFFaemJXNmN1cGN0VUZUUHlyX2lxc0dHWUQ1V2xZeHZzZlBuQ19TM1JsZFZ0am5kWG5Pd2FBU0FNTHNaSzBFQVJoOFZUUDZSZmliSUVJcGlGRDNXMXdPU1Y2RVA1eG9aenZucFYzS1FOSl8zbE1lWFZEdU1TM3h5S2l2T0VMSGs5aVplc0Y3eG0tT0hFMW8wbklSbEJiRUwyMEJNbVI?oc=5",
+       "source": "Smithsonian Magazine",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Ten Things We Learned From Week 16 (Fantasy Football) - Fantasy Footballers Podcast",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkRBV016N0hOTUhrc25rSFF2R28tM183eWFfUkJvc0I4UXd0bWU2VnYtVkp4OXVHQzBSc1JvN081b1F1WlFzcmNvN2JsMFZXd0N1OC1GT2hVVnNQV1JVMGNjUzFYeE14V2J4WGxFUmc0aTB4NmFZRVBYb3RVUzBQSjdFbFpwYWpPREE?oc=5",
+       "source": "Fantasy Footballers Podcast",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Ten charts that defined the global economy in 2026 - The Times",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeDcwM2gtb0piSUp1MW80M1BRQVVKVjZqd2FrOUpkT2V3TWk5MHNBa3NMRm1MV0dNdG91VnpsREgwdnl3M2RNNFljdVZLZFkwWGw5WFhmczZ5YThMcWZMRFB5VmlsWS1QT0FXcUpHbENUdGZXaktfbFVwRWlwRFlpRFVtY0VaU1BHNUVNTWtiYUtPM1dSVUtuQjhZdE03Q3NJY3NWcjF0N0FqRjM0LTcxX3ln?oc=5",
+       "source": "The Times",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Ten most overbought energy stocks heading into year-end 2026 (XLE) - Seeking Alpha",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTlyaXVLdXNoelJ0ZmNZYzFrT0R1SVJWcEM1ZjNtQUFBS0ZiT1k0eUlhUkhiZlJ5aEtGbDlOcVlOckE0SE9fUktiTWMzV1ZsSjgtT3A5UThDZTEzTjVvbi1KWjJEU0Q1dDItSUlkWG5JRTg1YTRyeVRod09qRlloblBKUmhoQlFfc1FsSlZqakJMRXQ0aW1jX0hTNkNVTG8?oc=5",
+       "source": "Seeking Alpha",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Ten must-see photos from across Livingston County in 2026 - Belleville News-Democrat",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByNUNoQi1VME42dHI1ck01M1pyZ1hQVGVWWU1oOUg1cEhTZndQaVI3cWVLS1MxQUlRZFAtbEw4VGtLdnRLanRyWGFIYmg0Ry0wQUlwQS12dnlvY1h1blQ5ZUpKNDBVczY1dTJqalE2bW9RZ29aYVpv?oc=5",
+       "source": "Belleville News-Democrat",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "KBTX News at Ten(Early Edition) - clipped version - KBTX News 3",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc1l3Q19YTHNMNGJzV05LX0R1NjhUZWNQcWVVRU5mV25ObW9uOWJsbTVlQjYzVDJuRjhpNl9iWEx6UmVBZ2VBU2hSNFZRYkM3Y0FGYk9ONUFNZE0wVGxRdjlxUzM2WUdDbTNZdG5mOUQ0bFladUlRUmpjM0stR1ZlQUJmdXE5OHNH?oc=5",
+       "source": "KBTX News 3",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Ten most overbought energy stocks heading into year-end 2026 - TradingView",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRzB4UWh2VVl1cTdTM3E1eVB6d1pmcVU4bUtuSWVuUlFjX19nd1BrLXR5bERtNnBsZHBhOWlzVnlEUnpTYzFsdnRBcktsMXdKaW42QnNiY2pFUm9yY1UwXzVDbmFoZ1FOYjlPTGx1dDdyOENVSENTRE8wenFhZHpDdlk2MjdubWw1QURlQk9FN3pXTUhLTXNvVnRyOVotekUwa2Q5Nm1sSk5uMTc3UVY2dHdZQTFXcGN4d005VURXaE8?oc=5",
+       "source": "TradingView",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Ten months of \u2018Operation Epic Fury\u2019 - WOODTV.com",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RUUNXcTl5YTlES0Z0R2lmTW9HVE1IX2VoNVVJY0lnVndKa0kycHJ2bkFQc3J6WHd3di0zX1VuWTNvb25CQjAxVE1zWmM5SGpDb0hVZGxjb2xKZ1BhX2ZkSFQwNV8wdE85MDZWX2RjUXhMZVdDWkEyM0lKSDI?oc=5",
+       "source": "WOODTV.com",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Ten Illinois Laws Taking Effect Friday, from Junk Fees to AI - starvedrock.media",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObkVuNTF5NklxZUYtUm9DQVZrUDFZQlpsZlBZa0ozWHplUkZtQ201Y0dNVUdTcHNzRlhSYVVYODNHN3VrOXoxaWd2RW1jVlBaVGFIdnB1RDZ6VzJuaWtVcXNkdDlkY3o3TTF5bWxTRTN6VEM3bm0xaVpNdmtkX054VHN6UUsyaktXS0hfN3ZxMlV6SXI4QkZVSzc2S0Q4cG1qbUhYOW9GYzV2UlY2Z0VMbTJqaGRCLTZmMnVvOW9nT29wZjd2TDZvUmlSOURWbDMxX3lCWkc1U1hXRnJ2?oc=5",
+       "source": "starvedrock.media",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": true,
+     "sellers": false
+    },
+    {
+     "ticker": "AREC",
+     "name": "American Resources Corporation",
+     "exchange": "NASDAQ",
+     "ysym": "AREC",
+     "market": "america",
+     "price": 1.934,
+     "low": 1.82,
+     "currency": "USD",
+     "change": 0.08044692737430163,
+     "vol_x": 0.65,
+     "vol_basis": "first30",
+     "vol_day_x": 0.45,
+     "buy_pct30": 0.644,
+     "buy_pct": 0.627,
+     "rvol_time": 2.966902945444527,
+     "value": 2378301.688,
+     "mcap": 191530761.0,
+     "sector": "Energy Minerals",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": true,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:AREC&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Why REX American Resources (NYSE:REX) Is in Focus on the NYSE Composite After the Farm Bill's E15 Win - kalkine.com",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQy1EYWRWVzhtMm9WcXZLdGxEUkJIWi1RZGJzcWphNDR4WmJXZzNVM1VBM1lERm5yblBjY3I3N2c1RVcyNEtNOHI1Q3YzMWFfQzlscEo4RnRTakUzb2ZkY2xYaDN0T2MzTG9TLVAxNzluMFp1cVRqM1dENTJMSVQyZ0szZ1k4YnA5dE1YOXpuUlpXS2wwWWd3R3lhcXBVb25CZDFMak52ZlBMSmc3dVV2MURqeEVFSS1tQVBka0laWmdOLW9jMzZfUA?oc=5",
+       "source": "kalkine.com",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "American Resources Stock Price Forecast. Should You Buy AREC? - StockInvest.us",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xTTR0T0JNZXhGR2plRl9zNll6X3V1N3dGNXNsaC0zcGJ4TTZlSEQyRnNXdXNvZXFzV19INzF6Z0dFZ1JRandNbg?oc=5",
+       "source": "StockInvest.us",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "American Resources Corporation Market Cap \u2013 NASDAQ:AREC - TradingView",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wUW1KZFAzUGFhV0xYdFF1TUV1WldJd2d0ZGYzV3BIQWhqN1FlbWphUkZ3TWl4REJCVFFBdjdKS0t5SzR3LXJSM2pPU2dnWHVkUTlIaTk3elFXd29aRFpvMTRSNEpsNFNsdjdOSFdFR2gtUnBfY2J5bjB3?oc=5",
+       "source": "TradingView",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": true,
+     "sellers": false
+    },
+    {
+     "ticker": "WEC",
+     "name": "WEC Energy Group, Inc.",
+     "exchange": "NYSE",
+     "ysym": "WEC",
+     "market": "america",
+     "price": 118.24,
+     "low": 118.08,
+     "currency": "USD",
+     "change": 0.0032241642626845025,
+     "vol_x": 0.38,
+     "vol_basis": "first30",
+     "vol_day_x": 0.39,
+     "buy_pct30": 0.163,
+     "buy_pct": 0.193,
+     "rvol_time": 0.540521048074101,
+     "value": 92582038.24,
+     "mcap": 38775037404.0,
+     "sector": "Utilities",
+     "holding": false,
+     "extended": false,
+     "near_high": true,
+     "longterm_down": false,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=NYSE:WEC&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "WEC Energy Group, Inc. (WEC) Stock Price and Data - Business Insider",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Wc3pLODQ1dThUemJpemo1TGV2Yzd4dmxDZjZRdEhZaHVSb013MEt2SFVrSWRpWXZ5ZWp4Vkg5ZV9YRERkVHVyc21YejFSWldMUzNCcTlGYVM5bjZPdXg3ZDRRSXNaMEk?oc=5",
+       "source": "Business Insider",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "WEC Energy Group Inc. stock underperforms Thursday when compared to competitors despite daily gains - MarketWatch",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONVEwYktFV0ZsLWpBUzZkN2hGTlZ3eTQxN1JwWlZ2ZlFxUnJkelFjeWpqdVEzeU9SU3JveXllRktFdlg5SGxnXzRDNGxTTEI1OEx1WG0ydk5qWVJQZHlSSWFfUTBuX0hDVFU2VWZCM0JUY2FqTWZka3VUdG5obTRYYW5VS1VtZmJGcUdmMmdrVkZ6SkNMRjhtV2NhTTJETmVnSTFaQUx0d1Fxcmk4VmZUV1dFbklhUDFLWlFqSEl5VE9CanVvOFF0NVp2QzZGejVfdUc4dWRTdmd0QzFBaFVaNFBiNHBSRnBfWVVhWXNHVQ?oc=5",
+       "source": "MarketWatch",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Wec Energy Group Stock Price Forecast. Should You Buy WEC? - StockInvest.us",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FQXJrczBYSi02Z2oycFhCb2NJVjBxV1RyWHhsSVhOSXFUQzZqSmNfQlRialdIZ1NFVmlXMkdtY2U2VUJhUTU0?oc=5",
+       "source": "StockInvest.us",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "How Many Shares of Southern Company, WEC Energy or Duke Energy Pay $1,000 a Month in Dividends? - TIKR.com",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUU52NmxWcVJOZmM1QzJQdnlxZzhzN1JQVlFvTkExN0ptQU5WRGVSNEVacVZ5RS1fbUMwUm9UZU9wVE83SS1nSlZwNjFqSGtKWWJpblVCSTBFRXN4SzdFRmpZanJobmRUQk1UNUFIOXRTS3l1WTRzY0tFSUxDMmxQcnZXakZJSXNkUVdBck1scnRCTHRhemJYMEVYNGRVV2E5MVhhd3RySFd1U1NwZGNkWTVGR1ZCaDcz?oc=5",
+       "source": "TIKR.com",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "WEC Energy Group, Inc. (WECE.VI) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFUE5Sd1phc2g5ODBpMzBES3hTSkUtcGVNcVpOemtjb0lWcElvckNzeE9NZXJRNU8zRkxVM3BqSUsyTFMxQmw2ZlFjLUhaVm91TVhQWWRQMEJQOWdWYUJJUjNIVQ?oc=5",
+       "source": "Yahoo! Finance Canada",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "How Many Shares of Southern Company, WEC Energy or Duke Energy Pay $1,000 a Month in Dividends?",
+       "date": "2026-12-24",
+       "url": "https://www.tikr.com/blog/how-many-shares-of-southern-company-wec-energy-or-duke-energy-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261224-v2pc7wq9",
+       "source": "TIKR",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "WEC Energy Group, Inc. (WECE.VI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+       "date": "2026-12-23",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04SzQ3WFJMOWo2eWg3VnBqZE1KSFdtTHF1eDgxRW5maV9YOFZWZWNWM1dpR3BIbDk0dG5YMWZDUlFZbmpvRk5GZURUTGNxMGxCUi1TVTJB?oc=5",
+       "source": "Yahoo! Finance Canada",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "How Many Shares of Southern Company, WEC Energy or Public Service Enterprise Pay $1,000 a Month in Dividends? - TIKR.com",
+       "date": "2026-12-23",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZUNJVGJqZEVsODhjaldzOXBWWm41eXVuOUpSNlN3S1FUeWlTS1FLcmk1RjBvSVRGb3Y5QWNEeFhvaU15Tks2Y0JRbENOcWR5WGtjcXQ1cjdPdHpqOEszNmhGVXB0b1ZuUXB2UE5vbGs0aXZmQmUzVG9VRFRwV2pCZTIxV1JlYWtsT2gtQnhxQ013Q0FFREFsdGw0TENJcWhJaFBmckpSMnRtbTRzMVMxM0hhLXdoRzBmcnZCVmFReXdvMzhsTUZrQlowNA?oc=5",
+       "source": "TIKR.com",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "WEC Energy Group, Inc. (WECE.VI) interactive stock chart - Yahoo Finance UK",
+       "date": "2026-12-23",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zcDhhMV9yM0RYRTZUaDVCWEFjOVZ3aF9UVDVwMUNoN2Znd1d5ekNMZHNFSTZEbHVZdzNTb2dFaHlmd3NLS3FoT0NRQ2FRNmxramE2NENvUEhNXzNUZUE?oc=5",
+       "source": "Yahoo Finance UK",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "WEC Energy Group, Inc. (WECE.VI) company profile and facts - Yahoo Finance UK",
+       "date": "2026-12-23",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tYU5udk5FVFNXSU83akowUkhKdWZtYlJZMEp5Y3NtcmRlNVZLQm9IMlAycXRVc0JHa21jdDU2WURQMVlxOV9mbUpiQkhZUGZyWVNOVy1NR3U5T2dIc2I1Yw?oc=5",
+       "source": "Yahoo Finance UK",
+       "official": false,
+       "tone": "neutral"
+      }
+     ],
+     "buyers": false,
+     "sellers": true
+    },
+    {
+     "ticker": "LLYVA",
+     "name": "Liberty Live Holdings, Inc. - Series A Liberty Live Group",
+     "exchange": "NASDAQ",
+     "ysym": "LLYVA",
+     "market": "america",
+     "price": 114.25,
+     "low": 112.0625,
+     "currency": "USD",
+     "change": 0.015645835185349854,
+     "vol_x": 0.38,
+     "vol_basis": "first30",
+     "vol_day_x": 0.38,
+     "buy_pct30": null,
+     "buy_pct": null,
+     "rvol_time": 0.9135115504644191,
+     "value": 4598448.25,
+     "mcap": 10653593896.0,
+     "sector": "Consumer Services",
+     "holding": true,
+     "extended": false,
+     "near_high": true,
+     "longterm_down": false,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=NASDAQ:LLYVA&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [],
+     "buyers": false,
+     "sellers": false
+    },
+    {
+     "ticker": "CHWY",
+     "name": "Chewy, Inc.",
+     "exchange": "NYSE",
+     "ysym": "CHWY",
+     "market": "america",
+     "price": 27.14,
+     "low": 26.77,
+     "currency": "USD",
+     "change": 0.010424422933730497,
+     "vol_x": 0.37,
+     "vol_basis": "first30",
+     "vol_day_x": 0.37,
+     "buy_pct30": 0.298,
+     "buy_pct": 0.319,
+     "rvol_time": 0.6682950004403888,
+     "value": 88845205.46000001,
+     "mcap": 10551383848.0,
+     "sector": "Retail Trade",
+     "holding": true,
+     "extended": false,
+     "near_high": false,
+     "longterm_down": false,
+     "chart_url": "https://www.tradingview.com/chart/?symbol=NYSE:CHWY&interval=D",
+     "lists": [],
+     "owned": false,
+     "news": [
+      {
+       "title": "Chewy\u2019s Outdoor Cat House Gives Feral Kitties Their Very Own Luxury Condo - PetHelpful",
+       "date": "2026-12-28",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFBWbVZqNy1RTjU1aXdiUHJPeE0xTmVSOTg5VW5xb3hoZkpGbDJTVHdZdFU4c2NYQ3JsMzVmRzJ5MHNZY0gtc1ZuNHN6UHJYcnhCSEx2ZTJMaFZieWd4NUI3WVJiOW95M3FXeDVwYldOZmhYZXoxdlJLOW45S2RsdVp5c0RQWTA?oc=5",
+       "source": "PetHelpful",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Chewy\u2019s Quirky Swiss Cheese Cat Bed Doubles as a Hide-and-Seek Playground - ParadePets",
+       "date": "2026-12-25",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzQ4djVEUjNmV0NSLUVuLVRFdjZYd3dJVnJNQ1JHbk9lTVdlekh4NFVaQjN3dDJwakZ2MEtTVUQ3NWNQb3RJakRJRjhfdk1tVWJBdHc5VjlOd3FoM0dHUlB1N0JoaEN4aU1OM1hGdl9aYUJqakJHdkpQWHR4cHVhVXlRUHZ5RU5jSnA2NFAwVQ?oc=5",
+       "source": "ParadePets",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Chewy Christmas Commercial 2026: Is the Dog Real? - Digital Boom",
+       "date": "2026-12-25",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYTjF1bk1DZVQ2Q2pJVWszYXFpNFZtZzJaRUJVY3BCdW0yRjBaNXFjTEdlTjhJWjRYdmlCbF9PVHg0ZG8tQ05IeFZPTnZPUnl2V245ZTY3R1JMSDE4YjY0VkFId2E0cndKTGRjemhLcw?oc=5",
+       "source": "Digital Boom",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Chewy, Inc. (CHWY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LZkNpb1prS2VpNFB1SVBhRGtDR3ZtV2taSEh1bkQteXgzdXNjMDZyZFRLVzA0MzhMX194c3lBQm5YVzViVUEyY3VzSl9qVm9Vc2c?oc=5",
+       "source": "Yahoo! Finance Canada",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Chewy, Inc. (CHWY) Stock Price and Data - Business Insider",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFSDZVZXNRM29xUDZuNkRMTFhhV0ItQ3JUVGZuaGx5bHJlUnVSMXNMdno1UzRqNmUyVmZIYWpyelVydnhwQUl2RGpFeVJFRE9nbHZ5RDR5bHk1ZndEbWxQaWZzQk45NjBw?oc=5",
+       "source": "Business Insider",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Chewy (CHWY) Stock Still Looks Rich On Its $200 Million Buyback - Yahoo Finance",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX0xPVmlJaXlIQ05Rc01VM1l4WGh1VFV1NjViQVlUVnJSdkxNQUNtemtZNFBYcUp4QmN5OG9yRF8yNFhZOG5yb1FFN3FlNE1wM3lOY3hWM0h0dFRIRFZ0UHhjMEhLTWtRbzdOeHdta2hLRE03SURPU3hCMkhxejBDX2tGaHBoVHBSWlFpb2pJS2p6XzZTdDBTRA?oc=5",
+       "source": "Yahoo Finance",
+       "official": false,
+       "tone": "chatter"
+      },
+      {
+       "title": "Chewy\u2019s Charming Bakery Cat House Is Perfect for Kitties Who Make Biscuits - PetHelpful",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcVBnR21SVlh1WjlBX0dIMXd3WlV4NXdhNEdHbkJ5R21zRG9DQXQyWEdBeVh4Vm1xTjBWdWxLaXVYYlU2ejdqUVFNaUI3X3VjRkxkdDhXU1RzeVZDdUpOR01LenhkZ1JMamFvUDAzOVcwdjdVZ1Zad0xSZV9wLXgzV3ZxYW1ibWNaV0E?oc=5",
+       "source": "PetHelpful",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Chewy (CHWY) Short Interest & Short Float | Updated Dec 2026 - MarketBeat",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYRmhJUkhSU1d6SURIb0lPZWJRRkd5SXVJbHNyRmZoZEQxWnU1VTJJd2lJczl0TXhkelBJeGJYSXBwMWwtejFDSm1rNFZCZGs0RG1TMER6OGNsWFkxa2lqZUxlYTJValNZdk1j?oc=5",
+       "source": "MarketBeat",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Top Chewy (CHWY) Competitors 2026 - MarketBeat",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52QlBtTTVjV0VJV0lzOFNJdWRoMHh2OV9ET2xSa0ZRbGZEU2dLQlpyQy0zRFUzZmVRRWZRTVNfNW9BeWFUSF9VWFZXQ2gzMnRZdDFuRHdYVFd6eEFIdkNmTXljXzNyaTk0NE9tc0Y3SFVvb014OTRaZjNHcnNvZw?oc=5",
+       "source": "MarketBeat",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Chewy's $200M Buyback Meets a 36x P/E After 32% Surge - JournalArta",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2Jyb1VzdHlQWUVweTZiRU45c0FaczkxckZhNGxSZnd4M2pSQy1RMEpUeWNZenRfQnk2bllsU2twb2pWd0VNNE1ReHdiUVRIVl84anNLblNQaTVOeG1xYjdBU0pBdTEyc2Z1azFuRlpxNTI0bklOXzNEN080Szd2ZmlVclc5MnY3bW1aS2ZTWFV6OVlfNVI4Vnd4bmZEejlqZ0U3T2dYek9WMGN0TGFZV0NtSVFBWFBBOUV1eA?oc=5",
+       "source": "JournalArta",
+       "official": false,
+       "tone": "chatter"
+      }
+     ],
+     "buyers": false,
+     "sellers": true
+    }
+   ]
   },
   "canada": {
-   "date": "2026-12-25",
-   "time": "Fri 25 Dec 10:15",
+   "date": "2026-12-28",
+   "time": "Mon 28 Dec 10:15",
    "picks": [],
    "quiet": [
     {
@@ -39,34 +818,18 @@
      "owned": false,
      "news": [
       {
-       "title": "Quebecor Inc. Class A Market Cap \u2013 TSX:QBR.A - TradingView",
+       "title": "Quebecor Inc. (QBCRF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+       "date": "2026-12-25",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VLWY3X3JWZ0RTZmpWeEN4WW12TmhIZGR1ZFlzQjhZcnJ6UElJV1B6VnJObzBQTEg4VXRkRGttOTA5eFBFUTZLSXZmMzZMR3RRbHpF?oc=5",
+       "source": "Yahoo! Finance Canada",
+       "official": false,
+       "tone": "neutral"
+      },
+      {
+       "title": "Quebecor Inc. (QBR-B.TO) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada",
        "date": "2026-12-24",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBueS1vd0lqSFc0UFZvN3pLY0VpY1lCSkpIZlQtRlgtVzdMUHpwY1kzLWptaWNVdnVaLWxxMW5qTzBtVmZwVzg0UGtETnpMWklZUl9CbFFHa1pkT2JRTERFVllMM0x3cGFMeVo3TlRhU3ZGclM1aW1F?oc=5",
-       "source": "TradingView",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Quebecor Inc. Class A Dividend Outlook: Can Cash Flow Sustain Payments Through the Next Business Cycle? - kalkine.ca",
-       "date": "2026-12-23",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdmdlcUUtRGpWZEdXb0NCQ3pMTHFMbFl5Z0lBNFhKMlM0X3U4ZnA1WTNFTHktM21veUdxT0MtREo1dGR6Ti1fM0U2azhRZ2lSTkF0LWgyQzdMREVvLU1sWGVjVmx5N1E3STVFYk5CWlpMNVA5c2ptN3VWb1l2WWJVakJTOE5MZ0ZfeElOWkhWVHBzeTFSMndrVmozMGFfN0ZuSzlQUk52VDNKbzZCeWVrMVZSS0o5UkE0eFZvUDhsRHhoSFU1RnZidnpLQWdTZ2p5RTdUQ1dQcw?oc=5",
-       "source": "kalkine.ca",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Quebecor Inc Class B Sv (QBR-B-T) Stock Price and News - The Globe and Mail",
-       "date": "2026-12-23",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oT0JEOTIybkRvYzU1SVN6cGx5M0tja2ZYaWFtUjdKUGFUYWhoRU92OV9SbmZ1bnRzRkk4VWg1eHI1d3dpRkFQa1p3SjdyQzdJOEZ3dnBLcjZfZ1pNUi1LbTVubTBMOG05b2lIb2x5aEZmb00?oc=5",
-       "source": "The Globe and Mail",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Quebecor (TSX:QBR.B) Business Profile For TSX Watchers - Kalkine Media",
-       "date": "2026-12-23",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmt2Nl9faUNTRnZheUU4QW9rbDdDLVZhYWt2bE5jdFN6aXVvbmJpMkphNVNCb0RzbEN6NFZYRFlZSUxPZzJuV3FCbXQ5NVpQOVFTLXVlWS1PQ0wtQ1JlWUJYd2c4M0xGeUJCV2FrTGxZX1Y0R1ljV2ZVUlN4Qm5FQ2l1eTJaOC1BZHRjMkdDVUJ0RWc0cW1MWlRuMHJod2Zr?oc=5",
-       "source": "Kalkine Media",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JX1lMUm0yTWRjaVdFUGt4MTBpYm1EdU1SekRfZFE0Qjd6ZlYtWXdDOXdWSkdwb1JsT2NBc1BEOTdHeFhra2VHUXVUTUxtTG1hZzA2SjFkT05mMkh4WE9lMkZR?oc=5",
+       "source": "Yahoo! Finance Canada",
        "official": false,
        "tone": "neutral"
       }
@@ -102,26 +865,18 @@
      "owned": false,
      "news": [
       {
-       "title": "(CJT) Investment Report (CJT:CA) - Stock Traders Daily",
-       "date": "2026-12-23",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU0dQQlNxamlfZl90X1dqR3JNdThKU2NNRUFFS3dYXzkzMVFyTG5SRHo5R0s0cVJvZTdRelFoZ0x5ZlhjTFBNelN6S2duOHBCLXB3endPY0VxWEJBY0RPNlNuZG9ZMFN2cTZka0YxR3k1OFh6R3dfeUgtYTJWSkd6aWZYMnVnUQ?oc=5",
-       "source": "Stock Traders Daily",
+       "title": "Cargojet Stock Price Forecast. Should You Buy CJT.TO? - StockInvest.us",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EcHlJWkw5aXlZTWhQRWxySjBLWnJCdEhyS0FIMEpIb3ozcWtfczFjY2JTMXl2c1RxclUzY2QxYTlLdGRYbFRPRExDaw?oc=5",
+       "source": "StockInvest.us",
        "official": false,
        "tone": "neutral"
       },
       {
-       "title": "Cargojet Inc. Market Cap \u2013 TSX:CJT - TradingView",
-       "date": "2026-12-22",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vWFdMNGc4Nk9ldEpOMk1RMHNmamp0cnIyU2FaWlgwZDBkbHQwc1JaZXB4UTk2LUNkZ0E0U3FrcnlnUzZGZ3FtYlduTWptVHZwUjg1Y2JzYzdmQ09JRkR2QWVZR3ZOd01IamRnRzFmVnZIQzI3?oc=5",
-       "source": "TradingView",
-       "official": false,
-       "tone": "neutral"
-      },
-      {
-       "title": "Cargojet Inc. Market Cap \u2013 TRADEGATE:CJ8A - TradingView",
-       "date": "2026-12-22",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnZlpvdlJEV1VfdTZucHlsN1NKSzczMlAtSXNGWVkyNzRialAwX3NQcHRLTGNNQlJDTlZ5VVVybExPeGsxZFhrRXNQdFRUTjNaY1ozM1p1elQzdGxqclVKOVA1ajA0OTBSYlNCQ05ydEQzSlhLa0MwcU0zX05WZw?oc=5",
-       "source": "TradingView",
+       "title": "CargoJet Plane Landing - 12/23/2026.Saw a #CargoJet plane landing to Winnipeg James Richardson International Airport last night, and the airline company has a small history with it's predecessor, Canada 3000 Airlines. - NewsBreak: Local News & Alerts",
+       "date": "2026-12-24",
+       "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPbkxVRm1ISURDZnd6WHZKa0hIbE1TSUhUQ0t1RTFZV0w5aXQyTVJqcG9aUGE3UlJyQlR2NDZyWU5rNlU0dUZmdzRvdzdtZlhQSEZiVkVUNWZWNkd3Q1FmeEV5R1BEUlBUQ3pjdm1HVDZlTmhtWHhBYWNnRjFYOGF5RlhrN0o3VFpfb0txaUlGUW0zek9BMHVmRzlXOElYeWJnQnkxbFByUXFmWTNidHUwbF95ZTJ0bEhlaGdhLXFfc3JjaGVTaEMzaHUwUzFZN05NaGt1azFwTXhQcEZpbDVOZG9iejd6Ukp5MGdNSWRrWkJ6d0dDTTZmMHFFVUdPNWcwRkRZYTk0dTRIYnc4VWRDSXU0WVpVQy1wbzk4UjJHeWJBRUlVenY2WjZVRlJEbmxheGJEOF9nU01UMzd3T2NISy1ZS0hISnE5SS1CVmI1aUhPVXhXWDZXemg4RzEtaGdZNU9ndzlVM2hCM090SHloa2Q4dVdMajA4dFZFZWNDckdUbVRvemliZw?oc=5",
+       "source": "NewsBreak: Local News & Alerts",
        "official": false,
        "tone": "neutral"
       }
