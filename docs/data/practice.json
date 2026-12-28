@@ -194,18 +194,6 @@
  ],
  "log": [
   {
-   "time": "2026-12-08T15:50+00:00",
-   "text": "SAIL: Claude: catalyst (strength 3/5): Official Q3 results show SaaS ARR growth accelerating to 37% and AI-driven ARR beating its year-end target early, with revenue up 17%, though adjusted EPS was o"
-  },
-  {
-   "time": "2026-12-08T20:51+00:00",
-   "text": "Day trading finished: 0 trade(s), total +\u00a30."
-  },
-  {
-   "time": "2026-12-09T15:01+00:00",
-   "text": "Added MBX to today's list at 10:01 New York: 2.0x a normal day's volume in the last 30 min; news: MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Tr"
-  },
-  {
    "time": "2026-12-09T15:01+00:00",
    "text": "Added AVAV to today's list at 10:01 New York: 1.1x a normal day's volume in the last 30 min; news: to be read: 8-K AeroVironment Inc: 2.02 results, 7.01 Reg FD release"
   },
@@ -512,6 +500,18 @@
   {
    "time": "2026-12-28T15:01+00:00",
    "text": "Watch list sent: none"
+  },
+  {
+   "time": "2026-12-28T15:17+00:00",
+   "text": "Added DRTS to today's list at 10:17 New York: 0.9x a normal day's volume in the last 30 min; news: Alpha Tau Receives Marketing Approval for Alpha DaRT\u00ae in Locally Advanced or Met"
+  },
+  {
+   "time": "2026-12-28T15:17+00:00",
+   "text": "Added NMAD to today's list at 10:17 New York: 0.6x a normal day's volume in the last 30 min; news: to be read: 8-K NOMAD POWER SOLUTIONS, INC.: 1.01 material agreement"
+  },
+  {
+   "time": "2026-12-28T15:17+00:00",
+   "text": "NMAD: Claude: no catalyst (strength 1/5): The official release covers Series D lock-up and leak-out terms tied to roughly 50.4m conversion shares against a $60m market cap, which is an overhang and dilu"
   }
  ],
  "done": {},
@@ -528,14 +528,23 @@
   "max_open": 10
  },
  "start_value": 5000.0,
- "updated": "2026-12-28T15:11:39+00:00",
+ "updated": "2026-12-28T15:21:49+00:00",
  "day": {
   "date": "2026-12-28",
   "buys": 0,
   "sold": {},
   "skip": {},
   "finished": false,
-  "list": [],
-  "watch_sent": true
+  "list": [
+   "DRTS",
+   "NMAD"
+  ],
+  "watch_sent": true,
+  "claude": {
+   "NMAD": {
+    "ok": false,
+    "reason": "Claude: no catalyst (strength 1/5): The official release covers Series D lock-up and leak-out terms tied to roughly 50.4m conversion shares against a $60m market cap, which is an overhang and dilu"
+   }
+  }
  }
 }
