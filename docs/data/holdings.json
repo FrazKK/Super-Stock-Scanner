@@ -1,12 +1,12 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-29",
  "holdings": [],
  "markets": {
   "america": {
    "state": "down",
    "text": "Downtrend: index below its 30-week MA. Most breakouts fail in weak markets, so go small or wait.",
    "bench": "IWM",
-   "change_4w": -1.7
+   "change_4w": -2.7
   },
   "canada": {
    "state": "down",
