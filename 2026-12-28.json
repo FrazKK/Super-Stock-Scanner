@@ -1,0 +1,6426 @@
+{
+"date": "2026-12-28",
+"count": 400,
+"items": [
+{
+"source": "prnewswire",
+"title": "Robbins LLP Urges BA Stockholders Who Lost Money Investing in The Boeing Company to Contact the Firm for Information About Leading the Class Action",
+"url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-ba-stockholders-who-lost-money-investing-in-the-boeing-company-to-contact-the-firm-for-information-about-leading-the-class-action-302975619.html",
+"time": "2026-12-29T03:45:00Z",
+"tickers": [
+"BA"
+],
+"t212": [
+"BA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T07:00:43Z"
+},
+{
+"source": "prnewswire",
+"title": "CTVA Investors Have Opportunity to Lead Corteva, Inc. Securities Fraud Lawsuit",
+"url": "https://www.prnewswire.com/news-releases/ctva-investors-have-opportunity-to-lead-corteva-inc-securities-fraud-lawsuit-302975526.html",
+"time": "2026-12-29T02:20:00Z",
+"tickers": [
+"CTVA"
+],
+"t212": [
+"CTVA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Robbins LLP Urges EYPT Stockholders to Contact the Firm for Information About the EyePoint, Inc. Class Action Lawsuit",
+"url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-eypt-stockholders-to-contact-the-firm-for-information-about-the-eyepoint-inc-class-action-lawsuit-302975571.html",
+"time": "2026-12-29T02:11:00Z",
+"tickers": [
+"EYPT"
+],
+"t212": [
+"EYPT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Robbins LLP Urges BBW Stockholders to Contact the Firm for Information About the Build-A-Bear Workshop, Inc. Class Action Lawsuit",
+"url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-bbw-stockholders-to-contact-the-firm-for-information-about-the-build-a-bear-workshop-inc-class-action-lawsuit-302975569.html",
+"time": "2026-12-29T02:06:00Z",
+"tickers": [
+"BBW"
+],
+"t212": [
+"BBW"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "Nasdaq Halts Megan Holdings Limited",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVhuamFOdEs2RktjRS1jaHptMzBoV18tbEtvc2wxSnpEemxMU2JneW9jMUFhbV9mbWE1RS1kWHFQTjFyMkxYOEdzNFNVZWRmTnd6djRDeUVSVDY0aWZKNU9GSnpNU0MzeWd4bHpDeVlQcVIwaUpOazFZSmtMVHBCVS1PMW9DZHdWUXJoLUN5Vldqa1J6UENISmswOUowNTFNeVRhN05abUp3RWJ4NS1R?oc=5",
+"time": "2026-12-29T02:00:00Z",
+"via": "google-news",
+"tickers": [
+"NDAQ"
+],
+"t212": [
+"NDAQ"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Robbins LLP Urges PTLO Stockholders to Contact the Firm for Information About the Portillo's Inc. Class Action Lawsuit",
+"url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-ptlo-stockholders-to-contact-the-firm-for-information-about-the-portillos-inc-class-action-lawsuit-302975554.html",
+"time": "2026-12-29T01:21:00Z",
+"tickers": [
+"PTLO"
+],
+"t212": [
+"PTLO"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "NuScale Power Corporation Class Action Reminder - Robbins LLP Encourages SMR Investors to Contact the Firm for Information About Their Rights",
+"url": "https://www.prnewswire.com/news-releases/nuscale-power-corporation-class-action-reminder---robbins-llp-encourages-smr-investors-to-contact-the-firm-for-information-about-their-rights-302975558.html",
+"time": "2026-12-29T01:16:00Z",
+"tickers": [
+"SMR"
+],
+"t212": [
+"SMR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Robbins LLP Urges MDLN Stockholders Who Lost Money Investing in Medline Inc. to Contact the Firm for Information About Leading the Class Action",
+"url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-mdln-stockholders-who-lost-money-investing-in-medline-inc-to-contact-the-firm-for-information-about-leading-the-class-action-302975547.html",
+"time": "2026-12-29T01:10:00Z",
+"tickers": [
+"MDLN"
+],
+"t212": [
+"MDLN"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Robbins LLP Urges MNTK Stockholders Who Lost Money Investing in Montauk Renewables, Inc. to Contact the Firm for Information About Leading the Class Action",
+"url": "https://www.prnewswire.com/news-releases/robbins-llp-urges-mntk-stockholders-who-lost-money-investing-in-montauk-renewables-inc-to-contact-the-firm-for-information-about-leading-the-class-action-302975552.html",
+"time": "2026-12-29T01:08:00Z",
+"tickers": [
+"MNTK"
+],
+"t212": [
+"MNTK"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Youlife Group Inc.'s Lanyu Xingtu and Galbot's AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection",
+"url": "https://www.prnewswire.com/news-releases/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into-strategic-cooperation-to-advance-global-embodied-ai-data-collection-302975236.html",
+"time": "2026-12-29T01:00:00Z",
+"tickers": [
+"YOUL"
+],
+"t212": [
+"YOUL"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Kinross Gold Corporation Class Action Reminder - Robbins LLP Encourages KGC Investors to Contact the Firm Before January 5 for Information About Their Rights",
+"url": "https://www.prnewswire.com/news-releases/kinross-gold-corporation-class-action-reminder---robbins-llp-encourages-kgc-investors-to-contact-the-firm-before-january-5-for-information-about-their-rights-302975553.html",
+"time": "2026-12-29T01:00:00Z",
+"tickers": [
+"KGC"
+],
+"t212": [
+"KGC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "accessnewswire",
+"title": "AI Financial Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNODRPX1lsOTlJc0NndTZMdXpMaXowRzBEVURoNzZOR2RjNGRuY1RTU2xKNUlpY096NjBVQzdzam1DSlV3aEg3VENVazFrUXBqV2QyeTRvanMwM3ZzZUpvNlFnaVpiSWtzQ2xlSWxCRW9OMDlCa21qSjRxeHhORG80VUlzZWt1TjViZWhJWFA2TUVLQnVub29MZHptdlA4eEs2UGx1RENMVGlmODE0YnUtZVl6VjhpYjBsUEVMaE5qb2hOeGgxcjNWZ0lGYlgtMUVKSWRwdk84LU0ydkpWQlFoSjVyZEI?oc=5",
+"time": "2026-12-29T00:45:00Z",
+"via": "google-news",
+"tickers": [
+"AIFC"
+],
+"t212": [
+"AIFC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "What Should Fervo Energy Company Investors Know After 71% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline The Law Offices of Frank R. Cruz today announced a class action lawsuit against Fervo Energy Company (\"Fervo\" or the \"Company\") (NASDAQ: FRVO) on...",
+"url": "https://www.prnewswire.com/news-releases/what-should-fervo-energy-company-investors-know-after-71-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975505.html",
+"time": "2026-12-28T22:35:00Z",
+"tickers": [
+"FRVO"
+],
+"t212": [
+"FRVO"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K AI Financial Corp: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/862861/000149315226058522/0001493152-26-058522-index.htm",
+"time": "2026-12-28T22:29:04Z",
+"tickers": [
+"AIFC"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"AIFC"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K NRX Pharmaceuticals, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926040778/0001437749-26-040778-index.htm",
+"time": "2026-12-28T22:27:58Z",
+"tickers": [
+"NRXP"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"NRXP"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Swarmer, Inc: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926141047/0001104659-26-141047-index.htm",
+"time": "2026-12-28T22:27:26Z",
+"tickers": [
+"SWMR"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"SWMR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K PERPETUA RESOURCES CORP.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1526243/000110465926141046/0001104659-26-141046-index.htm",
+"time": "2026-12-28T22:26:33Z",
+"tickers": [
+"PPTA"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"PPTA"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Grupo Aval Acciones Y Valores S.A.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1504764/000095010326019877/0000950103-26-019877-index.htm",
+"time": "2026-12-28T22:25:17Z",
+"tickers": [
+"AVAL"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"AVAL"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Alpha Tau Medical Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026133167/0001213900-26-133167-index.htm",
+"time": "2026-12-28T22:20:25Z",
+"tickers": [
+"DRTS"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"DRTS"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K SILVER BOW MINING CORP.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/2067674/000153949726003420/0001539497-26-003420-index.htm",
+"time": "2026-12-28T22:17:31Z",
+"tickers": [
+"SBMT"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"SBMT"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Expion Energy, Inc.: 2.01 acquisition/disposal",
+"url": "https://www.sec.gov/Archives/edgar/data/1894954/000190359626000463/0001903596-26-000463-index.htm",
+"time": "2026-12-28T22:16:50Z",
+"tickers": [
+"ENGY"
+],
+"form": "8-K",
+"items": [
+"2.01"
+],
+"t212": [
+"ENGY"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K AXE COMPUTE INC.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326008281/0001171843-26-008281-index.htm",
+"time": "2026-12-28T22:15:16Z",
+"tickers": [
+"AGPU"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"AGPU"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Celularity Inc: 1.01 material agreement, 3.02 unregistered share sale",
+"url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226058506/0001493152-26-058506-index.htm",
+"time": "2026-12-28T22:15:15Z",
+"tickers": [
+"CELU"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"3.02"
+],
+"t212": [
+"CELU"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Zoar Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2078148/000149315226058507/0001493152-26-058507-index.htm",
+"time": "2026-12-28T22:15:03Z",
+"tickers": [
+"ZOAR"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"ZOAR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "If You Lose Money Investing in VenHub Global, Inc. Contact Robbins LLP for Information About its Investigation on Behalf of Shareholders Shareholder rights law firm Robbins LLP is investigating VenHub Global, Inc. (NASDAQ: VHUB) to determine whether certain VenHub Global, Inc. officers ...",
+"url": "https://www.prnewswire.com/news-releases/if-you-lose-money-investing-in-venhub-global-inc-contact-robbins-llp-for-information-about-its-investigation-on-behalf-of-shareholders-302975489.html",
+"time": "2026-12-28T22:14:00Z",
+"tickers": [
+"VHUB"
+],
+"t212": [
+"VHUB"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K NU SKIN ENTERPRISES, INC.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126049661/0001140361-26-049661-index.htm",
+"time": "2026-12-28T22:10:41Z",
+"tickers": [
+"NUS"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"NUS"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "If You Lose Money Investing in VenHub Global, Inc. Contact Robbins LLP for Information About its Investigation on Behalf of Shareholders Shareholder rights law firm Robbins LLP is investigating VenHub Global, Inc. (NASDAQ: VHUB) to determine whether certain VenHub Global, Inc. officers ...",
+"url": "https://www.prnewswire.com/news-releases/if-you-lose-money-investing-in-venhub-global-inc-contact-robbins-llp-for-information-about-its-investigation-on-behalf-of-shareholders-302975482.html",
+"time": "2026-12-28T22:07:00Z",
+"tickers": [
+"VHUB"
+],
+"t212": [
+"VHUB"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Sanara MedTech Inc.: 2.01 acquisition/disposal",
+"url": "https://www.sec.gov/Archives/edgar/data/714256/000149315226058495/0001493152-26-058495-index.htm",
+"time": "2026-12-28T22:06:00Z",
+"tickers": [
+"SMTI"
+],
+"form": "8-K",
+"items": [
+"2.01"
+],
+"t212": [
+"SMTI"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Upland Software, Inc.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1505155/000150515526000093/0001505155-26-000093-index.htm",
+"time": "2026-12-28T22:03:58Z",
+"tickers": [
+"UPLD"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"UPLD"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Information Services Group Inc.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1371489/000110465926141035/0001104659-26-141035-index.htm",
+"time": "2026-12-28T22:03:20Z",
+"tickers": [
+"III"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"III"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Optimum Communications, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026133159/0001213900-26-133159-index.htm",
+"time": "2026-12-28T22:03:13Z",
+"tickers": [
+"OPTU"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"OPTU"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K ReTo Eco-Solutions, Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1687277/000121390026133155/0001213900-26-133155-index.htm",
+"time": "2026-12-28T22:01:22Z",
+"tickers": [
+"RETO"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"RETO"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Aura Minerals Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1468642/000117184326008279/0001171843-26-008279-index.htm",
+"time": "2026-12-28T22:01:09Z",
+"tickers": [
+"AUGO"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"AUGO"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Southland Holdings, Inc.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1883814/000182912626013859/0001829126-26-013859-index.htm",
+"time": "2026-12-28T22:00:45Z",
+"tickers": [
+"SLND"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"SLND"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Eason Technology Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1499494/000147793226007772/0001477932-26-007772-index.htm",
+"time": "2026-12-28T22:00:21Z",
+"tickers": [
+"DXF"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"DXF"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K ChowChow Cloud International Holdings Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2041829/000149315226058485/0001493152-26-058485-index.htm",
+"time": "2026-12-28T22:00:16Z",
+"tickers": [
+"CHOW"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"CHOW"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K DT Cloud Star Acquisition Corp: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/2017950/000149315226058483/0001493152-26-058483-index.htm",
+"time": "2026-12-28T22:00:15Z",
+"tickers": [
+"DTSQ"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"DTSQ"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Journey Medical Corp: 1.01 material agreement, 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1867066/000110465926141034/0001104659-26-141034-index.htm",
+"time": "2026-12-28T21:59:50Z",
+"tickers": [
+"DERM"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"8.01"
+],
+"t212": [
+"DERM"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Infleqtion, Inc.: 3.02 unregistered share sale",
+"url": "https://www.sec.gov/Archives/edgar/data/2007825/000162828026081325/0001628280-26-081325-index.htm",
+"time": "2026-12-28T21:56:45Z",
+"tickers": [
+"INFQ"
+],
+"form": "8-K",
+"items": [
+"3.02"
+],
+"t212": [
+"INFQ"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Maryland Totaling $50,000 The American Water Charitable Foundation, a philanthropic non-profit organization established by American Water (NYSE: AWK), the largest regulated...",
+"url": "https://www.prnewswire.com/news-releases/american-water-charitable-foundation-announces-final-wave-of-2026-state-strategic-impact-grants-in-maryland-totaling-50-000--302975542.html",
+"time": "2026-12-28T21:55:00Z",
+"tickers": [
+"AWK"
+],
+"t212": [
+"AWK"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Virginia Totaling $28,000 The American Water Charitable Foundation, a philanthropic non-profit organization established by American Water (NYSE: AWK), the largest regulated...",
+"url": "https://www.prnewswire.com/news-releases/american-water-charitable-foundation-announces-final-wave-of-2026-state-strategic-impact-grants-in-virginia-totaling-28-000--302975543.html",
+"time": "2026-12-28T21:55:00Z",
+"tickers": [
+"AWK"
+],
+"t212": [
+"AWK"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K MEDICAL PROPERTIES TRUST INC: 1.01 material agreement, 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1287865/000119312526510861/0001193125-26-510861-index.htm",
+"time": "2026-12-28T21:54:02Z",
+"tickers": [
+"MPT"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"7.01"
+],
+"t212": [
+"MPT"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K IQM Quantum Computers Oyj: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2113060/000119312526510862/0001193125-26-510862-index.htm",
+"time": "2026-12-28T21:53:55Z",
+"tickers": [
+"IQMX"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"IQMX"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "If You Lost Money Investing in Astrotech Corporation (ASTC) Contact Robbins LLP for Information About Our Investigation of the Company on Behalf of Shareholders Shareholder rights law firm Robbins LLP is investigating Astrotech Corporation (NASDAQ: ASTC) to determine whether certain Astrotech Corporation...",
+"url": "https://www.prnewswire.com/news-releases/if-you-lost-money-investing-in-astrotech-corporation-astc-contact-robbins-llp-for-information-about-our-investigation-of-the-company-on-behalf-of-shareholders-302975454.html",
+"time": "2026-12-28T21:50:00Z",
+"tickers": [
+"ASTC"
+],
+"t212": [
+"ASTC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Cable One, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001385/0000950157-26-001385-index.htm",
+"time": "2026-12-28T21:49:29Z",
+"tickers": [
+"CABO"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"CABO"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K TERAWULF INC.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/0001628280-26-081321-index.htm",
+"time": "2026-12-28T21:49:19Z",
+"tickers": [
+"WULF"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"WULF"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Macro Bank Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1347426/000110465926141026/0001104659-26-141026-index.htm",
+"time": "2026-12-28T21:45:41Z",
+"tickers": [
+"BMA"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"BMA"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K GULF RESOURCES, INC.: 2.01 acquisition/disposal, 3.02 unregistered share sale",
+"url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/0001493152-26-058468-index.htm",
+"time": "2026-12-28T21:45:30Z",
+"tickers": [
+"GURE"
+],
+"form": "8-K",
+"items": [
+"2.01",
+"3.02"
+],
+"t212": [
+"GURE"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "What Should Innodata Inc. Investors Know After 25.32% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline The Law Offices of Frank R. Cruz today announced a class action lawsuit against Innodata Inc. (\"Innodata\" or the \"Company\") (NASDAQ: INOD) on behalf...",
+"url": "https://www.prnewswire.com/news-releases/what-should-innodata-inc-investors-know-after-25-32-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975514.html",
+"time": "2026-12-28T21:40:00Z",
+"tickers": [
+"INOD"
+],
+"t212": [
+"INOD"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K COGENT COMMUNICATIONS HOLDINGS, INC.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926141023/0001104659-26-141023-index.htm",
+"time": "2026-12-28T21:35:33Z",
+"tickers": [
+"CCOI"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"CCOI"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Azitra, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1701478/000149315226058451/0001493152-26-058451-index.htm",
+"time": "2026-12-28T21:35:23Z",
+"tickers": [
+"AZTR"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"AZTR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Performance Shipping Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1481241/000114036126049652/0001140361-26-049652-index.htm",
+"time": "2026-12-28T21:30:43Z",
+"tickers": [
+"PSHG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"PSHG"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K COMPASS MINERALS INTERNATIONAL INC: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765426000110/0001227654-26-000110-index.htm",
+"time": "2026-12-28T21:30:35Z",
+"tickers": [
+"CMP"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"CMP"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Piermont Valley Acquisition Corp: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007769/0001477932-26-007769-index.htm",
+"time": "2026-12-28T21:30:33Z",
+"tickers": [
+"CMCAF"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"CMCAF"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K GOLDEN HEAVEN GROUP HOLDINGS LTD.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1928340/000121390026133124/0001213900-26-133124-index.htm",
+"time": "2026-12-28T21:30:32Z",
+"tickers": [
+"GDHG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"GDHG"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Soluna Holdings, Inc: 1.01 material agreement, 3.02 unregistered share sale, 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226058446/0001493152-26-058446-index.htm",
+"time": "2026-12-28T21:30:31Z",
+"tickers": [
+"SLNH"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"3.02",
+"8.01"
+],
+"t212": [
+"SLNH"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Yueda Digital Holding: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1413745/000121390026133122/0001213900-26-133122-index.htm",
+"time": "2026-12-28T21:30:17Z",
+"tickers": [
+"YDKG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"YDKG"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Blue Owl Technology Finance Corp.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1747777/000119312526510789/0001193125-26-510789-index.htm",
+"time": "2026-12-28T21:30:14Z",
+"tickers": [
+"OTF"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"OTF"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "Professional Diversity Network, Inc. Announces $2.0 Million Private Placement of Common Stock",
+"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGdZd0Vtbjcxa200ZzNmVGE2alI4UU1XTE8yaUFNdURRd1k5SGM3LU9TX0xWdUNiVnVYaERvTlg2ZGV2N0JlcUxrQUdVYVdGR3JQVmNEa2N5VV95ZG05VWZCSUk4dFZaQXZJaHNNVHMtakdhS0pQaVpLd242VW5FbVhxOWpKRHNRV3ZJVmxtM1hvZnFCa0VkQk9qaEN6Yk1VODRWQ2FuOG5jSXhxQ3hGU3hFTUhqbTFjRlhCWWd0MWg2bno0eldvR1lkbkh4a1NsS2ZrNVoxcGVubk52dDlLRXZQbFp5dWZ1TmY2V2FTbXpZRWY3X3BpcjZn?oc=5",
+"time": "2026-12-28T21:30:00Z",
+"via": "google-news",
+"tickers": [
+"IPDN"
+],
+"t212": [
+"IPDN"
+],
+"flags": [
+"financing"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "Ocean Power Technologies, Inc. Receives Notice from NYSE",
+"url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPc1RfWlQwYXVfc3pxeDhmenc3VlNWX240UWppNnRwVHVfRWNYaXZJT0ZuTjB3TWlSbnV2SXJ0T0JEQXl5aFh3QzRrUXhXbEMzcTdqU3ZmdmtGb3oxcDBPNVVVRm5sMmRFcmhiOUpyZzg3OEdPWXFBdVVJYmZzcHZaWWFWZlVqanA1SDdhOXRadTNXU19KTzFTT1p5d1RoWnFkNkhQS3FMRzlnek1FSS1SMWg1aUNyME15TjV1Slo5VDNaRmQtWkhGcUJsMDdSLTZxb2d2dWFGcFZKeVIwUGpraUlyb0FFWkl1XzJPVUsyZm9WaDIydVJJeGdubDluTnVtMnV1QVdEc21DUnJ2NlJySjd4dnN0dmp4ak53QzBB?oc=5",
+"time": "2026-12-28T21:30:00Z",
+"via": "google-news",
+"tickers": [
+"OPTT"
+],
+"t212": [
+"OPTT"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "California Resources Corporation Closes Uinta Basin Asset Sale",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNFB2M25ReFVWb3VpQmhRVkpZVlR1UXRKME1tMFlGbzZHdU9ENE53WlhjUVh4VnY2WUtBd3ZvOHU1b3BVUEVhbUNRN0tGZEdZSE1Gel92WWNXdDdjZnRza1E0MGlYeW85RllLYWoxc08wYlFaTGUta282ejlMQk5zQkFIcHNRSjlQT3NKTFlmSE5HSnhWbGVvQk8tUmM3aDUxdTRQOEhEbkpfOVg5UE45eDJsX1phNklzREdpVHlkbENXN1BQZEgxblk4WE1kYlk?oc=5",
+"time": "2026-12-28T21:30:00Z",
+"via": "google-news",
+"tickers": [
+"CRC"
+],
+"t212": [
+"CRC"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "What Should NVIDIA Corporation Investors Know After 4.34% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline The Law Offices of Frank R. Cruz today announced a class action lawsuit against NVIDIA Corporation (\"Nvidia\" or the \"Company\") (NASDAQ: NVDA) on...",
+"url": "https://www.prnewswire.com/news-releases/what-should-nvidia-corporation-investors-know-after-4-34-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302975503.html",
+"time": "2026-12-28T21:30:00Z",
+"tickers": [
+"NVDA"
+],
+"t212": [
+"NVDA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Azitra Receives Notice of Non-Compliance from NYSE American Azitra, Inc. (NYSE American: AZTR), a clinical stage biopharmaceutical company focused on developing innovative therapies for precision dermatology...",
+"url": "https://www.prnewswire.com/news-releases/azitra-receives-notice-of-non-compliance-from-nyse-american-302975440.html",
+"time": "2026-12-28T21:30:00Z",
+"tickers": [
+"AZTR"
+],
+"t212": [
+"AZTR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Nabors Announces Leadership Transition Nabors Industries Ltd. (\"Nabors\" or the \"Company\") (NYSE: NBR) today announced executive appointments under its long-term succession plan. Subodh...",
+"url": "https://www.prnewswire.com/news-releases/nabors-announces-leadership-transition-302975535.html",
+"time": "2026-12-28T21:29:00Z",
+"tickers": [
+"NBR"
+],
+"t212": [
+"NBR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "Radiopharm Theranostics announces Closing of US$1.0 million Registered Direct Offering",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaXNQZVBIRE9XYjBKWWxfcVB1ZktEMkc4UkZGdkF1eFNqYlhLQXR2bUhrTnBkeHo5NWxuZjdDQVFKX1VxaEU4eFpPUEtZaFFyY3NDMXZ4eW01ZGFyY3hoZDk0SkVNbGJBNV9PWXkzTUVQY0FtNTY3cHpzeU9KaHdSdjV2bTBaN2NucVM2Vl9md3FNTkUxM3hzVFJPQU5ReHdFSWhQYzF1Y21jeFVvNTFBU0RYZkFiQndad05jRzhuX29xSnZmSjdfdzFaVjFwai1WQzJSMUE0SE5JU2QxcUdGWEZjOXFtclg2TTdZRzdPOA?oc=5",
+"time": "2026-12-28T21:25:00Z",
+"via": "google-news",
+"tickers": [
+"RADX"
+],
+"t212": [
+"RADX"
+],
+"flags": [
+"financing"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K CASS INFORMATION SYSTEMS INC: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/0000708781-26-000040-index.htm",
+"time": "2026-12-28T21:21:04Z",
+"tickers": [
+"CASS"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"CASS"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "lululemon athletica inc. Class Action Reminder - Robbins LLP Encourages LULU Investors to Contact the Firm for Information About Their Rights Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired...",
+"url": "https://www.prnewswire.com/news-releases/lululemon-athletica-inc-class-action-reminder---robbins-llp-encourages-lulu-investors-to-contact-the-firm-for-information-about-their-rights-302975435.html",
+"time": "2026-12-28T21:21:00Z",
+"tickers": [
+"LULU"
+],
+"t212": [
+"LULU"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Armour Residential REIT, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1428205/000142820526000140/0001428205-26-000140-index.htm",
+"time": "2026-12-28T21:19:05Z",
+"tickers": [
+"ARR"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"ARR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K KULR Technology Group, Inc.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926141005/0001104659-26-141005-index.htm",
+"time": "2026-12-28T21:16:44Z",
+"tickers": [
+"KULR"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"KULR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Voya Financial, Inc.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000206/0001535929-26-000206-index.htm",
+"time": "2026-12-28T21:16:13Z",
+"tickers": [
+"VOYA"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"VOYA"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Steakholder Foods Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1828098/000121390026133111/0001213900-26-133111-index.htm",
+"time": "2026-12-28T21:15:35Z",
+"tickers": [
+"STKH"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"STKH"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Helport AI Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2001699/000121390026133109/0001213900-26-133109-index.htm",
+"time": "2026-12-28T21:15:30Z",
+"tickers": [
+"HPAI"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"HPAI"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K 60 DEGREES PHARMACEUTICALS, INC.: 1.01 material agreement, 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
+"time": "2026-12-28T21:15:23Z",
+"tickers": [
+"SXTP"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"8.01"
+],
+"t212": [
+"SXTP"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "ARMOUR Residential REIT, Inc. Announces Guidance for January 2027 Dividend Rate per Common Share",
+"url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcEY5UFFEUE5WVGFacHNreXJiVHExXzJRQnJqRmwtcXlfNFppb0x3bWNOTjR4RXR2OXdEaUpySTJ2a1pyVk5jSzhYanhGcTFLS1VlY3IyNk9VUzA3WjlfYWRqWXYxVEM0VGlvSGZOSHR6WFVtR0tRNDNlMkJGT0oxYkhMeVR0dEhtZ1VXS0t1VnNQbHNRQzVmYlQ1VHdhOXc3Vll3aDcxeTNMdEJmSXVkSUFUdnJGNDNDbkhTNjFpRG5FdHNTZU5scUZsR1dkWnJDUHl5WUxzaGJGZ09WUGV0bGEycWk4WG85WVJHUDNLb3ZnUVBxQmIzQ0FPR3VWRWM?oc=5",
+"time": "2026-12-28T21:15:00Z",
+"via": "google-news",
+"tickers": [
+"ARR"
+],
+"t212": [
+"ARR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Waystar to Present at 45th Annual J.P. Morgan Healthcare Conference Waystar Holding Corp. (Nasdaq: WAY), a provider of leading healthcare payment software, today announced that Chief Executive Officer Matt Hawkins...",
+"url": "https://www.prnewswire.com/news-releases/waystar-to-present-at-45th-annual-jp-morgan-healthcare-conference-302975401.html",
+"time": "2026-12-28T21:15:00Z",
+"tickers": [
+"WAY"
+],
+"t212": [
+"WAY"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "BD to Present at the J.P. Morgan 2027 Healthcare Conference BD (Becton, Dickinson and Company) (NYSE: BDX), a leading global medical technology company, today announced that it will present at the J.P. Morgan...",
+"url": "https://www.prnewswire.com/news-releases/bd-to-present-at-the-jp-morgan-2027-healthcare-conference-302973125.html",
+"time": "2026-12-28T21:15:00Z",
+"tickers": [
+"BDX"
+],
+"t212": [
+"BDX"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Zimmer Biomet to Present at the 45th Annual J.P. Morgan Healthcare Conference Zimmer Biomet Holdings, Inc. (NYSE and SIX: ZBH), a global medical technology leader, today announced that members of the Zimmer Biomet management...",
+"url": "https://www.prnewswire.com/news-releases/zimmer-biomet-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975341.html",
+"time": "2026-12-28T21:15:00Z",
+"tickers": [
+"ZBH"
+],
+"t212": [
+"ZBH"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K GENELUX Corp: 1.01 material agreement, 3.02 unregistered share sale",
+"url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
+"time": "2026-12-28T21:10:42Z",
+"tickers": [
+"GNLX"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"3.02"
+],
+"t212": [
+"GNLX"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K BioAtla, Inc.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1826892/000119312526510716/0001193125-26-510716-index.htm",
+"time": "2026-12-28T21:07:52Z",
+"tickers": [
+"BCAB"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"BCAB"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Block, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026081268/0001628280-26-081268-index.htm",
+"time": "2026-12-28T21:07:12Z",
+"tickers": [
+"XYZ"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"XYZ"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Foresight Autonomous Holdings Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1691221/000149315226058408/0001493152-26-058408-index.htm",
+"time": "2026-12-28T21:06:49Z",
+"tickers": [
+"FRSX"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"FRSX"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K AQUABOUNTY TECHNOLOGIES INC: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1603978/000160397826000123/0001603978-26-000123-index.htm",
+"time": "2026-12-28T21:06:17Z",
+"tickers": [
+"AQB"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"AQB"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Marpai, Inc.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026133091/0001213900-26-133091-index.htm",
+"time": "2026-12-28T21:05:33Z",
+"tickers": [
+"MRAI"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"MRAI"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K FibroBiologics, Inc.: 1.01 material agreement, 3.02 unregistered share sale, 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526510697/0001193125-26-510697-index.htm",
+"time": "2026-12-28T21:05:16Z",
+"tickers": [
+"FBLG"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"3.02",
+"7.01"
+],
+"t212": [
+"FBLG"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K QTREX Quantum Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1837493/000118518526006252/0001185185-26-006252-index.htm",
+"time": "2026-12-28T21:05:15Z",
+"tickers": [
+"QTEX"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"QTEX"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Solmate Infrastructure PLC: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1939965/000121390026133089/0001213900-26-133089-index.htm",
+"time": "2026-12-28T21:05:10Z",
+"tickers": [
+"SLMT"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SLMT"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Intelligent Living Application Group Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1814963/000149315226058405/0001493152-26-058405-index.htm",
+"time": "2026-12-28T21:05:06Z",
+"tickers": [
+"ILAG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"ILAG"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "Inspire Medical Systems, Inc. to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+"url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVERoMGdDbGZQRkNVMVozNERDMkJ5QldZX2NCb25nNGtiaGNNaExfVkhvNDdieGxmSnJWelptNFdmMEQ2cUkxS2kydElDeW04VnFxRE5wS2wxeXlhNTZUQk52MjI5SllUMW1VZk9nMmxpcEFoZjdRMTZFeFMzRmU3Y3EtZThhS3hCbUJEVnNINjg1c2tlR1U3T3drbDFWOTZYRTd2X0JLdnI5N1pUS0Y3VnEtcXBkMnVoU01hb3FpS0R2bmFDVU9EVWdUVC1tbjYydFdJUmg2MkFwQjlUQU9BQlVpX0F3TC1JbkQ3eTd4aVZNeWdQ?oc=5",
+"time": "2026-12-28T21:05:00Z",
+"via": "google-news",
+"tickers": [
+"INSP"
+],
+"t212": [
+"INSP"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "Ceribell to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOVhMM0t1UWhUNUM3aWJoRzJIYkhSMzk1Tm50YTd0ZVJVS09DY2pkQjlzQThsY2tJSzl4cVRGNjlCX0l1NFdRZ1pBTGNibEFCQzJwMWZpRVd6bE9hYThjUTB0NGUycTJLSkkzUldkZl9fZnpwaHRfSmFJTmR3a1FFSjhCTjFhbkVxZkk2SGRXU2RaME9PZk1jRGh2Y29pSG9ZT29OVEZBaTJDR2FyeEUzSE03NTJRYXNZNWRwTEY0RGluZVhodXRjanF0SDRPdUR5OFJaVVo3SjlDYUJMLTR4dg?oc=5",
+"time": "2026-12-28T21:05:00Z",
+"via": "google-news",
+"tickers": [
+"CBLL"
+],
+"t212": [
+"CBLL"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "Destination XL Group Board Reiterates Recommendation Against FullBeauty Merger",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRlpqOUpzMnpfWTlRWS0wemVmT2NEWUppTVE2Ty1WWWNyWUVJb1FELUQxdS1ldXFEcGlZVnpYSlFnU3dsTGY1V3g2cGJ2aWlRMUpseFFjSjVrbDd2bnA3NnBzN3ZqX3VaQjM2WE41RldOWnRtVnA0OV8yNU55SVNFRldod2M3TkhGdzNoNzBFU2VlaUtrVTkwNVYzM0VXTUc3dzUxWGw5WHhLUDd0R3ZrRVNhdUhicVlmZm1oS0Zkb2x2aFpYcHVhM2FlSXJFMmFKNlVSUXJKb0hfTFZCU05jNl8yOTM?oc=5",
+"time": "2026-12-28T21:05:00Z",
+"via": "google-news",
+"tickers": [
+"DXLG"
+],
+"t212": [
+"DXLG"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Waters Corporation to Present at the J.P. Morgan 2027 Healthcare Conference on Tuesday, January 12, 2027 Waters Corporation (NYSE: WAT) announced that Udit Batra, Ph.D., Waters President and Chief Executive Officer, will present at the J.P. Morgan 2027...",
+"url": "https://www.prnewswire.com/news-releases/waters-corporation-to-present-at-the-jp-morgan-2027-healthcare-conference-on-tuesday-january-12-2027-302975376.html",
+"time": "2026-12-28T21:05:00Z",
+"tickers": [
+"WAT"
+],
+"t212": [
+"WAT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Waters Corporation to Present at the J.P. Morgan 2027 Healthcare Conference on Tuesday, January 12, 2027 Waters Corporation (NYSE: WAT) announced that Udit Batra, Ph.D., Waters President and Chief Executive Officer, will present at the J.P. Morgan 2027...",
+"url": "https://www.prnewswire.com/news-releases/waters-corporation-to-present-at-the-jp-morgan-2027-healthcare-conference-on-tuesday-january-12-2027-302975398.html",
+"time": "2026-12-28T21:05:00Z",
+"tickers": [
+"WAT"
+],
+"t212": [
+"WAT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "TransMedics to Present at the 45th Annual J.P. Morgan Healthcare Conference TransMedics Group, Inc. (\"TransMedics\") (NASDAQ: TMDX), a medical technology company that is transforming organ transplant therapy for patients with...",
+"url": "https://www.prnewswire.com/news-releases/transmedics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975457.html",
+"time": "2026-12-28T21:05:00Z",
+"tickers": [
+"TMDX"
+],
+"t212": [
+"TMDX"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "10x Genomics to Present at the 45th Annual J.P. Morgan Healthcare Conference 10x Genomics, Inc. (Nasdaq: TXG), the life science technology leader focused on accelerating science and advancing human health, announced today that ...",
+"url": "https://www.prnewswire.com/news-releases/10x-genomics-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302975394.html",
+"time": "2026-12-28T21:05:00Z",
+"tickers": [
+"TXG"
+],
+"t212": [
+"TXG"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K ROYAL BANK OF CANADA: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312526510696/0001193125-26-510696-index.htm",
+"time": "2026-12-28T21:04:50Z",
+"tickers": [
+"RY"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"RY"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Braemar Hotels & Resorts Inc.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1574085/000157408526000202/0001574085-26-000202-index.htm",
+"time": "2026-12-28T21:04:11Z",
+"tickers": [
+"BHR"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"BHR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Bluerock Homes Trust, Inc.: 2.01 acquisition/disposal",
+"url": "https://www.sec.gov/Archives/edgar/data/1903382/000110465926140996/0001104659-26-140996-index.htm",
+"time": "2026-12-28T21:03:17Z",
+"tickers": [
+"BHM"
+],
+"form": "8-K",
+"items": [
+"2.01"
+],
+"t212": [
+"BHM"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Lanvin Group Holdings Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1922097/000110465926140994/0001104659-26-140994-index.htm",
+"time": "2026-12-28T21:01:51Z",
+"tickers": [
+"LANV"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"LANV"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Maison Solutions Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026133086/0001213900-26-133086-index.htm",
+"time": "2026-12-28T21:01:44Z",
+"tickers": [
+"MSS"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"MSS"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Heidmar Maritime Holdings Corp.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2029471/000119312526510684/0001193125-26-510684-index.htm",
+"time": "2026-12-28T21:01:35Z",
+"tickers": [
+"HMR"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"HMR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Nexera Technologies Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1885408/000121390026133085/0001213900-26-133085-index.htm",
+"time": "2026-12-28T21:01:29Z",
+"tickers": [
+"NEXR"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"NEXR"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K SOLAI Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1517496/000110465926140992/0001104659-26-140992-index.htm",
+"time": "2026-12-28T21:01:19Z",
+"tickers": [
+"SLAIY"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SLAIY"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K CYABRA, INC.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026133079/0001213900-26-133079-index.htm",
+"time": "2026-12-28T21:01:15Z",
+"tickers": [
+"CYAB"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"CYAB"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K ONE Gas, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1587732/000119312526510688/0001193125-26-510688-index.htm",
+"time": "2026-12-28T21:01:14Z",
+"tickers": [
+"OGS"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"OGS"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K MATERIALISE NV: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1091223/000110465926140991/0001104659-26-140991-index.htm",
+"time": "2026-12-28T21:01:05Z",
+"tickers": [
+"MTLS"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"MTLS"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "prnewswire",
+"title": "Lanvin Group Announces 1-for-20 Share Consolidation Lanvin Group Holdings Limited (NYSE: LANV) (the \"Company\" or \"Lanvin Group\") today announced that its board of directors has approved the...",
+"url": "https://www.prnewswire.com/news-releases/lanvin-group-announces-1-for-20-share-consolidation-302975224.html",
+"time": "2026-12-28T21:00:00Z",
+"tickers": [
+"LANV"
+],
+"t212": [
+"LANV"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K BANCFIRST CORP /OK/: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/760498/000119312526510678/0001193125-26-510678-index.htm",
+"time": "2026-12-28T20:59:46Z",
+"tickers": [
+"BANF"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"BANF"
+],
+"flags": [],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K NORTHERN DYNASTY MINERALS LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1164771/000165495426010836/0001654954-26-010836-index.htm",
+"time": "2026-12-28T20:46:31Z",
+"tickers": [
+"NAK"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"NAK"
+],
+"flags": [],
+"first_seen": "2026-12-28T20:50:29Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Nexus Advanced Technologies Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2000756/000182912626013848/0001829126-26-013848-index.htm",
+"time": "2026-12-28T20:45:41Z",
+"tickers": [
+"NXAT"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"NXAT"
+],
+"flags": [],
+"first_seen": "2026-12-28T20:50:29Z"
+},
+{
+"source": "prnewswire",
+"title": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass der ETH-Bestand 6,117 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptow\u00e4hrungen sowie Barmitteln und marktf\u00e4higen Wertpapieren auf 10,1 Milliarden US-Dollar bel\u00e4uft",
+"url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-der-eth-bestand-6-117-millionen-token-erreicht-hat-und-sich-der-gesamtbestand-an-kryptowahrungen-sowie-barmitteln-und-marktfahigen-wertpapieren-auf-10-1-milliarden-us-dollar-302975520.html",
+"time": "2026-12-28T20:45:00Z",
+"tickers": [
+"BMNR"
+],
+"t212": [
+"BMNR"
+],
+"flags": [],
+"first_seen": "2026-12-28T20:50:29Z"
+},
+{
+"source": "globenewswire",
+"title": "Corteva, Inc. (NYSE: CTVA) Investors: Class Action Lawsuit",
+"url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOc05BMHloRi02VHRyMDR2NWFUQXZUdHVYYWVOdWVmZ1p0OV9HVElPWFNjQU9fT2szQmNGSXRjci1IbDlEdVhxT2xINmh4cTl5VDNKZlZqTTRocEFIMHBULThyTE9TMXRMWmxITnhGa3FtdTFranVuelNRaW9lNF9MX0lBZWhfNDBJRXJCSURtS2NqQnJnVUM2Y0dzc1BUU2VRWl9CMFRoZnFzNm5lVThSLXVmaGl0TnJCUVlncnNkeVRJUFZNUVFFYU9mdDZRVjJGZWtWb0lHcjdxM3N2dDgwQTAtajBjaFNZaHRQeVhYVloxUElOREVSZXA1WlFRTjBic1lXNmRuNTBhaDFJUHE0czNnSU9sX3AtVmM4c090R1A4bnhJMWVLRHl6VUJBbUJkX2M4?oc=5",
+"time": "2026-12-28T20:43:33Z",
+"via": "google-news",
+"tickers": [
+"CTVA"
+],
+"t212": [
+"CTVA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T20:50:29Z"
+},
+{
+"source": "prnewswire",
+"title": "ALHC Stockholder Alert: Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Securities Class Action Lawsuit Against Alignment Healthcare, Inc.",
+"url": "https://www.prnewswire.com/news-releases/alhc-stockholder-alert-shareholder-rights-law-firm-robbins-llp-reminds-investors-of-the-securities-class-action-lawsuit-against-alignment-healthcare-inc-302975406.html",
+"time": "2026-12-28T20:34:00Z",
+"tickers": [
+"ALHC"
+],
+"t212": [
+"ALHC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T20:40:23Z"
+},
+{
+"source": "globenewswire",
+"title": "AZIO AI Holdings Details Atlas Gas-to-Compute Operating Model Across Three Campuses",
+"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVG1FNUt3QjBSSURBT1c5TzBFOVBXQ1RvWThudkNydFdjWnZPaFBhMEEtclNmMmh0OURLSFlsNUJiNDdnWjN1NEs1d2NCT0x2YTZtbWpnWDBOYzI0eVg0anhqZnJkXzFXY1d3SEw0NzQyNHkwTWh2X0EzRHpPQWI4TUlzS2xjTXNNUTV2NXc3alJ5OEJuXzJxUVF0bG9mbWY1bV94WkwtSV9pSkU4RGE0RUdLQXNFdERiNmp0c0JGMmxJNXdKdXlESFFTaldJdVJUUEU4WUozc19IOUFUZktEMkNXMUtBYzdMaVFJ?oc=5",
+"time": "2026-12-28T20:15:00Z",
+"via": "google-news",
+"tickers": [
+"AZIO"
+],
+"t212": [
+"AZIO"
+],
+"flags": [],
+"first_seen": "2026-12-28T20:20:24Z"
+},
+{
+"source": "prnewswire",
+"title": "SYK Investors Have Opportunity to Lead Stryker Corporation Securities Fraud Lawsuit",
+"url": "https://www.prnewswire.com/news-releases/syk-investors-have-opportunity-to-lead-stryker-corporation-securities-fraud-lawsuit-302975385.html",
+"time": "2026-12-28T19:43:00Z",
+"tickers": [
+"SYK"
+],
+"t212": [
+"SYK"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T19:47:35Z"
+},
+{
+"source": "prnewswire",
+"title": "O-I Glass Deadline Today: OI Investors Have Opportunity to Lead O-I Glass, Inc. Securities Fraud Lawsuit",
+"url": "https://www.prnewswire.com/news-releases/o-i-glass-deadline-today-oi-investors-have-opportunity-to-lead-o-i-glass-inc-securities-fraud-lawsuit-302975381.html",
+"time": "2026-12-28T19:38:00Z",
+"tickers": [
+"OI"
+],
+"t212": [
+"OI"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T19:40:34Z"
+},
+{
+"source": "newsfile",
+"title": "YIREN DIGITAL DEADLINE TODAY: ROSEN, SKILLED INVESTOR COUNSEL, Encourages Yiren Digital Ltd. Investors to Secure Counsel Before Important December 28 Deadline in Securities Class Action First Filed by the Firm - YRD",
+"url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPRXo2M3lFaW93X05PTWxkUEx6NlVsajRwQjRZTWhYS3JEdmFINGJtOTFiWUJ1bVl5a3lveUdCZWVjN2Fkd2tGX09qa014M1YtSWhJZzdqT0VLQVNGZ3NnZFM4Z0RpZ0Y0NG5ZUXVhX1U1RnF6QkFhVVdtVWpIcjVBVGR2c3pfMk45amk0NHJBb29YbDBBR2Z5QTM2YzE4ZjBpWjJBME1JaHJ3NTBjYjRGSkJpTXgyZEZsVFFFbGdiM01CejVGaUV4UTZmazRzQ3RUVmhPQy00VEJoWkI1S1V5ZTVyYURKdGZqY2RFSi1vdTM4ZFBXZ3BXanVFYl93NlZJRHJhMlVpampwYWNOTXdjczNmU2laclZPLU1lOWhHd3RwalBmS1RiN0NNOTJzbG4zRDVDeUVlYUF3Zm9McDhYd0lwN2lNZERtemY2S3B6UEZwek9DV1B2T09hRTN2MWtiNHNpY1ZPTFJzdFpsNHdV?oc=5",
+"time": "2026-12-28T19:35:26Z",
+"via": "google-news",
+"tickers": [
+"YRD"
+],
+"t212": [
+"YRD"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K XTL BIOPHARMACEUTICALS LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1023549/000121390026132968/0001213900-26-132968-index.htm",
+"time": "2026-12-28T18:35:05Z",
+"tickers": [
+"XTLB"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"XTLB"
+],
+"flags": [],
+"first_seen": "2026-12-28T18:40:37Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K MIMEDX GROUP, INC.: 1.01 material agreement, 2.01 acquisition/disposal, 7.01 Reg FD release, 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+"time": "2026-12-28T18:32:02Z",
+"tickers": [
+"MDXG"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"2.01",
+"7.01",
+"8.01"
+],
+"t212": [
+"MDXG"
+],
+"flags": [],
+"first_seen": "2026-12-28T18:40:37Z"
+},
+{
+"source": "globenewswire",
+"title": "MIMEDX Completes Acquisition of Sanara MedTech",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427821/0/en/mimedx-completes-acquisition-of-sanara-medtech.html",
+"time": "2026-12-28T18:30:00Z",
+"tickers": [
+"MDXG"
+],
+"t212": [
+"MDXG"
+],
+"flags": [],
+"first_seen": "2026-12-28T18:40:37Z"
+},
+{
+"source": "newsfile",
+"title": "FERVO ENERGY COMPANY (FRVO) CLASS ACTION DEADLINE APPROACHING: Berger Montague Advises Investors to Inquire About a Securities Fraud Class Action by January 19, 2027",
+"url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPZlIwSzdDcWlqODl1LXpKcjdyeV85bHFBZ09Nd2JOendINHFwOEVHcHMyZ195UzlFSFJoNGpCZGFLUHozX04ySDZoQWNudVV4eFdJaURYdGxaUUNMU1NRdnM5Yk9Hc19VcUp5bld1b2VoNFltblpRSkxmRXZqZHAyTGh6U1BfVEphN0RuSmR2SExWT1Bzd2Q4dWowMTQ4aGR5RDNQVlIzX28zbC1naGlURnFxQWdjYk52OFNyVmZoejNHU2lZQ04yOTlaVHNuaDdIbzFjSzduTVhJSkJtamhBRTlYZGdIeGxOcUppY3FVSHBicWtud215MzVWRTlMZXNRcjdGalEwSTZEMjJ3UWlqcVJLU3BuNkNPN2VYWkJUelpJWlhqMWNZOGZVLVBZQQ?oc=5",
+"time": "2026-12-28T18:11:00Z",
+"via": "google-news",
+"tickers": [
+"FRVO"
+],
+"t212": [
+"FRVO"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "globenewswire",
+"title": "Kaplan Fox Reminds Stryker Corporation (NYSE: SYK)",
+"url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZDItZjVjVzBTSk5QcDByeXo1S0ZsVHlWcGktaVhTTzRyc2V6U0lpMGF3X3M2aUhyYXJDVU4yRnAxeVdFWi02MWtqTHFzS2N0OGVZSjlhQnZiYnJwQlMwSVZabE5RcFpPMmJCdWMwVU1ROFZJR2daRnhNeGpSdkx3RXZsWHByWFlMV2dpOTdZb2dvakNYUlFtMnFtRm50UVNETXJWMFFDUVRqYUY1N3BUZHRYZm15VjVTRTJKY3pNdUVDMS1NSVh5YVRnMW5DdUwwc1RBc0I0Mm5lbGRydDRycnRJT3hJdlR5SEt2UzFTcmwxVURQUDVqcEpjRzlDOHlwVllabFZjNmMyV19WeW1yM3RtWkp2Qmh3S3prVUo0aXcxOEVzbmdR?oc=5",
+"time": "2026-12-28T18:10:00Z",
+"via": "google-news",
+"tickers": [
+"SYK"
+],
+"t212": [
+"SYK"
+],
+"flags": [],
+"first_seen": "2026-12-28T18:20:30Z"
+},
+{
+"source": "globenewswire",
+"title": "Kaplan Fox Reminds Caterpillar Inc. (NYSE: CAT) Investors",
+"url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPSVJvUXAxc2pQSnliVzk5OU4wQWF6Q2tfaFVZOFJRLURkX3RXLThac0J5OWZQZWFuUFlTbTIyLXBfM2FmTEIyRlNrNmMzcFZpbnY3MlR3dk80Mk80c3Vsa28yTUNKUFZ3TGxLNGNQRnZpM2lELXJPcTBqTlhYNnZuR2wwR0lsYXl1TWszNnByYjExVUwyS1ZxZHpCdG1nNUd3M1pKQXpjaDVPaldBNGw4UHJpbkJBSmVUazBIMTBHcUhQTEpOd0UxWHBRVnN6VWduY3JldTdqMUZjSVZlWHQ1Wllrd05DX09KNFMtTlFmSmJNUVMyTDBPNERETVBnUmlJd0NoN1B6SW1sdWVFeVMzM1l0UEFveGZzWnp2ZXFyWGJHQQ?oc=5",
+"time": "2026-12-28T18:00:00Z",
+"via": "google-news",
+"tickers": [
+"CAT"
+],
+"t212": [
+"CAT"
+],
+"flags": [],
+"first_seen": "2026-12-28T18:20:30Z"
+},
+{
+"source": "prnewswire",
+"title": "Praxis Precision Medicines, Inc. (PRAX) Securities Investigation Notice - Levi & Korsinsky",
+"url": "https://www.prnewswire.com/news-releases/praxis-precision-medicines-inc-prax-securities-investigation-notice---levi--korsinsky-302975351.html",
+"time": "2026-12-28T17:58:00Z",
+"tickers": [
+"PRAX"
+],
+"t212": [
+"PRAX"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T18:00:41Z"
+},
+{
+"source": "prnewswire",
+"title": "FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-with-sbs-law-302975154.html",
+"time": "2026-12-28T17:51:00Z",
+"tickers": [
+"FRVO"
+],
+"t212": [
+"FRVO"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T18:00:41Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K EXICURE, INC.: 1.01 material agreement, 3.02 unregistered share sale",
+"url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526510027/0001193125-26-510027-index.htm",
+"time": "2026-12-28T17:48:01Z",
+"tickers": [
+"XCUR"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"3.02"
+],
+"t212": [
+"XCUR"
+],
+"flags": [],
+"first_seen": "2026-12-28T17:50:25Z"
+},
+{
+"source": "globenewswire",
+"title": "Kaplan Fox Advises MNTN, Inc. (NYSE: MNTN) Investors of a Securities Class Action Deadline on January 19, 2027",
+"url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOT0NDTWtmNjlqeC1QVUZ0MHhiOUxjOTVZYU5kMzlMZ0pkMmJlaVB2RkRiS0RIQmdkZHNkS0hPd1pCUzljODhMSHFET1hobkswR2RCTWFvd3QyZjlhT3cxeGZJaW1OekVqdmF4MXpZNlpLR0dWWE1IYl9PdG1zV2x6MVF2WF96NFBocHZ1VUo1R0pVLUZBMktMMnNDMkV4aVdtOTQ4bXNMcWNXRjVLSDRCVlpub2JvcEVmUmlNSTJsZThqZnV4Mi1XYkpvaWZSNEM5S3lYbjZOcjFIX3R4QnM3NFVxNDdCdldTdzhKclh2UGFQeGktQlk3UEpvUlVrTlVpbUpFVjdRcHNPRkk?oc=5",
+"time": "2026-12-28T17:20:00Z",
+"via": "google-news",
+"tickers": [
+"MNTN"
+],
+"t212": [
+"MNTN"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T17:30:39Z"
+},
+{
+"source": "globenewswire",
+"title": "Kaplan Fox Advises Fervo Energy Company (NASDAQ: FRVO)",
+"url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPTGVCSDhRdjZlUGVtLTVvWThuMlEzeC1fcjZNY3BObmdyaHZkNzZvV2NjSXh4SFVDVlFiV2hSSURiQngxV3pGVWY3SE4wLU9KTVI5dURJblpDaERGUmxscUcxbHl0bzNDQnVUcjNQUXNhVGYxS1hoVG5JTGxOVkZRRTZZMmZQaU1jeE9NVGxHZFFLci03dF96enpZNURrVTZERHBLY215Vy04QWM4NDFkcWIyOENXU3U0aENhTTZSMzVBSVBrZF9ZTzRPS3ZNbERldGFnOXVoZWVuZUJtX1pKTy1UMGxBQ2xfd3R6bEpOTmpWdV8wWGV0Xy0yWnVDM2x6NUhxT0p3SXgwaUNaWS04RzFtX2lnVTlFOE1BMmNn?oc=5",
+"time": "2026-12-28T17:10:00Z",
+"via": "google-news",
+"tickers": [
+"FRVO"
+],
+"t212": [
+"FRVO"
+],
+"flags": [],
+"first_seen": "2026-12-28T17:20:35Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K BANCO BILBAO VIZCAYA ARGENTARIA, S.A.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/842180/000110465926140881/0001104659-26-140881-index.htm",
+"time": "2026-12-28T16:58:53Z",
+"tickers": [
+"BBVA"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"BBVA"
+],
+"flags": [],
+"first_seen": "2026-12-28T17:00:43Z"
+},
+{
+"source": "globenewswire",
+"title": "TRMK, CART, RRC and BRZE Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427785/0/en/trmk-cart-rrc-and-brze-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+"time": "2026-12-28T16:58:00Z",
+"tickers": [
+"TRMK",
+"CART",
+"BRZE"
+],
+"t212": [
+"TRMK",
+"CART",
+"BRZE"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T17:10:35Z"
+},
+{
+"source": "globenewswire",
+"title": "SGRY, PAG, CBNK and PRTH Shareholders: Amparo Law Firm PLLC Is Investigating Whether Four Pending Sales Deliver the Best Value for Shareholders",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427786/0/en/sgry-pag-cbnk-and-prth-shareholders-amparo-law-firm-pllc-is-investigating-whether-four-pending-sales-deliver-the-best-value-for-shareholders.html",
+"time": "2026-12-28T16:58:00Z",
+"tickers": [
+"SGRY",
+"PAG",
+"CBNK"
+],
+"t212": [
+"SGRY",
+"PAG",
+"CBNK"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T17:10:35Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K CONDUENT Inc: 1.01 material agreement, 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000166/0001677703-26-000166-index.htm",
+"time": "2026-12-28T16:20:57Z",
+"tickers": [
+"CNDT"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"7.01"
+],
+"t212": [
+"CNDT"
+],
+"flags": [],
+"first_seen": "2026-12-28T16:20:30Z"
+},
+{
+"source": "globenewswire",
+"title": "ServiceNow, Inc. (NOW) Investors: February 11, 2027,",
+"url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNU3BGcFRxbGtkV2ttZXI3bmdRV29qY1R0N2FKcGRJQnhnc3NqVVE3RTdDREsxZ0p4YnV0d1MyOF9MNlJxb2tUczJsNjctZktqT1N6TkhocnAxeHBHd3ZpNGl0LUxLOEtGZ2ZDS3FUVVNLOF9DdjFtWUx2N0tJZklJaGJ4anllRjlLWVF0azBXVjJCSUt4VGZLUGs1eXlUU2hUS3hpYkpKaDNqcktGQVhnYXk5QWVvc2pXMnlsMWpOT2NhUXpMb2RUakk0M1A4X0RSTldjU0J4UllXVEtVZkoyNDhnaVRub3pNbWhWNDVXRmdYeVBvOEJPYjBrM24xZ1ltYlZmWmRJN2dLcUZrWXBIOWd5RGNyTWRQMmgyREE3LTlsSWFrLVE?oc=5",
+"time": "2026-12-28T15:51:00Z",
+"via": "google-news",
+"tickers": [
+"NOW"
+],
+"t212": [
+"NOW"
+],
+"flags": [],
+"first_seen": "2026-12-28T16:00:51Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Magnitude International Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2046117/000149315226058362/0001493152-26-058362-index.htm",
+"time": "2026-12-28T15:50:17Z",
+"tickers": [
+"MAGH"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"MAGH"
+],
+"flags": [],
+"first_seen": "2026-12-28T15:50:24Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Wix.com Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1576789/000162828026081225/0001628280-26-081225-index.htm",
+"time": "2026-12-28T15:33:40Z",
+"tickers": [
+"WIX"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"WIX"
+],
+"flags": [],
+"first_seen": "2026-12-28T15:40:32Z"
+},
+{
+"source": "prnewswire",
+"title": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,117 millions de jetons, et que ses avoirs totaux en cryptomonnaies ainsi qu'en liquidit\u00e9s et titres n\u00e9gociables s'\u00e9l\u00e8vent \u00e0 10,1 milliards de dollars",
+"url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-117-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-ainsi-quen-liquidites-et-titres-negociables-selevent-a-10-1-milliards-de-dollars-302975360.html",
+"time": "2026-12-28T15:32:00Z",
+"tickers": [
+"BMNR"
+],
+"t212": [
+"BMNR"
+],
+"flags": [],
+"first_seen": "2026-12-28T15:40:32Z"
+},
+{
+"source": "prnewswire",
+"title": "NVIDIA (NASDAQ: NVDA) INVESTOR ALERT: JANUARY 8, 2027 DEADLINE - Investors Who Purchased More Than $1 Million in Shares Should Contact the Shareholders Foundation",
+"url": "https://www.prnewswire.com/news-releases/nvidia-nasdaq-nvda-investor-alert-january-8-2027-deadline--investors-who-purchased-more-than-1-million-in-shares-should-contact-the-shareholders-foundation-302974175.html",
+"time": "2026-12-28T15:15:00Z",
+"tickers": [
+"NVDA"
+],
+"t212": [
+"NVDA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T15:20:23Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K New Fortress Energy Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000192/0001749723-26-000192-index.htm",
+"time": "2026-12-28T15:04:48Z",
+"tickers": [
+"NFE"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"NFE"
+],
+"flags": [],
+"first_seen": "2026-12-28T15:10:29Z"
+},
+{
+"source": "prnewswire",
+"title": "INVESTOR DEADLINE: Caterpillar Inc. (CAT) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit - February 19, 2027 Deadline",
+"url": "https://www.prnewswire.com/news-releases/investor-deadline-caterpillar-inc-cat-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit---february-19-2027-deadline-302974583.html",
+"time": "2026-12-28T15:00:00Z",
+"tickers": [
+"CAT"
+],
+"t212": [
+"CAT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T15:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "HII Mission Technologies Announces Leadership Updates to Support Continued Growth",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427745/14858/en/hii-mission-technologies-announces-leadership-updates-to-support-continued-growth.html",
+"time": "2026-12-28T15:00:00Z",
+"tickers": [
+"HII"
+],
+"t212": [
+"HII"
+],
+"flags": [],
+"first_seen": "2026-12-28T15:40:32Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K DR REDDYS LABORATORIES LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000860/0001575872-26-000860-index.htm",
+"time": "2026-12-28T14:55:45Z",
+"tickers": [
+"RDY"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"RDY"
+],
+"flags": [],
+"first_seen": "2026-12-28T15:00:49Z"
+},
+{
+"source": "globenewswire",
+"title": "Top Ships Announces Sale of Suezmax Tanker M/T Eco Oceano CA Resulting in Cash Proceeds of Approximately $31 Million",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427739/14465/en/top-ships-announces-sale-of-suezmax-tanker-m-t-eco-oceano-ca-resulting-in-cash-proceeds-of-approximately-31-million.html",
+"time": "2026-12-28T14:50:00Z",
+"tickers": [
+"TOPS"
+],
+"t212": [
+"TOPS"
+],
+"flags": [],
+"first_seen": "2026-12-28T15:00:49Z"
+},
+{
+"source": "globenewswire",
+"title": "Top Ships Announces Sale of Suezmax Tanker M/T Eco Oceano",
+"url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNWF9rY25QdTVVRm9oUnFIRWIydlZwRVBVaTZIS09oSmp4U3pfNGxPYkpxRmJObWVUQ3FPZy1IR3ZhV2lmbWd4bEtsNFM0d2dSWmt5aGxsM3I5V0NDSjh5NVZMQjhIS1A2NkNtYTFBSG9UWmxHQVl4eHFHenFWZEVaQkNBWE5YUWg0aDFOYWYycnY2ME1YQmh2Mzl4MWg2V1RwSnJKMVRvMWJCQjJMM2N0dnQ1THlMWkdLc0ZiZkxKVUN4cjR0UnloM0djOGNFd3NnQ1FQWE95QXZhckp1YjZ6R0t6dGJwTXlQNmRVQkp1cEt6Qm5qSWpXcFRMZm00TThsOWtUU3Fta1RoUmJaQVlOdmNTRFhuTXVQTE9Z?oc=5",
+"time": "2026-12-28T14:50:00Z",
+"via": "google-news",
+"tickers": [
+"TOPS"
+],
+"t212": [
+"TOPS"
+],
+"flags": [],
+"first_seen": "2026-12-28T15:00:49Z"
+},
+{
+"source": "prnewswire",
+"title": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Ionic Digital Inc. (NASDAQ: IOND)",
+"url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-ionic-digital-inc-nasdaq-iond-302975103.html",
+"time": "2026-12-28T14:45:00Z",
+"tickers": [
+"IOND"
+],
+"t212": [
+"IOND"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "prnewswire",
+"title": "High-Trend International Group Announces Ticker Symbol Change to \"HTI\"",
+"url": "https://www.prnewswire.com/news-releases/high-trend-international-group-announces-ticker-symbol-change-to-hti-302975336.html",
+"time": "2026-12-28T14:35:00Z",
+"tickers": [
+"HTCO"
+],
+"t212": [
+"HTCO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:40:25Z"
+},
+{
+"source": "prnewswire",
+"title": "Lion Announces Plan to Implement ADS Ratio Change",
+"url": "https://www.prnewswire.com/news-releases/lion-announces-plan-to-implement-ads-ratio-change-302974498.html",
+"time": "2026-12-28T14:30:00Z",
+"tickers": [
+"LGHL"
+],
+"t212": [
+"LGHL"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:40:25Z"
+},
+{
+"source": "globenewswire",
+"title": "WhiteFiber (WYFI) Shareholder Alert: Johnson Fistel",
+"url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQeHhhNjBsUFliTDU3YWUxbVQxZHlBVk1uVEQxbHI4T25fYm1IS2tpYzFZZVUweV9MYm1kcm9KU2RfWTdJc2JJZEZ1S2c3WGloMGdDUUdhZ051cUVieC1TanFoZnpFNlhiWWtFcnV3eHZZdlBGZ1dnZXk1UDZ0alRaU0RRNHRqTGdLc0x0WThVa2U1X0s0WHJaX0cyM0N1SzhKTlE1YmlFcllfUEFZbE9YV2FHZVFfZ0N3X0lPSWFsVVgzS2FVeWp2VGJZWkZSQi10bmp6Rl9nYVJUVDYxWjdhME9BQUYxTHExbndpb05rWlZzNnBYekRfdHd5TUxvcGZnYXVoUXFvN1Z5VHNvQXYzdVlnWEJSY1F4U1E?oc=5",
+"time": "2026-12-28T14:28:20Z",
+"via": "google-news",
+"tickers": [
+"WYFI"
+],
+"t212": [
+"WYFI"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:40:25Z"
+},
+{
+"source": "globenewswire",
+"title": "WhiteFiber (WYFI) Shareholder Alert: Johnson Fistel Investigates Potential Securities Law Violations Following Stock Drop",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427728/0/en/whitefiber-wyfi-shareholder-alert-johnson-fistel-investigates-potential-securities-law-violations-following-stock-drop.html",
+"time": "2026-12-28T14:28:00Z",
+"tickers": [
+"WYFI"
+],
+"t212": [
+"WYFI"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "globenewswire",
+"title": "Performance Shipping Inc. Issues 2025 ESG Report",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXFIdlo0NHExU0RITEszUjBqV3VFb3EwLXducnR4dG4xRzRVbnptcmVVYUtmRXd4Y1pucVBKeVZZT0wzOGprVWRsRDh5MFFjdGFyY1o1T0V2bFp5Yl9yc1lsXzJtRDFvZEhjZ2E2MjJHMWVMUUdlNS1aOGh6SG85OFdQenVFbDd5Q1YtVzgyUXgzcVBzeFhHMW50d1p4Ul9faUZmSEIxdFN0VzFud1EzbTdBVkZuOXdqWkFmbHQyZUU?oc=5",
+"time": "2026-12-28T14:27:00Z",
+"via": "google-news",
+"tickers": [
+"PSHG"
+],
+"t212": [
+"PSHG"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:30:34Z"
+},
+{
+"source": "globenewswire",
+"title": "Performance Shipping Inc. Issues 2025 ESG Report",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427726/14069/en/performance-shipping-inc-issues-2025-esg-report.html",
+"time": "2026-12-28T14:27:00Z",
+"tickers": [
+"PSHG"
+],
+"t212": [
+"PSHG"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Eagle Nuclear Energy Corp.: 1.01 material agreement, 3.02 unregistered share sale, 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/2089283/000110465926140824/0001104659-26-140824-index.htm",
+"time": "2026-12-28T14:23:10Z",
+"tickers": [
+"NUCL"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"3.02",
+"7.01"
+],
+"t212": [
+"NUCL"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:30:34Z"
+},
+{
+"source": "globenewswire",
+"title": "QTREX Provides 2027 Financial Outlook and Preliminary 2026 Revenue Estimate",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427724/0/en/qtrex-provides-2027-financial-outlook-and-preliminary-2026-revenue-estimate.html",
+"time": "2026-12-28T14:20:00Z",
+"tickers": [
+"QTEX",
+"IINN"
+],
+"t212": [
+"QTEX"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K PHOTRONICS INC: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/810136/000081013626000013/0000810136-26-000013-index.htm",
+"time": "2026-12-28T14:17:02Z",
+"tickers": [
+"PLAB"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"PLAB"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:20:31Z"
+},
+{
+"source": "prnewswire",
+"title": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Senseonics Holdings, Inc. (NASDAQ: SENS)",
+"url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-senseonics-holdings-inc-nasdaq-sens-302975104.html",
+"time": "2026-12-28T14:15:00Z",
+"tickers": [
+"SENS"
+],
+"t212": [
+"SENS"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:20:31Z"
+},
+{
+"source": "accessnewswire",
+"title": "Oncolytics Biotech(R) Announces Reverse Stock Split to Regain Nasdaq Compliance and Advance Clinical Strategy",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORUc4bUk4WTJrM1Y4bVJzU1VRelp2U05wNGgxUmJyVURSRGRIUEkxeU1QWnZ2cVlINkRaSmlYamw0Y3hENkpuODlCZnJTTHlzMzFSV1l2ek1Hamp2WVFhX1ZfM3ZMUXVnVm9YWkdGbFRXSkkzQWVXVWF5MjVjVHJrN0JHVkxZc3lQSFBKeVVYUVRYa2wtYjFZQ2ZUN0M3LWFhYTZQenBDQ05zeXJhR05CS1JzZnRtVzk1VHJVTFlLQlZ2ZHJqUlFBNHRqRUVzYkFwRzBlN2ZKWWEtVThzTEFUb2xZeEU?oc=5",
+"time": "2026-12-28T14:15:00Z",
+"via": "google-news",
+"tickers": [
+"ONCY"
+],
+"t212": [
+"ONCY"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:20:31Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Jinxin Technology Holding Co: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1967631/000121390026132839/0001213900-26-132839-index.htm",
+"time": "2026-12-28T14:10:01Z",
+"tickers": [
+"NAMI"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"NAMI"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K High-Trend International Group: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1928948/000121390026132838/0001213900-26-132838-index.htm",
+"time": "2026-12-28T14:10:01Z",
+"tickers": [
+"HTCO"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"HTCO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Cadeler plc: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2063345/000206334526000031/0002063345-26-000031-index.htm",
+"time": "2026-12-28T14:08:33Z",
+"tickers": [
+"CDLR"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"CDLR"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K BranchOut Food Inc.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1962481/000149315226058354/0001493152-26-058354-index.htm",
+"time": "2026-12-28T14:02:04Z",
+"tickers": [
+"BOF"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"BOF"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K CHEGG, INC: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1364954/000143774926040755/0001437749-26-040755-index.htm",
+"time": "2026-12-28T14:01:46Z",
+"tickers": [
+"CHGG"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"CHGG"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K China SXT Pharmaceuticals, Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1723980/000121390026132837/0001213900-26-132837-index.htm",
+"time": "2026-12-28T14:00:07Z",
+"tickers": [
+"SXTC"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SXTC"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K INLIF Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026132834/0001213900-26-132834-index.htm",
+"time": "2026-12-28T14:00:01Z",
+"tickers": [
+"INLF"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"INLF"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Newegg Commerce, Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1474627/000121390026132835/0001213900-26-132835-index.htm",
+"time": "2026-12-28T14:00:01Z",
+"tickers": [
+"NEGG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"NEGG"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "prnewswire",
+"title": "Jinxin Technology Holding Company to Hold Extraordinary General Meeting on January 28, 2027",
+"url": "https://www.prnewswire.com/news-releases/jinxin-technology-holding-company-to-hold-extraordinary-general-meeting-on-january-28-2027-302975244.html",
+"time": "2026-12-28T14:00:00Z",
+"tickers": [
+"NAMI"
+],
+"t212": [
+"NAMI"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "prnewswire",
+"title": "Travelzoo Announces Share Repurchase Program",
+"url": "https://www.prnewswire.com/news-releases/travelzoo-announces-share-repurchase-program-302975083.html",
+"time": "2026-12-28T14:00:00Z",
+"tickers": [
+"TZOO"
+],
+"t212": [
+"TZOO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Photronics Announces Additional $50 Million Capacity Under Share Repurchase Program",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNekZHX25VZTBZMktWdmlIMEp6ZFc5RzFzUEMwUVBMSFRnYVF3d2xSRTB5aFZ6YVdQSVZXRUVnUmJZZzN1MGNCaWFnVlF5azNLN0RRdzFBT1c1cnJvNkRoQVNGQjZ4eGgwTFhHbkhrX3U5Zjg3TTFnNGxPeWZzeWlLcXRfZEpON01nTzZsU3pRZUpJYXZLaktkdHpPN29hOXZOeFd3TEMyLUhtUW96enE2dFhCZlZMdE01bmJkYS1TSE5rbHBKa0J2ZnpxRlgzakdhbGlObEZlV0Y3S2c4Q1JJUG9YZXpXd2dEV1E?oc=5",
+"time": "2026-12-28T14:00:00Z",
+"via": "google-news",
+"tickers": [
+"PLAB"
+],
+"t212": [
+"PLAB"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Kura Sushi USA to Announce Fiscal First Quarter 2027 Financial Results on January 7, 2027",
+"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNVVQdzduZ2tlRDg3Y1JfUF9HUEM4S2xBQXhIX1N2TFBaVGpkZC1pS3F3eEJIZWdYdWEyMm1kdmI0MThOOGprd3JZTkNOblFDU2pqR09xLUk5c19DLVV6V28xX3pNSVJSZHBkZ09iTTFueEZEemhaNkpmcFZpaDBjZ3g3UlRsQm9qcERKUEVpLVBhWk9SRDZ2REpqazZuaUhFOUtOeXBHd19BZlFPakhGemY3dUVKcWFUYWpnTFU5UGVMTUJyWGk3Um0tNlVPQVBja3NESXotOEktSjdOWlpqTDRCcnJZQ1U3SEpHZFppUXJWQQ?oc=5",
+"time": "2026-12-28T14:00:00Z",
+"via": "google-news",
+"tickers": [
+"KRUS"
+],
+"t212": [
+"KRUS"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Greenland Mines Calls on Chipmakers to Back New Rare Earth Supply Amid China Export Concerns",
+"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUElyNmxjWVE1NWRTSl90MmZ2U1ZhQnRqTjJkRjBlYVhpQmRSdFRwaEhsT1lWNF9KQVFLaG5fa3J4NFY1SGxjdEhuZmpHU3ZGTWRuYUNTWEhfenFPTExNT1JaTElRTjA1aThZYVlYYXlLRWFhNDVlbnREcVJodHh2VDZxWFlwWldOQnphTkIxT2tKLXU5MzJUZFlETGJKbU9UOW9jTm1yZ3h4T0VncnZiNXlPUXY5eVZldmdXT3ZmcDFjVWFnNG1xYks0R0pmR2JjTlJ4RHBtZU05YW1ITTFWc1pWckZuZEJzMUlFT0VtYjgzTnVJblo0?oc=5",
+"time": "2026-12-28T14:00:00Z",
+"via": "google-news",
+"tickers": [
+"GRML"
+],
+"t212": [
+"GRML"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Zeo Energy Sees Expanded Market Opportunity as Federal",
+"url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNnQ1c1haUmhISjFsQWptZTU3T1dDNGtfSU5YeHBBSU1vYTdQQV95aVh2dmpudmhIQjJ3bXZfOTh6N0hzZVZuTFRaV1dYNUZIWW9VUVVzSU9qQTRyV01vTFlkUy04UVlGcmphb1BxWUJQNHBYOE1XVjdrUzVDSDFiNzMzTDg2M204S2RFMmsxd21YMDZxLVBVSzJDNG4tcTlhVnJ4dFVEWldjWE91aEVOVmlvTmlHOC1RbG1zeXBtdjNSQ1BpNVBjMG0zUGx0aGdrVUpGRFJuVkxQR1A4V2JZRll6V2tPV0gtNmlUanJvSXBSTWt3MkJPS2I5OXNFQTFxYmthcTdFc3JEb3V3dEtITlZFSF9tQQ?oc=5",
+"time": "2026-12-28T14:00:00Z",
+"via": "google-news",
+"tickers": [
+"ZEO"
+],
+"t212": [
+"ZEO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Chegg Announces Reverse Stock Split",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONC03empCSm1PMzNrWlRXcDNYX1lkVnZvbW1rQjhRbEFLS2JRSDJSLXdHb3l2QVpyVl9BMnFxemhab1ZrendBVVg5cUxsVHFzbmJjbWtUdWtpOUV1MzJGV3I1NWd0RDdJOE1KUV9nQm5tOWlPWU51R2JTWG1nQUtnVHFXMzE3Vm5Mc2FwbW5Id1JFdmI5UXlFT2xXcWwySldLdDd3VHRvdURtcXM?oc=5",
+"time": "2026-12-28T14:00:00Z",
+"via": "google-news",
+"tickers": [
+"CHGG"
+],
+"t212": [
+"CHGG"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Fervo Energy Hits Another Landmark Milestone at Cape",
+"url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOUVR1UDdDbWZlN1VCUXh2VlhaUHJwaHRUdWNRQXdiM0N5ZF9jam5DOVZVdkFTbFhKNFBlbUlRVjRHXzBHZTZ4ZFBqM3RUbjFQbzJTOVVncmhMc1VHdmZvdmd2SDJBRmFOOUI4MmtmTHU2MXlpblYxLWRTYjU0QzlmQ1pBWVR2WjItUlZ3UVZkMTZJMk1haUN5MzlvVDUwRm9ZM3pTeVlkbWozRXV1WEpJRmJYX193U1BEblJTbFJWRndLTlkydTg5Y1ZvMU12Vm52NDc3SWMwSzRwV2E4WTRQN2xoWHV2cjV5bV9RQ0lHVzN3bHItRDhsUFhaZDVLRVB2NzU5ZHAyNldqaDJFYlQ5NkhJY1dsM0JtbXAwU2lzMWdLNDVQcXhNUg?oc=5",
+"time": "2026-12-28T14:00:00Z",
+"via": "google-news",
+"tickers": [
+"FRVO"
+],
+"t212": [
+"FRVO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "prnewswire",
+"title": "Mercantile Bank Corporation Announces Fourth Quarter and Full Year 2026 Results Conference Call and Webcast Mercantile Bank Corporation (NASDAQ: MBWM) will host a conference call and webcast at 10 a.m. ET on Tuesday, January 19, 2027, to discuss fourth...",
+"url": "https://www.prnewswire.com/news-releases/mercantile-bank-corporation-announces-fourth-quarter-and-full-year-2026-results-conference-call-and-webcast-302974465.html",
+"time": "2026-12-28T14:00:00Z",
+"tickers": [
+"MBWM"
+],
+"t212": [
+"MBWM"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:10:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Kura Sushi USA to Announce Fiscal First Quarter 2027 Financial Results on January 7, 2027",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427712/0/en/kura-sushi-usa-to-announce-fiscal-first-quarter-2027-financial-results-on-january-7-2027.html",
+"time": "2026-12-28T14:00:00Z",
+"tickers": [
+"KRUS"
+],
+"t212": [
+"KRUS"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "globenewswire",
+"title": "Greenland Mines Calls on Chipmakers to Back New Rare Earth Supply Amid China Export Concerns",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427715/0/en/greenland-mines-calls-on-chipmakers-to-back-new-rare-earth-supply-amid-china-export-concerns.html",
+"time": "2026-12-28T14:00:00Z",
+"tickers": [
+"GRML",
+"GRMLW"
+],
+"t212": [
+"GRML"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "globenewswire",
+"title": "Zeo Energy Sees Expanded Market Opportunity as Federal Reforms Could Unlock 167 GW of Additional U.S. Solar Capacity",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427717/0/en/zeo-energy-sees-expanded-market-opportunity-as-federal-reforms-could-unlock-167-gw-of-additional-u-s-solar-capacity.html",
+"time": "2026-12-28T14:00:00Z",
+"tickers": [
+"ZEO"
+],
+"t212": [
+"ZEO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "globenewswire",
+"title": "Chegg Announces Reverse Stock Split",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427718/0/en/chegg-announces-reverse-stock-split.html",
+"time": "2026-12-28T14:00:00Z",
+"tickers": [
+"CHGG"
+],
+"t212": [
+"CHGG"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "globenewswire",
+"title": "Photronics Announces Additional $50 Million Capacity Under Share Repurchase Program",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427719/0/en/photronics-announces-additional-50-million-capacity-under-share-repurchase-program.html",
+"time": "2026-12-28T14:00:00Z",
+"tickers": [
+"PLAB"
+],
+"t212": [
+"PLAB"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "globenewswire",
+"title": "Fervo Energy Hits Another Landmark Milestone at Cape Station \u2014 Declares Commercial Operation of GeoBlocks 2 and 3 Ahead of Schedule",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427720/0/en/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule.html",
+"time": "2026-12-28T14:00:00Z",
+"tickers": [
+"FRVO"
+],
+"t212": [
+"FRVO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:50:34Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Santacruz Silver Mining Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1548536/000149315226058351/0001493152-26-058351-index.htm",
+"time": "2026-12-28T13:59:44Z",
+"tickers": [
+"SCZM"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SCZM"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Algorhythm Holdings, Inc.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226058349/0001493152-26-058349-index.htm",
+"time": "2026-12-28T13:58:04Z",
+"tickers": [
+"RIME"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"RIME"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K IRSA INVESTMENTS & REPRESENTATIONS INC: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/933267/000093326726000119/0000933267-26-000119-index.htm",
+"time": "2026-12-28T13:57:45Z",
+"tickers": [
+"IRS"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"IRS"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K IM Cannabis Corp.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005884/0001178913-26-005884-index.htm",
+"time": "2026-12-28T13:55:07Z",
+"tickers": [
+"IMCC"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"IMCC"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K AIAI Holdings Corp: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058343/0001493152-26-058343-index.htm",
+"time": "2026-12-28T13:46:02Z",
+"tickers": [
+"AIAI"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"AIAI"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:50:23Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Alpha Tau Medical Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026132831/0001213900-26-132831-index.htm",
+"time": "2026-12-28T13:45:26Z",
+"tickers": [
+"DRTS"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"DRTS"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:50:23Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K BITMINE IMMERSION TECHNOLOGIES, INC.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226058342/0001493152-26-058342-index.htm",
+"time": "2026-12-28T13:45:19Z",
+"tickers": [
+"BMNR"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"BMNR"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:50:23Z"
+},
+{
+"source": "prnewswire",
+"title": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Indaptus Therapeutics, Inc. (NASDAQ: INDP)",
+"url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-indaptus-therapeutics-inc-nasdaq-indp-302975064.html",
+"time": "2026-12-28T13:45:00Z",
+"tickers": [
+"INDP"
+],
+"t212": [
+"INDP"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:50:23Z"
+},
+{
+"source": "globenewswire",
+"title": "Alpha Tau Receives Marketing Approval for Alpha DaRT\u00ae in Locally Advanced or Metastatic Pancreatic Cancer in Israel",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427709/0/en/alpha-tau-receives-marketing-approval-for-alpha-dart-in-locally-advanced-or-metastatic-pancreatic-cancer-in-israel.html",
+"time": "2026-12-28T13:45:00Z",
+"tickers": [
+"DRTS",
+"DRTSW"
+],
+"t212": [
+"DRTS"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Fangdd Network Group Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026132830/0001213900-26-132830-index.htm",
+"time": "2026-12-28T13:43:41Z",
+"tickers": [
+"DUO"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"DUO"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:50:23Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Virax Biolabs Group Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1885827/000119312526509291/0001193125-26-509291-index.htm",
+"time": "2026-12-28T13:43:20Z",
+"tickers": [
+"VRAX"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"VRAX"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:50:23Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K IRSA INVESTMENTS & REPRESENTATIONS INC: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/933267/000093326726000117/0000933267-26-000117-index.htm",
+"time": "2026-12-28T13:41:25Z",
+"tickers": [
+"IRS"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"IRS"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:50:23Z"
+},
+{
+"source": "prnewswire",
+"title": "Virax Biolabs Announces 1-for-4 Share Consolidation and Receipt of Nasdaq Staff Delisting Determination",
+"url": "https://www.prnewswire.com/news-releases/virax-biolabs-announces-1-for-4-share-consolidation-and-receipt-of-nasdaq-staff-delisting-determination-302975061.html",
+"time": "2026-12-28T13:41:00Z",
+"tickers": [
+"VRAX"
+],
+"t212": [
+"VRAX"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:50:23Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K SELLAS Life Sciences Group, Inc.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/0001104659-26-140812-index.htm",
+"time": "2026-12-28T13:39:01Z",
+"tickers": [
+"SLS"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"SLS"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Ads-Tec Energy Public Ltd Co: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1879248/000121390026132827/0001213900-26-132827-index.htm",
+"time": "2026-12-28T13:36:09Z",
+"tickers": [
+"ADSE"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"ADSE"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K NOMAD POWER SOLUTIONS, INC.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1335105/000149315226058336/0001493152-26-058336-index.htm",
+"time": "2026-12-28T13:30:21Z",
+"tickers": [
+"NMAD"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"NMAD"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:30:35Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K NOMAD POWER SOLUTIONS, INC.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1335105/000149315226058335/0001493152-26-058335-index.htm",
+"time": "2026-12-28T13:30:20Z",
+"tickers": [
+"NMAD"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"NMAD"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:30:35Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Kairos Pharma, LTD.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226058334/0001493152-26-058334-index.htm",
+"time": "2026-12-28T13:30:17Z",
+"tickers": [
+"KAPA"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"KAPA"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:30:35Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Youlife Group Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2028177/000121390026132824/0001213900-26-132824-index.htm",
+"time": "2026-12-28T13:30:05Z",
+"tickers": [
+"YOUL"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"YOUL"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:30:35Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Medirom Healthcare Technologies Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1819704/000119312526509278/0001193125-26-509278-index.htm",
+"time": "2026-12-28T13:30:02Z",
+"tickers": [
+"MRM"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"MRM"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:30:35Z"
+},
+{
+"source": "prnewswire",
+"title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
+"url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"BMNR"
+],
+"t212": [
+"BMNR"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "prnewswire",
+"title": "Ultra Clean To Present At Needham Growth Conference",
+"url": "https://www.prnewswire.com/news-releases/ultra-clean-to-present-at-needham-growth-conference-302973907.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"UCTT"
+],
+"t212": [
+"UCTT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "prnewswire",
+"title": "Ohmyswift Limited Announces Share Consolidation",
+"url": "https://www.prnewswire.com/news-releases/ohmyswift-limited-announces-share-consolidation-302975239.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"OMSW"
+],
+"t212": [
+"OMSW"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "prnewswire",
+"title": "Jersey Mike's Turns up Craveability with the New Grilled Turkey Bacon Ranch",
+"url": "https://www.prnewswire.com/news-releases/jersey-mikes-turns-up-craveability-with-the-new-grilled-turkey-bacon-ranch-302974436.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"JMKE"
+],
+"t212": [
+"JMKE"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "prnewswire",
+"title": "ITURAN TO PRESENT AT THE 29TH ANNUAL NEEDHAM GROWTH CONFERENCE IN NEW YORK",
+"url": "https://www.prnewswire.com/news-releases/ituran-to-present-at-the-29th-annual-needham-growth-conference-in-new-york-302975286.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"ITRN"
+],
+"t212": [
+"ITRN"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "prnewswire",
+"title": "Bitmine Immersion Technologies (BMNR) anuncia que sus tenencias de ETH alcanzan los 6,117 millones de tokens",
+"url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-anuncia-que-sus-tenencias-de-eth-alcanzan-los-6-117-millones-de-tokens-302975211.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"BMNR"
+],
+"t212": [
+"BMNR"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "globenewswire",
+"title": "Powell Max Announces Remington Firearms\u2019 Participation in IWA OutdoorClassics 2027",
+"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSzNoTF9raU1sZ3hvZTJtcExjei0zSjllc2wwQVU0YURUQW5yM0s4TE5JeE9jMTdUTEw4ZVZEbGlLa0xaczJEbk1URldGQlIzempRbC13a0VFckdxU2xFTDZjMmhfQ1duc19MX3B4Y0IyNEdLTWF2bXJCTVJxZF9kR1ZxdVRHQ2xiLTJSMUJIMVFtQ3NmUWFHU0wyVlhJcHdSTXlwTVZFRDFILUp4enkxd3NwX1Azd2pGbEJuZDRZZWlpdnA3S2JKTDQ1MGVGZTQ3LXV5QUJhaWdOOUlhR3pNenpQb1NzMlNw?oc=5",
+"time": "2026-12-28T13:30:00Z",
+"via": "google-news",
+"tickers": [
+"PMAX"
+],
+"t212": [
+"PMAX"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "globenewswire",
+"title": "Micware Founder and CEO Kenji Narushima Outlines Vision for",
+"url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNeWhsRl94Z0J1Mi1vSEF0bFJqWG5TcE0tVnhjbGFlaFlPVm5odndEaDA1bmpzUHhaS3ltME54NFVfSXlqOHpTU3JRY204ZHZveEdac3I4cU9kME5QVG5CSHU4bkR3bUVaY1dISXVwWkZfaURqQVh1U0pOYV83U1RmRnAwU0dYWFMzRVJjWmdrTjRDTVdjcVRjYlYzeENJR0FVTHQ0M04xZ0pUb2x0N0cxTElTOVdGTG03V255TlZFRVpPN2R5dVdjQXdtbExObFdtWVNTTml4dHM4N1ZyVzBhZEt1SkhoZzZyUl9WUnJZRG1hUmh4S1FjZmdEOUtwZ0VjeFB3Q0p1XzlqakNURHFncktJYWhMMktDeklpMno2RmQ0anZualZRZXNGUFNhUmptX1V0SlJpNzZDQQ?oc=5",
+"time": "2026-12-28T13:30:00Z",
+"via": "google-news",
+"tickers": [
+"MWC"
+],
+"t212": [
+"MWC"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "accessnewswire",
+"title": "LiveOne (NASDAQ:LVO) Announces December 30 Investor Event from Aspen Featuring B2B Partnership Launch and 2027 Business Outlook",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWXczMzFSNHlFWE9Wd3Q3SlRQSzlOci1falJ3bXBYWW5wZGFITm1CT3BFTEhBRTVRY2JkODdycERNcWpBT1hQSWg4b1BYdEczVkxteVZMZG9vT2hzNG5sTGNET0dtbzN0RmZMX0VzVzk5dHNraVRLbGkxNVR6NEFPbnNEZHBoLWNnRERIUnNia2E2S0VGajRWT3h1ZTE3TXlSV3JqUFcyWVJWTnowUTRObnIxUjhmdzl4ZHVuNXdFdzV3aVExWWJZY1NncFZwWVpnWUlrcGwyc2hCdlJVbWxnV2VPUGM?oc=5",
+"time": "2026-12-28T13:30:00Z",
+"via": "google-news",
+"tickers": [
+"LVO"
+],
+"t212": [
+"LVO"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "prnewswire",
+"title": "FF EAI Robotics (FFR) Accelerates Its Embodied AI Ecosystem with CES 2027 Product Debuts, Landmark Education Partnership and U.S. Factory Pilot Production FF EAI Robotics Ecosystem Inc. (NASDAQ: FFR) (\"FFR\" or the \"Company\"), a U.S.-based Embodied AI (\"EAI\") robotics company, today shared a weekly...",
+"url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-accelerates-its-embodied-ai-ecosystem-with-ces-2027-product-debuts-landmark-education-partnership-and-us-factory-pilot-production-302975166.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"FFR"
+],
+"t212": [
+"FFR"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:40:30Z"
+},
+{
+"source": "globenewswire",
+"title": "Powell Max Announces Remington Firearms\u2019 Participation in IWA OutdoorClassics 2027",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427701/0/en/powell-max-announces-remington-firearms-participation-in-iwa-outdoorclassics-2027.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"PMAX"
+],
+"t212": [
+"PMAX"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Micware Founder and CEO Kenji Narushima Outlines Vision for the Company\u2019s Evolution Toward a Global IT Platform Enterprise in Newsweek Feature",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427702/0/en/micware-founder-and-ceo-kenji-narushima-outlines-vision-for-the-company-s-evolution-toward-a-global-it-platform-enterprise-in-newsweek-feature.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"MWC"
+],
+"t212": [
+"MWC"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "FangDD Announces US$96 Million Acquisition Agreement to Deepen Synergies Between Its Online Platform and Real Estate Transaction Business",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427704/0/en/fangdd-announces-us-96-million-acquisition-agreement-to-deepen-synergies-between-its-online-platform-and-real-estate-transaction-business.html",
+"time": "2026-12-28T13:30:00Z",
+"tickers": [
+"DUO"
+],
+"t212": [
+"DUO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Surgery Partners, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140804/0001104659-26-140804-index.htm",
+"time": "2026-12-28T13:15:02Z",
+"tickers": [
+"SGRY"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"SGRY"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:20:31Z"
+},
+{
+"source": "prnewswire",
+"title": "Danaher Schedules Fourth Quarter 2026 Earnings Conference Call",
+"url": "https://www.prnewswire.com/news-releases/danaher-schedules-fourth-quarter-2026-earnings-conference-call-302975129.html",
+"time": "2026-12-28T13:15:00Z",
+"tickers": [
+"DHR"
+],
+"t212": [
+"DHR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:20:31Z"
+},
+{
+"source": "prnewswire",
+"title": "NVDA 11-DAY DEADLINE ALERT: NVIDIA Corporation Investors with Substantial Losses Have Opportunity to Lead the NVIDIA Class Action Lawsuit",
+"url": "https://www.prnewswire.com/news-releases/nvda-11-day-deadline-alert-nvidia-corporation-investors-with-substantial-losses-have-opportunity-to-lead-the-nvidia-class-action-lawsuit-302975114.html",
+"time": "2026-12-28T13:13:00Z",
+"tickers": [
+"NVDA"
+],
+"t212": [
+"NVDA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:20:31Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Service Properties Trust: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/945394/000110465926140803/0001104659-26-140803-index.htm",
+"time": "2026-12-28T13:12:57Z",
+"tickers": [
+"SVC"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"SVC"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:20:31Z"
+},
+{
+"source": "prnewswire",
+"title": "Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit National securities litigation firm Hagens Berman is alerting investors in Intel Corporation (NASDAQ: INTC) to another federal securities class...",
+"url": "https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit-302975113.html",
+"time": "2026-12-28T13:11:00Z",
+"tickers": [
+"INTC"
+],
+"t212": [
+"INTC"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K SL Science Holding Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2070534/000110465926140802/0001104659-26-140802-index.htm",
+"time": "2026-12-28T13:10:21Z",
+"tickers": [
+"SLBT"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SLBT"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "prnewswire",
+"title": "Fervo Energy Company (NASDAQ: FRVO) Securities Class Action: Hagens Berman Alerts FRVO IPO Investors of Jan. 19, 2027 Lead Plaintiff Deadline Following Q3 2026 Losses and Technology Disclosures",
+"url": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302975123.html",
+"time": "2026-12-28T13:09:00Z",
+"tickers": [
+"FRVO"
+],
+"t212": [
+"FRVO"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "prnewswire",
+"title": "ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased",
+"url": "https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased-302975085.html",
+"time": "2026-12-28T13:07:00Z",
+"tickers": [
+"NOW"
+],
+"t212": [
+"NOW"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K CorMedix Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026132814/0001213900-26-132814-index.htm",
+"time": "2026-12-28T13:06:22Z",
+"tickers": [
+"CRMD"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"CRMD"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "prnewswire",
+"title": "Medline Inc. (NASDAQ: MDLN) Securities Class Action: Hagens Berman Alerts Investors in $MDLN Stock Fraud Lawsuit Ahead of January 25, 2027 Lead Plaintiff Deadline.",
+"url": "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-securities-class-action-hagens-berman-alerts-investors-in-mdln-stock-fraud-lawsuit-ahead-of-january-25-2027-lead-plaintiff-deadline-302975112.html",
+"time": "2026-12-28T13:06:00Z",
+"tickers": [
+"MDLN"
+],
+"t212": [
+"MDLN"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "Algorhythm Wins $48 Million Contract to Provide Engineering",
+"url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQ1U0a1M4VEtHTkhuaW95U0RFQW1lU0drOXRHVDZvTWtTM2IwQzlnM25ySmJTV1Z6VXhrLVdzc3hxQWMteXRJSUxLQnJBcGFDUl9aNmp4MWt1SV9NQUVORFdBQ1BvUmNrQ2dYREt2NzAtT1g0WjBPN0tNdmxOYnBGNGppSTFMU0U0ek9oekhkRVFHaTVGZE1waFczYUdtZnlJMHlySTJLSHYtOTZ5NlZ2YTNxWVlaRXlTajlGa04wZ2FMTk1RbmxUYnc2QmZTaUpCZ2FHMDlBYm13RFJ6ZFFXWk9uWmYwX1dBWGltYWREX3dfYjNubkxOZjhZeVluSTVKY0hCSTBfWjhHSzN1MzhwWGt4Y1lBNTZFZlkxak5zNnVTT2xnNElxdXBnTGw?oc=5",
+"time": "2026-12-28T13:06:00Z",
+"via": "google-news",
+"tickers": [
+"RIME"
+],
+"t212": [
+"RIME"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:20:31Z"
+},
+{
+"source": "globenewswire",
+"title": "Algorhythm Wins $48 Million Contract to Provide Engineering and Consulting Services for a $50 Billion, Multi-Year Project in Western US",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427698/0/en/algorhythm-wins-48-million-contract-to-provide-engineering-and-consulting-services-for-a-50-billion-multi-year-project-in-western-us.html",
+"time": "2026-12-28T13:06:00Z",
+"tickers": [
+"RIME"
+],
+"t212": [
+"RIME"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K InspireMD, Inc.: 7.01 Reg FD release, 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1433607/000149315226058330/0001493152-26-058330-index.htm",
+"time": "2026-12-28T13:05:25Z",
+"tickers": [
+"NSPR"
+],
+"form": "8-K",
+"items": [
+"7.01",
+"8.01"
+],
+"t212": [
+"NSPR"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "prnewswire",
+"title": "ALHC INVESTOR ALERT: Hagens Berman Urges Alignment Healthcare (NASDAQ: ALHC) Investors with Substantial Losses to Contact Firm Ahead of Feb. 19, 2027 Lead Plaintiff Deadline",
+"url": "https://www.prnewswire.com/news-releases/alhc-investor-alert-hagens-berman-urges-alignment-healthcare-nasdaq-alhc-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-19-2027-lead-plaintiff-deadline-302975106.html",
+"time": "2026-12-28T13:04:00Z",
+"tickers": [
+"ALHC"
+],
+"t212": [
+"ALHC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "60 Degrees Pharmaceuticals Announces Plan to Release",
+"url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNaVhtaXFOM05zMWRtbTQ5dFUtWHJmM3VrZmhzcXVocm92aTZOV3pscjVkNzN3OU9DYXFUaEV4dGV3eFZwaUFWY1NqdEJqU3poVzhZUE5zaXV1WkRzZjZXX0dITlJaYVhhSDkwcTRJRGU3VHE2djBFRExOYmFWeC1kbEZidzk5dWhmajVjRVRBYzV0ZXhxalh3NUdocFZwTDB4dS1RWXJlVkozdHliT0ZCNlJDMUhTVVNVQ0tVa2pLT3pnYy1uWkZNSDdwb2V1VFgydm84S1RqSjRDR0FuOURpWUtQdkVRUk5zMVBGajhUSl85NWNfZmRaSVZha2JBaW84Z3NmaERxU2tKeFRQdWhXTnFQZjhIQ0ZGOG9EVHpDVVkwb2dESHJYUlV0V0dQRGFPUm9NNF85UGJ0THdhTFowaFpRSQ?oc=5",
+"time": "2026-12-28T13:04:00Z",
+"via": "google-news",
+"tickers": [
+"SXTP"
+],
+"t212": [
+"SXTP"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "60 Degrees Pharmaceuticals Announces Plan to Release Hospitalized Babesiosis Clinical Trial Results and Request FDA Pre-sNDA Meeting in February 2027",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427695/0/en/60-degrees-pharmaceuticals-announces-plan-to-release-hospitalized-babesiosis-clinical-trial-results-and-request-fda-pre-snda-meeting-in-february-2027.html",
+"time": "2026-12-28T13:04:00Z",
+"tickers": [
+"SXTP",
+"SXTPW"
+],
+"t212": [
+"SXTP"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "prnewswire",
+"title": "Alibaba Group Holding (BABA) Scrutinized Over Reported Links to Megaspeed, Hagens Berman Invites Investors Who Suffered Over $1 Million in Losses to Contact its Attorneys Regarding the Case and January 19, 2027 Lead Plaintiff Deadline",
+"url": "https://www.prnewswire.com/news-releases/alibaba-group-holding-baba-scrutinized-over-reported-links-to-megaspeed-hagens-berman-invites-investors-who-suffered-over-1-million-in-losses-to-contact-its-attorneys-regarding-the-case-and-january-19-2027-lead-plaintiff-dead-302975079.html",
+"time": "2026-12-28T13:03:00Z",
+"tickers": [
+"BABA"
+],
+"t212": [
+"BABA"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Apyx Medical Corp: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/719135/000143774926040754/0001437749-26-040754-index.htm",
+"time": "2026-12-28T13:02:32Z",
+"tickers": [
+"APYX"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"APYX"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Strive, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/0001628280-26-081212-index.htm",
+"time": "2026-12-28T13:01:25Z",
+"tickers": [
+"ASST"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"ASST"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Atlas Trinity Tech Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1948443/000121390026132809/0001213900-26-132809-index.htm",
+"time": "2026-12-28T13:01:02Z",
+"tickers": [
+"ATTT"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"ATTT"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "prnewswire",
+"title": "Stryker Corporation (SYK) Faces Securities Class Action Amid Questions About Inari Being \"Fully Operational\"",
+"url": "https://www.prnewswire.com/news-releases/stryker-corporation-syk-faces-securities-class-action-amid-questions-about-inari-being-fully-operational-302975110.html",
+"time": "2026-12-28T13:01:00Z",
+"tickers": [
+"SYK"
+],
+"t212": [
+"SYK"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K SMITHFIELD FOODS INC: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/91388/000009138826000079/0000091388-26-000079-index.htm",
+"time": "2026-12-28T13:00:36Z",
+"tickers": [
+"SFD"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"SFD"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K NexMetals Mining Corp.: 1.01 material agreement, 3.02 unregistered share sale, 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226058328/0001493152-26-058328-index.htm",
+"time": "2026-12-28T13:00:34Z",
+"tickers": [
+"NEXM"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"3.02",
+"7.01"
+],
+"t212": [
+"NEXM"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K UTime Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1789299/000149315226058329/0001493152-26-058329-index.htm",
+"time": "2026-12-28T13:00:26Z",
+"tickers": [
+"FXHO"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"FXHO"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K MIRA PHARMACEUTICALS, INC.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226058327/0001493152-26-058327-index.htm",
+"time": "2026-12-28T13:00:25Z",
+"tickers": [
+"MIRA"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"MIRA"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Strategy Inc: 7.01 Reg FD release, 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/0001193125-26-509243-index.htm",
+"time": "2026-12-28T13:00:17Z",
+"tickers": [
+"MSTR"
+],
+"form": "8-K",
+"items": [
+"7.01",
+"8.01"
+],
+"t212": [
+"MSTR"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Superplanet, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926040752/0001437749-26-040752-index.htm",
+"time": "2026-12-28T13:00:15Z",
+"tickers": [
+"SUPA"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"SUPA"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Chilwa Minerals Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2113605/000121390026132805/0001213900-26-132805-index.htm",
+"time": "2026-12-28T13:00:01Z",
+"tickers": [
+"CHWM"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"CHWM"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Intelligent Group Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1916416/000121390026132807/0001213900-26-132807-index.htm",
+"time": "2026-12-28T13:00:01Z",
+"tickers": [
+"INTJ"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"INTJ"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:00:49Z"
+},
+{
+"source": "globenewswire",
+"title": "Replimune to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUjFPQ1kzQ0czV2wyLThlTGlKT3JaS2kwd19ldXVLcHZhSmw2S3pOZEZ3ajBjZHhfaE4wbmU0U04xaEtuQlRiWEhoLW9VdDFIa2pQdEc3ZjZ5QkF0SE1Fcm16TXo2QWJUcG80TmJ3RUxXdTktSFhaVy1NcTUteHpoNW9VSmlmM3hidzhkQzJXUzJadVdrMHNtdE05cXl0dzZoWnJuZ2Nnal9ualR5OWUxMjh2Q0xzV3A2QXJ6U0N3YkFuSHU1QTZod3g2YTczX3c3NTJZbHhDVTd6bm1r?oc=5",
+"time": "2026-12-28T13:00:00Z",
+"via": "google-news",
+"tickers": [
+"REPL"
+],
+"t212": [
+"REPL"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "InnovAge Announces Participation at the 45th Annual J.P. Morgan Healthcare Conference",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVGtPWnhqY2F4Q05sSzEtdnV1VlZocUtDTG16aUNBQVNuOTRkdEV3c0gxVlhsZmhsYndfSjhQamJJcUNhU2FkemVnN0VMTzRsTkN5b2Fua2tCeG4wUjBXckxjVTQ3ODZWWHJHSlkzVUpQam5PQTNRV21obzA3dFFPejhOYVl5SVpUZ2IxVzBORTRra0ktcEF4WXN3NzFiakRiRm9uNkxFbkVRTjlaRE5uRW11UE5BRGJJRlVKcDV0OTA1VGl2WnF2ZXlzWHVtQXpTeDFUZnozdWFHVERhakI3NXJQWWltV0lMRjZRMA?oc=5",
+"time": "2026-12-28T13:00:00Z",
+"via": "google-news",
+"tickers": [
+"INNV"
+],
+"t212": [
+"INNV"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "SL Science Holding Limited Announces Effective Date of Share Consolidation and Dual-Class Share Structure",
+"url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYkhyaFVHU0VqMVdtQloyMUp3QThXek1JdUdRekgyNHV3RlFlLXgzU2JPaURkcm9fMERuNDg5S2FndTJKc2w4QzNlVm0tSEVTZEs5NEdJWFJkOERZZTdyaGJfa0lkb3lER3p2bGxsTmtfOW93Zkx5dEJNWTd4dFlKNVdDSzJMVnJGNVZEWkd4MVoyalFDMjhXQ2N3RWlzT1ZzQ0NxblV6RzdOTEI2cTBsT211R1VGTU0tSnJtSnFvZTctZXlvWnRCWnpVM3NnMlFQaDhUc1AwRmxEaDJtZ1ZhWVZoVFRpOXQ0WXQtQU1MSWpPQ0V4YnJYOXk2SDctNHoxWWpiMG1hcTA?oc=5",
+"time": "2026-12-28T13:00:00Z",
+"via": "google-news",
+"tickers": [
+"SLBT"
+],
+"t212": [
+"SLBT"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "AZIO AI Holdings Enters Letter of Intent to Acquire 5% of",
+"url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPbjliSm4tVlR0cDRaay1FdmFMeUhxMEwxWEx4VWN4M3JTeDNBZnhCZFNNSVhTQzdFczVNaW9JODc4QTV4WGdZaFIwd3o0Q3NSYVRrQ2lLNXdxYXVXWkFpWGdSODVqczFFTzhJYkhnbGxIOS14NUF0QnVwbFdsTEdDSDJRZ2M0T3FKMjYzYXBhZVdObWU1MkI1a0xkcmJaYnJIN2QtQ1RLYko3N2R3YlVQVkhSTGU4WUFSSU4yaXEzZ2xBaWY4TENHX09tS1JVcFhLbGhvUzhCNE9KdFlXbkNYQzVjNjV3dWVNTVc1MFdqT3BBSEhRTEVkbV92N2lteUVpTXp2TWV2emhPck9Sc0VTSGs5QkR0QzYyMktWd2xXd0ZBclVEa1hLY2VyWDNtSFhudW81OUkxUE5oOFpieDZzLVR5MmxDdTg3cVRYWEI4ZVJGN0V1ZkpZeE9rMnhjckp3THc?oc=5",
+"time": "2026-12-28T13:00:00Z",
+"via": "google-news",
+"tickers": [
+"AZIO"
+],
+"t212": [
+"AZIO"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "InspireMD Announces FDA Approval of Original CGuard\u00ae",
+"url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdVNhbk9WNmtMNnFxMERIMUtlb3BfeFoteFdpR2NVY042WjAwQjFFWDV4eHFkQVBoSHFkVWVBdEZ4WDNlMU5sMzEyX3g5bHhQbnN2MjF6MDN6eGhoSy1ldnJ0b2NXLWZWTDQtZWR0V2Mwb3M4MUpHNTA2dVM5bkZOY3dIVEVYdElDY05GYTd5T1lmYUJxNHZwYmVjOFlvcUdieXhlSFhkM0FPQ1BhT0lmOVZTQ2pzdGZDbFF2bWpkNTVfNjJ1dFpRZjBFcjlGcHdfUFdOU0o3Y3Zoa1FSUW9vZ3EtVm5BNDlBc0ttcDRsX0ZvMG1selViRmtTZGVUYzJSY1V4Q3g5MWlCLUx0MlB5R2Vqc3J6QQ?oc=5",
+"time": "2026-12-28T13:00:00Z",
+"via": "google-news",
+"tickers": [
+"NSPR"
+],
+"t212": [
+"NSPR"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "MIRA Pharmaceuticals Engages WEP Clinical as CRO to Advance",
+"url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQYXF0VTFkS0VpMnlfNlBwTE1nMG1PVFpJMVBhOTlES3hDLUZxX1NpUDloX01iTXRReGxCaFhrbEVacE5Ra3BFZi04emsycWxiMUlCT0pRS2g0anBEM3RoZnd0MXhsTGtqdUZJZkJSZF8zUHI0RHFnaXBwSXBKOHFTMzFHNlE2V256ZUxrbWlaTkY5Z2JJckpuNTRlQ1ltWkVITkNFRTI4azNqVkE2al9yMnlzUFgtaWtLaFFZd2Nhb013QlRFUExCcW0xMUJfSGtxa3RZZzF1Vzl1dy1fbnNuQjNhWDR5SmpxUHFPRzg4RGxkQXVHUVpqZm9NRFRSWnlac1FWZEROZzhZSm1jQXU3enpVc05fWTJWZUJyOHp3TzA3aWVVd3c?oc=5",
+"time": "2026-12-28T13:00:00Z",
+"via": "google-news",
+"tickers": [
+"MIRA"
+],
+"t212": [
+"MIRA"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "Apyx Medical Strengthens European Product Portfolio with CE Marking of the Apyx One Console",
+"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbUZaUjJwQWowZkpwVDdEeE1IM2duc0NHcW1pQ3pocHpuQW11amVKai05Xy1ER0dPMjlXdzBWM0lkdXNTazRidkJXOHdtUnktNUlpODBtNTFYVndrTUp0bUxDdWZaaUxJU21ZMFZFV2hWQi1RTlQzMjhZRUNkN3FhLVVLeFhZb1BDblRtSktxVDN1ZkU5MThUZ2dOUDFPMlNiSWlGTFY0bGxxSGozM1lHV0dtQmZ1c2g3N0ZlVzRYYlNTRldFYS1LbkRmMGtZN2l2OGJXb3N4eC03c1ZhMTJVOTcxYzJva2t1MDBoZ1doYzVmQmdUYXc?oc=5",
+"time": "2026-12-28T13:00:00Z",
+"via": "google-news",
+"tickers": [
+"APYX"
+],
+"t212": [
+"APYX"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "One Stop Systems Receives $2.8 Million Order for",
+"url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOTHo0QlFMVG52T0VEcGxHeEtJOHlzdGlmaFFjYmRtYXpPTVdVaU1VNG05Q0JFNUhJREpTRWhlQXh6SnRhREVnRWVQd2JENFRsaG1VQVp1ajFtb0F5WDZWSEdINXgxRXBUeC1TN0d5MHRIV1d0cU50OS1kTmwxbzBpTWZKOUdJUVpNS1JwUDk2di1KOXB6RzQ2dG1QNHJnUlBlVGVZbDhKUVU0UjZXeW1SWEtKM1RIbnUxU3dzTE90TnZtNTdkOG9XSjNDYkJZZzZTNkZWYXFVZXlFWjBIb3plYTV0Sk54M3c2eFE5Qk9NSmRCSFFLOHpJLUhOUllPODlkSk1XaGdGSzhUc1FmbzRNeVFSOVVfaDVuek5EeG1UOEIydHdjOXpJ?oc=5",
+"time": "2026-12-28T13:00:00Z",
+"via": "google-news",
+"tickers": [
+"OSS"
+],
+"t212": [
+"OSS"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "globenewswire",
+"title": "InspireMD Announces FDA Approval of Original CGuard\u00ae Carotid Stent System for Carotid Artery Stenting (CAS) Procedures",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427677/0/en/inspiremd-announces-fda-approval-of-original-cguard-carotid-stent-system-for-carotid-artery-stenting-cas-procedures.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"NSPR"
+],
+"t212": [
+"NSPR"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Everli Joins Anthropic\u2019s Claude Partner Network to Bring AI to Grocery Retailers",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427678/0/en/everli-joins-anthropic-s-claude-partner-network-to-bring-ai-to-grocery-retailers.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"EVRL",
+"EVRLW"
+],
+"t212": [
+"EVRL"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Weight Watchers Expands Clinical Offerings with Access to Novo\u2019s Newly FDA-Approved Glemway\u00ae",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427679/0/en/weight-watchers-expands-clinical-offerings-with-access-to-novo-s-newly-fda-approved-glemway.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"WW"
+],
+"t212": [
+"WW"
+],
+"flags": [
+"financing"
+],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Replimune to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427681/0/en/replimune-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"REPL"
+],
+"t212": [
+"REPL"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Del Taco Brings More Crunch, More Cheese and Bold Flavor with NEW Double Crunch Pizza",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427682/0/en/del-taco-brings-more-crunch-more-cheese-and-bold-flavor-with-new-double-crunch-pizza.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"JACK"
+],
+"t212": [
+"JACK"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "FXHO Announces Proposed US$10 Million Computing Power Procurement Under Non-Binding LOI",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427683/0/en/fxho-announces-proposed-us-10-million-computing-power-procurement-under-non-binding-loi.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"FXHO"
+],
+"t212": [
+"FXHO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "InnovAge Announces Participation at the 45th Annual J.P. Morgan Healthcare Conference",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427684/0/en/innovage-announces-participation-at-the-45th-annual-j-p-morgan-healthcare-conference.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"INNV"
+],
+"t212": [
+"INNV"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "One Stop Systems Receives $2.8 Million Order for Next-Generation Expansion Systems from Tier 1 Global Computing Platform Provider",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427685/0/en/one-stop-systems-receives-2-8-million-order-for-next-generation-expansion-systems-from-tier-1-global-computing-platform-provider.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"OSS"
+],
+"t212": [
+"OSS"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "SL Science Holding Limited Announces Effective Date of Share Consolidation and Dual-Class Share Structure",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427686/0/en/sl-science-holding-limited-announces-effective-date-of-share-consolidation-and-dual-class-share-structure.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"SLBT"
+],
+"t212": [
+"SLBT"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Apyx Medical Strengthens European Product Portfolio with CE Marking of the Apyx One Console",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427688/0/en/apyx-medical-strengthens-european-product-portfolio-with-ce-marking-of-the-apyx-one-console.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"APYX"
+],
+"t212": [
+"APYX"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "MIRA Pharmaceuticals Engages WEP Clinical as CRO to Advance Ketamir-2 Into Phase 2a Proof-of-Concept Study for Neuropathic Pain",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427690/0/en/mira-pharmaceuticals-engages-wep-clinical-as-cro-to-advance-ketamir-2-into-phase-2a-proof-of-concept-study-for-neuropathic-pain.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"MIRA"
+],
+"t212": [
+"MIRA"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "AZIO AI Holdings Enters Letter of Intent to Acquire 5% of TexOil Holdings Inc. at a $200 Million Third-Party Valuation, Advancing Its Gas-to-Compute Strategy: Land, Power, Then AI",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427693/0/en/azio-ai-holdings-enters-letter-of-intent-to-acquire-5-of-texoil-holdings-inc-at-a-200-million-third-party-valuation-advancing-its-gas-to-compute-strategy-land-power-then-ai.html",
+"time": "2026-12-28T13:00:00Z",
+"tickers": [
+"AZIO"
+],
+"t212": [
+"AZIO"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "accessnewswire",
+"title": "KIDZ AI Completes Demonstration of Virtual Learning World",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQnRlUk5Qd0VuYXl4R2ItZVdvWmVyNWZMR2tyVGRfWnJ0TFVmOGNVbzZTLXQ2UFo4OGFYVGFaUy1UbkZYbGtQbkh0OUNlNk5yQXp4bzctVVFpSFdlM2U0MHRXTWdGOXdfOFM3MHVnaDhyQnFSUUNBQVJ6Z1c2eFlNNkhwRVdySm0wa045SUJCWXMtSXVxOHA2MVNtdGd3cEEzV0dwYjl1OThDbHVtWXBqVVJ2aDd1dlM0cVZoRGlaRXRjbUphYm1sUXRkWDVlNWJzN01uallMY3Q1UTVnQy11OHpSb2M?oc=5",
+"time": "2026-12-28T12:55:00Z",
+"via": "google-news",
+"tickers": [
+"KIDZ"
+],
+"t212": [
+"KIDZ"
+],
+"flags": [],
+"first_seen": "2026-12-28T13:10:22Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Iambic Therapeutics, Inc.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1997038/000119312526509234/0001193125-26-509234-index.htm",
+"time": "2026-12-28T12:49:23Z",
+"tickers": [
+"IAM"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"IAM"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:50:25Z"
+},
+{
+"source": "globenewswire",
+"title": "Foresight Signs $2.6 Million Binding Commercialization Agreement for UrbanSight with Leading South Korean Company",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427675/0/en/foresight-signs-2-6-million-binding-commercialization-agreement-for-urbansight-with-leading-south-korean-company.html",
+"time": "2026-12-28T12:47:00Z",
+"tickers": [
+"FRSX"
+],
+"t212": [
+"FRSX"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K ERICSSON LM TELEPHONE CO: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/717826/000162828026081208/0001628280-26-081208-index.htm",
+"time": "2026-12-28T12:43:29Z",
+"tickers": [
+"ERIC"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"ERIC"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:50:25Z"
+},
+{
+"source": "globenewswire",
+"title": "Quantum Cyber to Sponsor the Federal Quantum Readiness Forum 2027 and Advances Quantum Antenna Prototype Selection",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427674/0/en/quantum-cyber-to-sponsor-the-federal-quantum-readiness-forum-2027-and-advances-quantum-antenna-prototype-selection.html",
+"time": "2026-12-28T12:33:00Z",
+"tickers": [
+"QUCY"
+],
+"t212": [
+"QUCY"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "prnewswire",
+"title": "IM Cannabis Announces Space Defense Innovations Signs Letter of Intent for Industrial and Commercial Cooperation in Electronic Fuzes in Poland",
+"url": "https://www.prnewswire.com/news-releases/im-cannabis-announces-space-defense-innovations-signs-letter-of-intent-for-industrial-and-commercial-cooperation-in-electronic-fuzes-in-poland-302975277.html",
+"time": "2026-12-28T12:32:00Z",
+"tickers": [
+"IMCC"
+],
+"t212": [
+"IMCC"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:40:26Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Forafric Global PLC: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1903870/000149315226058319/0001493152-26-058319-index.htm",
+"time": "2026-12-28T12:30:57Z",
+"tickers": [
+"AFRI"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"AFRI"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:30:40Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K HERON THERAPEUTICS, INC. /DE/: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/818033/000114036126049556/0001140361-26-049556-index.htm",
+"time": "2026-12-28T12:30:46Z",
+"tickers": [
+"HRTX"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"HRTX"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:30:40Z"
+},
+{
+"source": "globenewswire",
+"title": "Eagle Nuclear Energy Enters into Definitive Agreement to Acquire Noble Plains Uranium",
+"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPamcxMFRGNTBUdUVUdG1lbzhvOHQwXzQ2VWFmNW5ZR0Zld2xoSWQtbW12WXpvb1JReWdOLVRwSlk1QVNTVGFyMlc2amFxcnZOY3hWVXBFQTM4MVZkT3cwZXdVQUZKNWpTWVZEU1ZOMnhYT3IxeU5TUmNUU0JxbFRrR2FQd3dnUktQTXlkTnFBelRyVmJnZms5Qk5janQ0MVhHalQ0blA0QzRua2xhQmNuSElfS1ZpMHRuZVhIUmRGcFBPckJZdjlxV3ZpNGNRSnQtTEJlc1hyd3p0dEdWREtURWViRVVzRGdPWk5iQnZn?oc=5",
+"time": "2026-12-28T12:30:00Z",
+"via": "google-news",
+"tickers": [
+"NUCL"
+],
+"t212": [
+"NUCL"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:40:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Medicus Pharma Receives FDA Feedback Supporting Initial",
+"url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOZ3hkRVJkTDRlRWxIV3hjMTJQUWw3STNteTJ2WjZsQ2ZRR0pFVEtVTEtvZlVrS0JCRzJ6NjhlXzIyOGRrLVlqeHRjQ3ZmcldEbUcwQ3h1WUV3NmdGcUptd01TNHcxMFBTbDFsVTRRSjVEeTZMVWpUVkZlUm5nOFJjbkVYdWpkSnFiNkhkV3FGTkhYVEV1WkhZZU16SW1aZVd0Y0FFNE9lNWQwN0VpaVlNV3hRT2J0WWxjWUJkUEp5cXQ2cFQ2NEloVDlNNkc1OXhZQWg0bGlsNG16TTNVNFlDVFVXWTJhcGVwT3Joa01HUXR5b0VMZ0hiSG1icUd6TlpSY0dlNzBpbEJDSGpQV09fb01kV25FdkxZQjlNY3RpTDkxRlQ4d3IzNlloRWw1ZmpxTVpqQg?oc=5",
+"time": "2026-12-28T12:30:00Z",
+"via": "google-news",
+"tickers": [
+"MDCX"
+],
+"t212": [
+"MDCX"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:40:26Z"
+},
+{
+"source": "globenewswire",
+"title": "Medicus Pharma Receives FDA Feedback Supporting Initial Stage of Teverelix\u00ae Phase 2b/3 Registrational Intent Advanced Prostate Cancer Study",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427673/0/en/medicus-pharma-receives-fda-feedback-supporting-initial-stage-of-teverelix-phase-2b-3-registrational-intent-advanced-prostate-cancer-study.html",
+"time": "2026-12-28T12:30:00Z",
+"tickers": [
+"MDCX"
+],
+"t212": [
+"MDCX"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Eagle Nuclear Energy Enters into Definitive Agreement to Acquire Noble Plains Uranium",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427671/0/en/eagle-nuclear-energy-enters-into-definitive-agreement-to-acquire-noble-plains-uranium.html",
+"time": "2026-12-28T12:30:00Z",
+"tickers": [
+"NUCL",
+"NUCLW"
+],
+"t212": [
+"NUCL"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K CHEMICAL & MINING CO OF CHILE INC: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/909037/000090903726000044/0000909037-26-000044-index.htm",
+"time": "2026-12-28T12:26:55Z",
+"tickers": [
+"SQM"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SQM"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:30:40Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Rafael Holdings, Inc.: 7.01 Reg FD release, 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/0001213900-26-132785-index.htm",
+"time": "2026-12-28T12:23:16Z",
+"tickers": [
+"RFL"
+],
+"form": "8-K",
+"items": [
+"7.01",
+"8.01"
+],
+"t212": [
+"RFL"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:20:31Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K CHUNGHWA TELECOM CO LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1132924/000119312526509208/0001193125-26-509208-index.htm",
+"time": "2026-12-28T12:22:26Z",
+"tickers": [
+"CHT"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"CHT"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:20:31Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K CID Holdco, Inc.: 7.01 Reg FD release",
+"url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/0001213900-26-132781-index.htm",
+"time": "2026-12-28T12:19:11Z",
+"tickers": [
+"DAIC"
+],
+"form": "8-K",
+"items": [
+"7.01"
+],
+"t212": [
+"DAIC"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:20:31Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K XPLR Infrastructure, LP: 1.01 material agreement, 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/0001104659-26-140786-index.htm",
+"time": "2026-12-28T12:08:00Z",
+"tickers": [
+"XIFR"
+],
+"form": "8-K",
+"items": [
+"1.01",
+"8.01"
+],
+"t212": [
+"XIFR"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Tonix Pharmaceuticals Holding Corp.: 8.01 other events",
+"url": "https://www.sec.gov/Archives/edgar/data/1430306/000149315226058301/0001493152-26-058301-index.htm",
+"time": "2026-12-28T12:05:33Z",
+"tickers": [
+"TNXP"
+],
+"form": "8-K",
+"items": [
+"8.01"
+],
+"t212": [
+"TNXP"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "Attention Long-Term Shareholders of Coastal Financial Corporation (NASDAQ: CCB); Erasca, Inc. (NASDAQ: ERAS); Millrose Properties, Inc. (NYSE: MRP); and Unicycive Therapeutics, Inc.\u00a0(NASDAQ: UNCY): Grabar Law Office is Investigating Claims on Your Behalf",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427667/0/en/attention-long-term-shareholders-of-coastal-financial-corporation-nasdaq-ccb-erasca-inc-nasdaq-eras-millrose-properties-inc-nyse-mrp-and-unicycive-therapeutics-inc-nasdaq-uncy-grab.html",
+"time": "2026-12-28T12:05:00Z",
+"tickers": [
+"CCB",
+"ERAS",
+"MRP",
+"UNCY"
+],
+"t212": [
+"CCB",
+"ERAS",
+"MRP",
+"UNCY"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Tiziana Life Sciences Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026132769/0001213900-26-132769-index.htm",
+"time": "2026-12-28T12:01:21Z",
+"tickers": [
+"TLSA"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"TLSA"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K INNOVATIVE FOOD HOLDINGS INC: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/312257/000118518526006241/0001185185-26-006241-index.htm",
+"time": "2026-12-28T12:00:34Z",
+"tickers": [
+"IVFH"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"IVFH"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Mobilicom Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1898643/000121390026132767/0001213900-26-132767-index.htm",
+"time": "2026-12-28T12:00:19Z",
+"tickers": [
+"MOB"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"MOB"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Tiziana Life Sciences Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026132766/0001213900-26-132766-index.htm",
+"time": "2026-12-28T12:00:19Z",
+"tickers": [
+"TLSA"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"TLSA"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Macro Bank Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1347426/000110465926140781/0001104659-26-140781-index.htm",
+"time": "2026-12-28T12:00:18Z",
+"tickers": [
+"BMA"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"BMA"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K OneConstruction Group Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2030834/000121390026132764/0001213900-26-132764-index.htm",
+"time": "2026-12-28T12:00:01Z",
+"tickers": [
+"ONEG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"ONEG"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K PSYENCE BIOMEDICAL LTD.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1985062/000121390026132765/0001213900-26-132765-index.htm",
+"time": "2026-12-28T12:00:01Z",
+"tickers": [
+"PBM"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"PBM"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Clearmind Medicine Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1892500/000121390026132763/0001213900-26-132763-index.htm",
+"time": "2026-12-28T12:00:01Z",
+"tickers": [
+"CMND"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"CMND"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K AMTD Digital Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1809691/000121390026132762/0001213900-26-132762-index.htm",
+"time": "2026-12-28T12:00:01Z",
+"tickers": [
+"HKD"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"HKD"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Climb Bio to Present at 45th Annual J.P. Morgan Healthcare Conference",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRklHbkN3SjJ3TlhzM00wZjhNWDEzQTRKV1cxLVEwWjh0VjhtckdIemxDa2N6c2pnd3Z1bEpnVkgtN1pjRXdKVldUQnY5dG9taDVIOFFRQ1RWUnlYS3kwZ2R0LWtNSkNfWFNmalYzcXhGX3hpMU5MT08zaHJfRUV2eTE3RlNlNFdISlFFTzc2ekRDZmg0anNjaWRPdU1nOVo4Z0lkeVIyUVJNS1JBaERtZUw1elJkVWdJSHkxRHM4TVV0aVlsQW5wWXRTT2hiWG5abUVpNU5zRQ?oc=5",
+"time": "2026-12-28T12:00:00Z",
+"via": "google-news",
+"tickers": [
+"CLYM"
+],
+"t212": [
+"CLYM"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "Lumexa Imaging Announces Participation in J.P. Morgan 2027 Healthcare Conference",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNODZaa2RDaVBjNDlYZm9XajlfcG84QXJvNjdvcnB0aF9nTl85TW5sRVNiME9UVkxkeTJuMlRKd05ybEVGbG1zUzZWaTJtblo4YVZnejVnUFQ5REdwYUNhTUY2SmZmQ2hKaVN6X0VPNktiYjJqcHBBQVA5SFNiTExtZURjZWZqV1NGQndQeFJlTE1Eck00M0hKdkJlTk5ONUdkakNDOFZSazJncXJhVTZhVTVrY3d5VkFiME1PSzlaZVk1V3BGcjA0aEl2TGd3MFdwajBLQkl5MFhQdkRkYURJLUtpUFozdw?oc=5",
+"time": "2026-12-28T12:00:00Z",
+"via": "google-news",
+"tickers": [
+"LMRI"
+],
+"t212": [
+"LMRI"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "Baker Hughes Announces Dates for Fourth-quarter and Full-year 2026 Earnings Release and Webcast",
+"url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUnVEQ2NZNkl0NmsyVGs3dlpGNUU4bnJfZGhFNDdsLU5HZ2xPRUNkY1VVNXczQy11Xzl6VVFnX3FIV3ZqM0pxQmpRT1lGX0VERlUybFlfLXRPZVRTNkp5c25kUjFxdUZNcjFJZHhYS1VSWi1fM21tekFtNVJrVjhmOE5kcWpoUl9mc3dlXzFSMEZNaUR4aDdOaWxRb09LdzlPQnRHX0U1d0hCa3psY1N6Z0tkV3dJa3VsWlFZNHROSW1seVU2bVBYZU54eXN6U1RBNXdUNWpVZFpYdmJ5OHIxRHZDSldjVkNDdk5wTWluWWdFOFg5TjdjdU55QQ?oc=5",
+"time": "2026-12-28T12:00:00Z",
+"via": "google-news",
+"tickers": [
+"BKR"
+],
+"t212": [
+"BKR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "Aurora Mobile and Exabytes\u2019 AI Competition Yields Practical Solutions for Southeast Asian Businesses",
+"url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVGljcjlLSGdfamszdk1sUGZBbGVrY1dTUllrV2tkdkVhcDJpTElNOTlOdk9QTm5WQllmdXIwQnhHcTBmTWtQMVVibThvcG5KNHlHdVRCWWhEZmpMWHBXSDNNSnBGVkU4MjBMV2VRX0JmeC1vTFVOd0ZpZnZpUWg5bWxEOWtBZHVoaU9UQkZnRENoZ2pkMmRJWTlFczVjMldpVDIyWnFzam1acTUyX2hVSEZKa1BQUldrczFaR3VrWEtjVjhZU1pNUnB3a3g1U0EwbjJGcE9waVZ4RG40ZThERUJaR2R4NFowaG9ZNk91RFR2ZE1TbVpfX3lsS0NudUxv?oc=5",
+"time": "2026-12-28T12:00:00Z",
+"via": "google-news",
+"tickers": [
+"JG"
+],
+"t212": [
+"JG"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "Alpha Modus Holdings, Inc. Unveils Digital Financial",
+"url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNRWhwMWw0Vzk3SGllcWg1X2tHdUl5OXUtMGhHT0c1aXJXU2kzc1FubFlPWVA1VWdEMEEtSXB2Q0ltbnFZazFuS1JNLTFpdHBLUUp6WXc0dUdPRGxHQi1JWEhOR0VWTklMeDRrdDFHN29RYngzZjhVNGlsVzFMSGphN0RDS0dxRzZFbEd0YXpzNjNraHA3Mm9hckNKT2l6Y1l4UzlqdHM4ODVUSVBnNWVwam9jcXhWWkIzRHdrMkhGZ2szREZiZkJrMXdfZHpVMEt1blNaM0kxQVhLTWlaSzVwS2U2d3pic2FRV1d6eW41RjZ6OXc4SXJUMEdQbXN4ZU9Gc2hOZVQ3dWdwQTBzam5zTFA1SVNjeFpwSy1USGdWVHpYSURGNXJQbzAwbw?oc=5",
+"time": "2026-12-28T12:00:00Z",
+"via": "google-news",
+"tickers": [
+"AMOD"
+],
+"t212": [
+"AMOD"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "NRx Pharmaceuticals Announces Cooperative Research and",
+"url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOb3I4cTdIOHFyWVFjc2hiUTRuUkRKaUNqYzhaVUVVTElMRHFnTUdZUzR0WFdBTWluOEhZQjhpS05kVnpnbjE1Ykl4SWdIQ3B3V21weWpqT1Q1R2ZZSWhTVmRISnU0YVVrR2E5V0pxTDBtLUhNZjdRTHVWRnBiSUp6N0J2QmFBYUVpT1ExZUEwWV9RSkstTU1WUXJnU1JKcFktYUhuR2lZUnVGcjJMTzdJSDFZQUV4OE9oWDhLQmNIVC00RUNOeUJYc2l5V1BFOExvUkdfRzFpSG9lVTBtMVFxRVhydWQ4VUUtblBmOEN0V21GMlh6alFHQ3dUb25fVGowMFJ6VTVKQ1NualJvaVhzcExlY3AyTXpCV0JTUjVoTE5NbmdqWWhsR2pWemFOTUU2?oc=5",
+"time": "2026-12-28T12:00:00Z",
+"via": "google-news",
+"tickers": [
+"NRXP"
+],
+"t212": [
+"NRXP"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "Tonix Pharmaceuticals Announces Another Major Payer",
+"url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVUxzSm9sYjFmVl9XRWphdnRGbG5xSGhad3lNV3RGbUhjLUdhYXdjeE9nZU9BU2hyUFN3elNXSU1hX0VKa2F6YVNrc1JSdENvQVFGZzRjRGRiYTZVeW9qdjA4eGZlcl9HTjdqTkN3ZUg5MnBlcHMwUjRFVFkxYWZpV2xzLW9NX2o0aXBaMS1Yb1Y1TGIzVWJvNU1MZmFseDQxYnZ3X1M5UjdINEhGZVB2eGVfWTFNNlQ1andlVjlkREpiR0x1Ti1EWmVFOHVIazJrVTRRX0s0alZKM2UycmtBd193RW1TcXR0S0RNZ2NFbTRIdmVjOHFVc05jMkFWQXdFa2Vsbk1sMW5PUENrTzNDR1JwRlJRTjhoXzh1RDB2bkFkQ3FoUDBERg?oc=5",
+"time": "2026-12-28T12:00:00Z",
+"via": "google-news",
+"tickers": [
+"TNXP"
+],
+"t212": [
+"TNXP"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "Rafael Holdings Announces FDA Acceptance for Filing and",
+"url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOX3JqaG4wSTgxOVN2ZkdkTDFiQk4xRXAxazhOYmx4UE5iWng1YXRjRk1odjMxdEt6UVljT1MxUWxBcmx4M2NjS09acjh3bUN3elBpXzlSRERpWmluX0p6UFd4WnlIcWx3Q3lOTFN0ZzJRTDc2bk5LOFZMd3pPbVZZTGd1aUxVRjdZTC1udFdMVGRYRTVQTEZFTzItS003cjM0Vm5zeGlRdnZLQjlVeDYtTmVmMFowdnNOY1B1QTlQQllkRW02b2JxNlEtTDRMOTk1RW0xVHhzdmc4bjJ3Zm85OG0xeWprZEIzVzlmV0dqWWxMWmJRZXBPdVZPQmFjSVR0d3hEQlVzRlZrSFo5TjlFZ014WVFpX0NPZW56eWVCVVhZRVNSaWx3aXlMQkdla2FSWkUySDk5LWYwRE01ajRVZ1gtaTJEOVpEZDVjblFNUFFYNlhFOGVEQk5ualM?oc=5",
+"time": "2026-12-28T12:00:00Z",
+"via": "google-news",
+"tickers": [
+"RFL"
+],
+"t212": [
+"RFL"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:10:29Z"
+},
+{
+"source": "globenewswire",
+"title": "Tonix Pharmaceuticals Announces Another Major Payer Coverage Agreement with a Leading Pharmacy Benefit Manager (PBM) for TONMYA\u00ae",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427652/28908/en/tonix-pharmaceuticals-announces-another-major-payer-coverage-agreement-with-a-leading-pharmacy-benefit-manager-pbm-for-tonmya.html",
+"time": "2026-12-28T12:00:00Z",
+"tickers": [
+"TNXP"
+],
+"t212": [
+"TNXP"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Lumexa Imaging Announces Participation in J.P. Morgan 2027 Healthcare Conference",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427654/0/en/lumexa-imaging-announces-participation-in-j-p-morgan-2027-healthcare-conference.html",
+"time": "2026-12-28T12:00:00Z",
+"tickers": [
+"LMRI"
+],
+"t212": [
+"LMRI"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "NRx Pharmaceuticals Announces Cooperative Research and Development Agreement to Advance Rapid Depression Trial for Active-Duty Military",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427655/0/en/nrx-pharmaceuticals-announces-cooperative-research-and-development-agreement-to-advance-rapid-depression-trial-for-active-duty-military.html",
+"time": "2026-12-28T12:00:00Z",
+"tickers": [
+"NRXP"
+],
+"t212": [
+"NRXP"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Psyence BioMed Signs Definitive Agreement Securing U.S. Ibogaine License, Supply and Distribution Rights",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427657/0/en/psyence-biomed-signs-definitive-agreement-securing-u-s-ibogaine-license-supply-and-distribution-rights.html",
+"time": "2026-12-28T12:00:00Z",
+"tickers": [
+"PBM"
+],
+"t212": [
+"PBM"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Climb Bio to Present at 45th Annual J.P. Morgan Healthcare Conference",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427663/0/en/climb-bio-to-present-at-45th-annual-j-p-morgan-healthcare-conference.html",
+"time": "2026-12-28T12:00:00Z",
+"tickers": [
+"CLYM"
+],
+"t212": [
+"CLYM"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Baker Hughes Announces Dates for Fourth-quarter and Full-year 2026 Earnings Release and Webcast",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427664/0/en/baker-hughes-announces-dates-for-fourth-quarter-and-full-year-2026-earnings-release-and-webcast.html",
+"time": "2026-12-28T12:00:00Z",
+"tickers": [
+"BKR"
+],
+"t212": [
+"BKR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Aurora Mobile and Exabytes\u2019 AI Competition Yields Practical Solutions for Southeast Asian Businesses",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427659/0/en/aurora-mobile-and-exabytes-ai-competition-yields-practical-solutions-for-southeast-asian-businesses.html",
+"time": "2026-12-28T12:00:00Z",
+"tickers": [
+"JG"
+],
+"t212": [
+"JG"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "globenewswire",
+"title": "Alpha Modus Holdings, Inc. Unveils Digital Financial Infrastructure Strategy, Positioning Security Tokenization as Core RWA Initiative",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427661/0/en/alpha-modus-holdings-inc-unveils-digital-financial-infrastructure-strategy-positioning-security-tokenization-as-core-rwa-initiative.html",
+"time": "2026-12-28T12:00:00Z",
+"tickers": [
+"AMOD"
+],
+"t212": [
+"AMOD"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "accessnewswire",
+"title": "Harmony Gold Mining Company Limited (HMY) Investigation: Bronstein, Gewirtz & Grossman, LLC Encourages Investors to Contact the Firm to Learn More About the Investigation",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa3pYU3p1dzFJV0JUbTJwQUpMX210Y21LSFdhVFZlT3BKUXhUejR3UmduQnhmYm5uX1M4VkVTRTN0My05eGxPczZycWp0RFFRUXI1WTgxR1BhZHUyemh6RTBMYjNhczJ2WEZwSThzbThrNVEtbF9KTjNxTWRfY1NRV1RvamRPdTZkclNKMlhxRHJKcE5sYjRSRXY2WEp1VF9QcGM0V1ZEVGZGeEgxUU83eHZvWWFaUm9FTF85Uk9RZ0NKdTVwSVBGM1IzQ2hjOXZZUmwxc2lvZ1h6V0NiZUhDMlJxMA?oc=5",
+"time": "2026-12-28T12:00:00Z",
+"via": "google-news",
+"tickers": [
+"HMY"
+],
+"t212": [
+"HMY"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-29T02:38:12Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Vista Energy, S.A.B. de C.V.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1762506/000119312526509181/0001193125-26-509181-index.htm",
+"time": "2026-12-28T11:55:02Z",
+"tickers": [
+"VIST"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"VIST"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit",
+"url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxObVM1dXlJMDdjRFgzdUhjRWdHREtSeHV1aHoybVhKYjNsYjVTZmFoSUZ0NGxMZUNFV0dxdUw3RndFVUhJUEZMYUQzbVExSjBwNG9xb2h2c1RxZ1pDWjZqTGxZNlJmeWpKVnVrTHZsSkM1anNuUFA3ckozN3pZaEVoRHFmVGtsT2QzQzF1Z284NzRTZDRqdzZadXNKcmhpT21vNDNLUlkxNkk2VjFLS2xiQXhtSkNWS2p1WldNbDR4bUg1YlJaMXF0c0tuOXMtZklySUFHVUZ1eU0zVWJKbHM1SkRENXFlT3d0TG5TSGZkWEZIQzdTZHptS1h0M0RVaXZlaDJORHdpYnJ5ZXIxbHhGTS1pQ2xYU1VHUzVKMXV5Vnd6anAxQjA2b09uSzd5bGxqajBLMA?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"MDLN"
+],
+"t212": [
+"MDLN"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "NuScale Power Corporation (NYSE: SMR) Investors: Class",
+"url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQUFZZYUhyMnVBMlFjcUh0d3pwVDRWNEFYTUh3bDdSNllCdy13dnI3VktCNjdNY1gybU9QTmo4TzZLWU10U2dxTXZUengtOVBtM0IxUWlvY1J3Vk1RQ21VcWp1ZVNyVkxiSXMzTFFieFotREFXWndLenFOMFptUy00WlZ5X1lNRXp3MzdGaGJwTzhlQXhRZ1AxVkJkTG5jTWJoZ1d6bS1fZjE3Ri1tc0UtR0JOVzJQSjFRZllEcVhnZ1JjU0l5MU9OS3hYUGhWNU4zRjM0aVJ2MXZocTlBQjFwek14ZmYwN0dybkI2Y2s5UEdvVWRHSHhqc00tYllab1RqTkJVejlHVjNFZXJXLXo0WnhRYUo3OENFMWtoaFRXNkRwVDhQa003QTVSSlRfYjJHbXZza2pEZUs3TjJ4X1ZDMHg2VQ?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"SMR"
+],
+"t212": [
+"SMR"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Red Cat Holdings, Inc. (NASDAQ: RCAT) Investors: Class",
+"url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUXhtcGpxcHp0VWpiQmVDQ0VRekkyYkFTekJ0Z3ZPWE41VWYxZnk0dnNjZjdoNmRhNGQxZ2Rjemg2bjF6cjhaeGM3RHB1cnVnM3pTQm5VTUVudk5KZEdSOWpEOEFsTjNwMTVHTWRnSG9FR3JQaE9FYlVWZTlaV085cHVEUDZqcGpDUHNPc3hBeEwzUkRkRkY3TlpOLWFwTy1PeDlVOGdpRjdsVFB4NGdYMWdlMFNYYVRrUnJPZ0VCVUtfRkpubURwWExlVlp0MmVtNnUxU0JUSjhyNkJwM3RaYi1uMFQ0d2lHOTJEVWtBXzVMb1NCR3NFcVdvMzJyZGdFei05THFCV3dYaExSMjdzRjlhMFVjeWQ4N0hzWEpPYXNqeXpzQmhLUlhSTmZVUU1ySkVxSl81TjRjV08tVFpfMw?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"RCAT"
+],
+"t212": [
+"RCAT"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Trip.com Group Limited (NASDAQ: TCOM) Investors: Class",
+"url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNVWZ3elpPOEg3cHFCRDdBZWVNU2ptN2pZUHpRVEdGUUJZdUNFb0xpWTJwQXM5RnBKZXlyeFVqelZYNjBvLTJPQ09jbzBUTUVsQjl6ekRvRHdtLUN1X2k0R1NSUVlmNEhhQzA1Q1dlbmllUWhsMFM0am84WFFCUW96SWZ2Ukd0RTF5UElxZi1xYjZDeEF2Ul9QSHcyTGRFbHJ3NDJmY3pfdy02Z212Z2Z2aFpnbmFpcTlsbXBfdzFWME9fNUVlblVXUHRCOE1GWU8tVUdfdGRPcEF1LVdJVnF2YVUxaGpVeG9UWGN4TllmODB3WjFwZ29Dbl9aX3k0SVcxVy00aXNVaHVuWjdzejVIaExqWm0xM1ZYejlPeXNuZi1UYlVzVmcyZzJJMkg2NHFZRmh5bVpiVGFoU1hYREFXemRoNA?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"TCOM"
+],
+"t212": [
+"TCOM"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Caterpillar Inc. (NYSE: CAT) Investors: Class Action",
+"url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNeTU2WXNpTjVfZ013OWlpME1pUUFLZXU1VmRfTGxsWVhEYmdVUnR5alNoWFd1dDJRUE5BUG9LM1FfSjUyOWtmenNVSzY4eDR5MWU2SlhFR05ncmVJSmczQi1pUjFJY1RtWVJTN1RySjFSSUtuTFVqOVQ2dy1EdVRlRWN4VVZ1WDF6bjd2MXlPU1VJQkJDTHE3YWVjS01YVFJKSHFQcXVReXZ6dXItbDFnczhaR1hSbEN4OXl1UXpSdEJhWEJEcDlqZFRTeUFIakw0SVJfWFJ4YzdiT0ZMdk9OQnIzNVVRSk42T1ktUjMzekNJMkw2ZUpjSHNaOTd3Zjh6LUxnMV84d1lQUl82MDdPSmQ3aS1rVjRqRnludU0zbkpXeldIdUxCbEswTE1qbHpKcFF3MG5fbw?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"CAT"
+],
+"t212": [
+"CAT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class",
+"url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNcDE1QWlyYWZsZHN5TDJqOTA0TEZXX2NISk1kcThHQVFDM1N1WjVJR2tnbnM4SWxkZTNEakwxVThpeEFady0wdURZckNxRDNkV0Q3emF2UnlQWS1yMVYtbEdXcWJka0NicU93ODNUYTJyblhCVFdRNUFQakN3VnVLVmFnNUxWS0FUZ0d3RDVmakd5VFVGZmlZYWxxZGZnekQwMXc3M0FjRGZmaDVmZXZWd2pxRXVHMGFfSDBxNkFjcGNYU3YtLWJnWE5FRnRHSGxFZUJHS2FCUlhMNjRqRGhfdHhhdkZ1ZThJMmNDRnJVTHdoaElEY0lnbjRYNGd0dXA0NTEtY0pLdmRWQ281NUtLMXZ4Y1o1akVRbmc2OTQ5OVRjNzlQNmdLWDdrTVRiellzbGhHcFBSVF85T3VjeWdQS25GLTlacms?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"CBRS"
+],
+"t212": [
+"CBRS"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Alignment Healthcare, Inc. (NASDAQ: ALHC) Investors: Class",
+"url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQOXFaMEdOZF8wTTlwMXlQOFFrMEV4QjlrajViVUx4SjRnZlVlbWxoMTQyelY1dVNWNlFVUkFseUtHRHBweU4tY0lrWnVsMkp3STJ2QWZKSzFrTjlKcUZWdzg4WkctSjI1MDd3RFZ5US1BTE5reUZob3NEX083eWdEQ1UzSktvLWpEWHdOa1ZsWVowQld1RjZoWXQ2ODZQdW9nekRjV3dzTmV6aG5DQl80bDFrOEVXUEJCQ00zZTZCSGUwWFlBT3hMNGRISUpyWUgyZnlyZm1aUldWU0hMTUZfU2xPc2pOSUY1X0ROdS05UkRWNzhaQnUwWk5qTThRQjV3X295RVRrQnRVX2lqeEh5SmdEbG1xNDUwRm5CSjcyZV9aUXJFNGRCcm5fd2RySThvR0lqZGo0UXdHTC0ya1RiRzV0a3BkbFk?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"ALHC"
+],
+"t212": [
+"ALHC"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Magnitude International Limited (NASDAQ: MAGH) Investors",
+"url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPWXNYZ3VlRlFCWWRndXVFMGNkRS1kTldNQ21SVkZvbGtUemNEYjlJQ0lFRnphVjQ1U2RjVDE0YzA2VjRBeWxhNkZxUXlYR1pDMHFmaXJ4UTFtRkZXcW8yQkEyUExZYm1KS09jYUFTRThybzE2VkFZZ0hXbEdWZlRnVDdhUWtvM3VTVWMwdlJTWDIzd2JXN2FjX3Uwd3V5VnFvcnR6dEV1aGhpaDRBLUExUkZhY096c3M0ejlrbThlbFdPdDdjcXdScDdHX3l3Ry1yUERWNmNDY3VzMmVXZ2RNOWVLQkJLaTg4dmllSkFYRzFkZ2lGTGtDMWRvY3JqMGhjZ2Q3MkZqakVYR1pBdmRJNlhTcFc5YTJrdGpHeFNDQTRGZFdVZHp4LTdzc2VKTXlxZjE5b3ptUzNRUXg1TWRaRmc0Z1ExWXU1eUNYdWs2SE1jTC1Ib0ZJNDRzYVpMaFBvZmNFLWdiajA?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"MAGH"
+],
+"t212": [
+"MAGH"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Montauk Renewables, Inc. (NASDAQ: MNTK) Investors: Class",
+"url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQSkZaaTBOX1lENVloNjAtVWh5N3otRy1aVGFtNzY3UE55U3FYMTAxbzdzT0dMUlEzYkY0Z3lnRm5WMHpYaTRPal9zRDJJZWE2aWZSVm5nTHFXSlZ0dDN2VkZNbnJaNm5qNk1UNk9VWHV6QVhxbUx3XzltSExfTnFNU1JONkdqM2Rrb0g5bXEyLXNSWHJuZGN5TWVNUFpPdU1OZnM0dE1jYzZhWDJTVVNWUkJfaHo5TFRLYlZ2RTgybjl1OC1jbVhCX2JCNGtCTFdmU0VxNkw5dXpJUHpfWmVFMXZKZ0tDc3dveE9SSEJXYXhBcFZQaUpIbkVTS2Uxb1BiRmlzNWFhUnJWbGsxaGxESS1YM251U09Xa3FMejllZ1VRRWY2TXkzNTdKb2VKcmVOTVZtdm1ZN3BteXA5eDJ3NDFqYw?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"MNTK"
+],
+"t212": [
+"MNTK"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO",
+"url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOMkduM25ha0F1cEJKa3BkNldrUk4zRkUxUGFnaGxub0pYbFpCc09uUUtqV1pwU3B2dkhmV0tmMk8yVDBzSXNreEVJYjl4MTdHOGdNWUk2ekZ2QlUtNlVsNml2akhMbms4bmprS3hsc0tMN2U3RmVBdnNpeXJXRDYyVEJKT0dfeG01eFBXTktDN1JTZTMtYlcybVM3ZV9XMmNZQ2dGcUdRM1NmejV0WDZ1WmxFSWIzY24td0pVbTV5b3Q2VXdzdUh3Q1c4eWh5OF96Yk5lZVVxUHNCM05iZkVEWjdwUU9nblRGNkdYQ252cTZvWlVlTHg4YUpOSWhTdjAySEZYc2pPQm9rcTVaVWUzSTFxb25Zc0EzZ3FTOWd1TFlhU1YzNFlrcDljZ05hMnh5TktqTG1ud2xLTGFfaGpEN1V0SFU5MVRDSnRtMjBFVV8?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"AADX"
+],
+"t212": [
+"AADX"
+],
+"flags": [],
+"first_seen": "2026-12-28T12:00:41Z"
+},
+{
+"source": "globenewswire",
+"title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Alibaba Group Holding Limited (NYSE: BABA) \u2014 Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+"url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPb3gxdFBhUmc3OTdkME5pMGE3VlN2NDB4cXIwbFpzWnZlY1VMNkk3TmNvb3FXa29Vb2NuNWJMMU9zbGJPVjFZc1FGNV9HNnFfQlcyMmliQjhFTTBxajRVcGcwc0oyYm1wWDJxMXFNSzZNb0E4VWxNNnNwU0JBMWhCc0cxak94MzRkckFHTFBVMzQ3Y2o2RkkxLU1SZFFMOExaRE92X3VPaVMtWTJlSnNMRDJQVTVwVkdjeUthSm9lX3dxeG1qTkdFNHdRZTFCOWRXalgxeEc1ZG5oaU9RLS1TbW1pNUVyZXdHWDV1VVhfTDdXMEtFMkVRdk04by1SRDFvcU9WeW1jMWdhY2tsSmxTUGFzTVN3d0lLZTJjSmxuUW40UEVMNTVOZ3VKeE9OSmFWck0tTVJITjdCQzh5X3hRbXNyVHNlYi1PY3VNRm9xUjR3U2FJSElrcnQ0ZWVGa0J3UVZQc2dWLVFWWnFz?oc=5",
+"time": "2026-12-28T11:45:00Z",
+"via": "google-news",
+"tickers": [
+"BABA"
+],
+"t212": [
+"BABA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T15:50:24Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K TURKCELL ILETISIM HIZMETLERI A S: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1071321/000110465926140764/0001104659-26-140764-index.htm",
+"time": "2026-12-28T11:37:42Z",
+"tickers": [
+"TKC"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"TKC"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:40:26Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K SIMPPLE LTD.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1948697/000149315226058293/0001493152-26-058293-index.htm",
+"time": "2026-12-28T11:35:05Z",
+"tickers": [
+"SPPL"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SPPL"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:40:26Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Micropolis AI Robotics: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1993431/000121390026132737/0001213900-26-132737-index.htm",
+"time": "2026-12-28T11:30:29Z",
+"tickers": [
+"MCRP"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"MCRP"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:30:36Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K The9 LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1296774/000110465926140756/0001104659-26-140756-index.htm",
+"time": "2026-12-28T11:30:10Z",
+"tickers": [
+"NCTY"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"NCTY"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:30:36Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K DAQO NEW ENERGY CORP.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1477641/000110465926140751/0001104659-26-140751-index.htm",
+"time": "2026-12-28T11:21:43Z",
+"tickers": [
+"DQ"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"DQ"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:30:36Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K DR REDDYS LABORATORIES LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000856/0001575872-26-000856-index.htm",
+"time": "2026-12-28T11:16:26Z",
+"tickers": [
+"RDY"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"RDY"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:20:25Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Shell plc: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326008268/0001171843-26-008268-index.htm",
+"time": "2026-12-28T11:15:05Z",
+"tickers": [
+"SHEL"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SHEL"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:20:25Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K MKDWELL Tech Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1991332/000149315226058287/0001493152-26-058287-index.htm",
+"time": "2026-12-28T11:15:04Z",
+"tickers": [
+"MKDW"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"MKDW"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:20:25Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K DR REDDYS LABORATORIES LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000854/0001575872-26-000854-index.htm",
+"time": "2026-12-28T11:12:02Z",
+"tickers": [
+"RDY"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"RDY"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:20:25Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K SUMITOMO MITSUI FINANCIAL GROUP, INC.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526509126/0001193125-26-509126-index.htm",
+"time": "2026-12-28T11:11:47Z",
+"tickers": [
+"SMFG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SMFG"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:20:25Z"
+},
+{
+"source": "globenewswire",
+"title": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.",
+"url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFNBM3lBRkl6blpnNFc1NXNqVHZ3RUtRRW9xS25YbXJDUkdrRkZGUUNIbW0teTNFMFF0TXEycXFJSXU3Z0hjbGJFUDJka2dRMXNnNkRoZVpGdElnNXZ4ZjJtd3ZzYVNBWldoU0J6ZUpScU1YSEZQS2x4YnhjZjhKREJmV244dkh5NXJETU5VQzRvQ3NwT2pyMTBHRFk1YWJoN1I5YWF3UDZYaHhoVUE3RlNKaEZ6OVVZMVN2ai03WkRlUDhBOUhqbEo2dEE0MllGVE9YY2d1b3dRRmQ0TVlQUHZkM3pUQkhuSzdGTkk4NFl1XzZXUzl6eUtoQUs?oc=5",
+"time": "2026-12-28T11:10:00Z",
+"via": "google-news",
+"tickers": [
+"SPPL"
+],
+"t212": [
+"SPPL"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:20:25Z"
+},
+{
+"source": "globenewswire",
+"title": "SIMPPLE Ltd. Announces Commencement of AI Platform Development through U.S. Subsidiary VectNex Inc.",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427628/0/en/simpple-ltd-announces-commencement-of-ai-platform-development-through-u-s-subsidiary-vectnex-inc.html",
+"time": "2026-12-28T11:10:00Z",
+"tickers": [
+"SPPL"
+],
+"t212": [
+"SPPL"
+],
+"flags": [],
+"first_seen": "2026-12-28T14:00:48Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K CENTRAL PUERTO S.A.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1717161/000129281426005634/0001292814-26-005634-index.htm",
+"time": "2026-12-28T11:09:33Z",
+"tickers": [
+"CEPU"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"CEPU"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:10:28Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K MITSUBISHI UFJ FINANCIAL GROUP INC: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/67088/000162828026081201/0001628280-26-081201-index.htm",
+"time": "2026-12-28T11:09:08Z",
+"tickers": [
+"MUFG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"MUFG"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:10:28Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Li Auto Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1791706/000110465926140742/0001104659-26-140742-index.htm",
+"time": "2026-12-28T11:08:35Z",
+"tickers": [
+"LI"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"LI"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:10:28Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K SUMITOMO MITSUI FINANCIAL GROUP, INC.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526509120/0001193125-26-509120-index.htm",
+"time": "2026-12-28T11:07:33Z",
+"tickers": [
+"SMFG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SMFG"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:10:28Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K ORIX CORP: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1070304/000119312526509116/0001193125-26-509116-index.htm",
+"time": "2026-12-28T11:05:36Z",
+"tickers": [
+"IX"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"IX"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:10:28Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K NOMURA HOLDINGS INC: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1163653/000119312526509114/0001193125-26-509114-index.htm",
+"time": "2026-12-28T11:05:26Z",
+"tickers": [
+"NMR"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"NMR"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:10:28Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K AEGON LTD.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/769218/000117184326008265/0001171843-26-008265-index.htm",
+"time": "2026-12-28T11:05:05Z",
+"tickers": [
+"AEG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"AEG"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Zhihu Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1835724/000110465926140729/0001104659-26-140729-index.htm",
+"time": "2026-12-28T11:04:47Z",
+"tickers": [
+"ZH"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"ZH"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K ECARX Holdings Inc.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1861974/000162828026081200/0001628280-26-081200-index.htm",
+"time": "2026-12-28T11:04:39Z",
+"tickers": [
+"ECX"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"ECX"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K Graf Global Corp.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1897463/000110465926140723/0001104659-26-140723-index.htm",
+"time": "2026-12-28T11:03:34Z",
+"tickers": [
+"TONT"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"TONT"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K WOODSIDE ENERGY GROUP LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/844551/000119312526509107/0001193125-26-509107-index.htm",
+"time": "2026-12-28T11:02:45Z",
+"tickers": [
+"WDS"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"WDS"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Amber International Holding Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926140721/0001104659-26-140721-index.htm",
+"time": "2026-12-28T11:02:44Z",
+"tickers": [
+"AMBR"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"AMBR"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K FIRST MAJESTIC SILVER CORP: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1308648/000119312526509105/0001193125-26-509105-index.htm",
+"time": "2026-12-28T11:02:23Z",
+"tickers": [
+"AG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"AG"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K IGC Pharma, Inc.: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006235/0001185185-26-006235-index.htm",
+"time": "2026-12-28T11:02:00Z",
+"tickers": [
+"IGC"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"IGC"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Turbogen Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/2088375/000121390026132698/0001213900-26-132698-index.htm",
+"time": "2026-12-28T11:01:48Z",
+"tickers": [
+"TRBG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"TRBG"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "8-K YUM BRANDS INC: 1.01 material agreement",
+"url": "https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715-index.htm",
+"time": "2026-12-28T11:01:42Z",
+"tickers": [
+"YUM"
+],
+"form": "8-K",
+"items": [
+"1.01"
+],
+"t212": [
+"YUM"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K UP Fintech Holding Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526509101/0001193125-26-509101-index.htm",
+"time": "2026-12-28T11:00:59Z",
+"tickers": [
+"TIGR"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"TIGR"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Kenon Holdings Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1611005/000117891326005877/0001178913-26-005877-index.htm",
+"time": "2026-12-28T11:00:47Z",
+"tickers": [
+"KEN"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"KEN"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K ALTERITY THERAPEUTICS LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1131343/000143774926040740/0001437749-26-040740-index.htm",
+"time": "2026-12-28T11:00:47Z",
+"tickers": [
+"ATHE"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"ATHE"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Viomi Technology Co., Ltd: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1742770/000149315226058274/0001493152-26-058274-index.htm",
+"time": "2026-12-28T11:00:46Z",
+"tickers": [
+"VIOT"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"VIOT"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K Kenon Holdings Ltd.: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1611005/000117891326005875/0001178913-26-005875-index.htm",
+"time": "2026-12-28T11:00:26Z",
+"tickers": [
+"KEN"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"KEN"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "sec-edgar",
+"title": "6-K SHINHAN FINANCIAL GROUP CO LTD: 6-K report",
+"url": "https://www.sec.gov/Archives/edgar/data/1263043/000119312526509024/0001193125-26-509024-index.htm",
+"time": "2026-12-28T11:00:13Z",
+"tickers": [
+"SHG"
+],
+"form": "6-K",
+"items": [],
+"t212": [
+"SHG"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "prnewswire",
+"title": "ECARX Announces Receipt of Nasdaq Minimum Bid Price Notification and Reaffirms its AI-Native Compute Strategy",
+"url": "https://www.prnewswire.com/news-releases/ecarx-announces-receipt-of-nasdaq-minimum-bid-price-notification-and-reaffirms-its-ai-native-compute-strategy-302975193.html",
+"time": "2026-12-28T11:00:00Z",
+"tickers": [
+"ECX"
+],
+"t212": [
+"ECX"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "prnewswire",
+"title": "Yiren Digital to Report Third Quarter 2026 Financial Results on December 30, 2026",
+"url": "https://www.prnewswire.com/news-releases/yiren-digital-to-report-third-quarter-2026-financial-results-on-december-30-2026-302975088.html",
+"time": "2026-12-28T11:00:00Z",
+"tickers": [
+"YRD"
+],
+"t212": [
+"YRD"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T11:10:28Z"
+},
+{
+"source": "globenewswire",
+"title": "Citizens Commission on Human Rights International Demands Global Ban on Electroshock Therapy in 2027",
+"url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPY3RmVl9Lay1wSjlvdmMyRkZ5NHdmTmZzeUNlZ2kwVFpycFAxZ0xsUXZBMC1mVi1zSTJWM19RclJvTFFrUWFQMHJDY2tsQml4UGtuTk1MenV2eU9XYkE4NnFmSmJZMTgwdFdydzZNUzE1R0ZEZnJycWpzRUx3dFg3cmlCTF9rcWkxZVNJRGxVSkFyQ3BEbTFIQ3dfTVZwWTJjWm13WVRtT1hYT2poVElXOHZxMGZIc3dpREZwZU90bDRjczUxdDdRaUliQ0FaZWcxNGxoZ29sdFNiUW9QRmJNbGNlSGpFWFZ0NTE1dzJ2Y0pwaktOdFZrdmhtYzRRbjVmTlE?oc=5",
+"time": "2026-12-28T11:00:00Z",
+"via": "google-news",
+"tickers": [
+"CIA"
+],
+"t212": [
+"CIA"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:10:28Z"
+},
+{
+"source": "prnewswire",
+"title": "Daqo New Energy's Subsidiary Xinjiang Daqo Provides Update on Final Judgement of its Litigation Event",
+"url": "https://www.prnewswire.com/news-releases/daqo-new-energys-subsidiary-xinjiang-daqo-provides-update-on-final-judgement-of-its-litigation-event-302975234.html",
+"time": "2026-12-28T10:00:00Z",
+"tickers": [
+"DQ"
+],
+"t212": [
+"DQ"
+],
+"flags": [],
+"first_seen": "2026-12-28T10:10:25Z"
+},
+{
+"source": "globenewswire",
+"title": "Saentra Forge Marks Structural Cost Reset Milestone, Advances Industrial Integration and Outlines 2027 Aerospace and Defense Growth Strategy",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427605/0/en/saentra-forge-marks-structural-cost-reset-milestone-advances-industrial-integration-and-outlines-2027-aerospace-and-defense-growth-strategy.html",
+"time": "2026-12-28T10:00:00Z",
+"tickers": [
+"SAEN"
+],
+"t212": [
+"SAEN"
+],
+"flags": [],
+"first_seen": "2026-12-28T11:00:49Z"
+},
+{
+"source": "prnewswire",
+"title": "Fervo Energy Company Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - FRVO",
+"url": "https://www.prnewswire.com/news-releases/fervo-energy-company-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights---frvo-302975161.html",
+"time": "2026-12-28T09:45:00Z",
+"tickers": [
+"FRVO"
+],
+"t212": [
+"FRVO"
+],
+"flags": [],
+"first_seen": "2026-12-28T09:50:31Z"
+},
+{
+"source": "prnewswire",
+"title": "TCOM Investors Have Opportunity to Lead Trip.com Group Limited Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-with-sbs-law-302975159.html",
+"time": "2026-12-28T09:41:00Z",
+"tickers": [
+"TCOM"
+],
+"t212": [
+"TCOM"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T09:50:31Z"
+},
+{
+"source": "prnewswire",
+"title": "INOD Investors Have Opportunity to Lead Innodata Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-with-sbs-law-302975163.html",
+"time": "2026-12-28T09:38:00Z",
+"tickers": [
+"INOD"
+],
+"t212": [
+"INOD"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T09:40:29Z"
+},
+{
+"source": "prnewswire",
+"title": "MAGH Investors Have Opportunity to Lead Magnitude International Ltd Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/magh-investors-have-opportunity-to-lead-magnitude-international-ltd-securities-fraud-lawsuit-with-sbs-law-302975158.html",
+"time": "2026-12-28T09:37:00Z",
+"tickers": [
+"MAGH"
+],
+"t212": [
+"MAGH"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T09:40:29Z"
+},
+{
+"source": "prnewswire",
+"title": "BA Investors Have Opportunity to Lead The Boeing Company Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/ba-investors-have-opportunity-to-lead-the-boeing-company-securities-fraud-lawsuit-with-sbs-law-302975155.html",
+"time": "2026-12-28T09:35:00Z",
+"tickers": [
+"BA"
+],
+"t212": [
+"BA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T09:40:29Z"
+},
+{
+"source": "prnewswire",
+"title": "NOW Investors Have Opportunity to Lead ServiceNow, Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/now-investors-have-opportunity-to-lead-servicenow-inc-securities-fraud-lawsuit-with-sbs-law-302975165.html",
+"time": "2026-12-28T09:29:00Z",
+"tickers": [
+"NOW"
+],
+"t212": [
+"NOW"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T09:40:29Z"
+},
+{
+"source": "prnewswire",
+"title": "ALHC Investors Have Opportunity to Lead Alignment Healthcare, Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/alhc-investors-have-opportunity-to-lead-alignment-healthcare-inc-securities-fraud-lawsuit-with-sbs-law-302975162.html",
+"time": "2026-12-28T09:27:00Z",
+"tickers": [
+"ALHC"
+],
+"t212": [
+"ALHC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T09:30:35Z"
+},
+{
+"source": "prnewswire",
+"title": "CAT Investors Have Opportunity to Lead Alignment Caterpillar Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/cat-investors-have-opportunity-to-lead-alignment-caterpillar-inc-securities-fraud-lawsuit-with-sbs-law-302975157.html",
+"time": "2026-12-28T09:24:00Z",
+"tickers": [
+"CAT"
+],
+"t212": [
+"CAT"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T09:30:35Z"
+},
+{
+"source": "prnewswire",
+"title": "Alibaba Group Holding Limited Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - BABA",
+"url": "https://www.prnewswire.com/news-releases/alibaba-group-holding-limited-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--baba-302975140.html",
+"time": "2026-12-28T09:22:00Z",
+"tickers": [
+"BABA"
+],
+"t212": [
+"BABA"
+],
+"flags": [],
+"first_seen": "2026-12-28T09:30:35Z"
+},
+{
+"source": "prnewswire",
+"title": "Applied Aerospace & Defense, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - AADX The DJS Law Group reminds investors of a class action lawsuit against Applied Aerospace & Defense, Inc. (\"Applied Aerospace\" or \"the Company\") (NYSE: ...",
+"url": "https://www.prnewswire.com/news-releases/applied-aerospace--defense-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights---aadx-302975153.html",
+"time": "2026-12-28T09:20:00Z",
+"tickers": [
+"AADX"
+],
+"t212": [
+"AADX"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T09:20:27Z"
+},
+{
+"source": "prnewswire",
+"title": "Stryker Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - SYK",
+"url": "https://www.prnewswire.com/news-releases/stryker-corporation-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--syk-302975144.html",
+"time": "2026-12-28T09:17:00Z",
+"tickers": [
+"SYK"
+],
+"t212": [
+"SYK"
+],
+"flags": [],
+"first_seen": "2026-12-28T09:20:27Z"
+},
+{
+"source": "prnewswire",
+"title": "Corteva, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - CTVA",
+"url": "https://www.prnewswire.com/news-releases/corteva-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--ctva-302975150.html",
+"time": "2026-12-28T09:15:00Z",
+"tickers": [
+"CTVA"
+],
+"t212": [
+"CTVA"
+],
+"flags": [],
+"first_seen": "2026-12-28T09:20:27Z"
+},
+{
+"source": "prnewswire",
+"title": "CBRS Investors Have Opportunity to Lead Cerebras Systems Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/cbrs-investors-have-opportunity-to-lead-cerebras-systems-inc-securities-fraud-lawsuit-with-sbs-law-302975145.html",
+"time": "2026-12-28T09:12:00Z",
+"tickers": [
+"CBRS"
+],
+"t212": [
+"CBRS"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T09:20:27Z"
+},
+{
+"source": "prnewswire",
+"title": "Cerebras Systems Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - CBRS",
+"url": "https://www.prnewswire.com/news-releases/cerebras-systems-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights---cbrs-302975141.html",
+"time": "2026-12-28T09:12:00Z",
+"tickers": [
+"CBRS"
+],
+"t212": [
+"CBRS"
+],
+"flags": [],
+"first_seen": "2026-12-28T09:20:27Z"
+},
+{
+"source": "prnewswire",
+"title": "Medline Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - MDLN",
+"url": "https://www.prnewswire.com/news-releases/medline-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--mdln-302975151.html",
+"time": "2026-12-28T08:49:00Z",
+"tickers": [
+"MDLN"
+],
+"t212": [
+"MDLN"
+],
+"flags": [],
+"first_seen": "2026-12-28T08:50:26Z"
+},
+{
+"source": "prnewswire",
+"title": "Trip.com Group Limited Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - TCOM",
+"url": "https://www.prnewswire.com/news-releases/tripcom-group-limited-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--tcom-302975149.html",
+"time": "2026-12-28T08:47:00Z",
+"tickers": [
+"TCOM"
+],
+"t212": [
+"TCOM"
+],
+"flags": [],
+"first_seen": "2026-12-28T08:50:26Z"
+},
+{
+"source": "prnewswire",
+"title": "Innodata Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - INOD",
+"url": "https://www.prnewswire.com/news-releases/innodata-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--inod-302975148.html",
+"time": "2026-12-28T08:44:00Z",
+"tickers": [
+"INOD"
+],
+"t212": [
+"INOD"
+],
+"flags": [],
+"first_seen": "2026-12-28T08:50:26Z"
+},
+{
+"source": "prnewswire",
+"title": "Magnitude International Ltd Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - MAGH",
+"url": "https://www.prnewswire.com/news-releases/magnitude-international-ltd-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights---magh-302975147.html",
+"time": "2026-12-28T08:43:00Z",
+"tickers": [
+"MAGH"
+],
+"t212": [
+"MAGH"
+],
+"flags": [],
+"first_seen": "2026-12-28T08:50:26Z"
+},
+{
+"source": "prnewswire",
+"title": "ServiceNow, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - NOW",
+"url": "https://www.prnewswire.com/news-releases/servicenow-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--now-302975143.html",
+"time": "2026-12-28T08:35:00Z",
+"tickers": [
+"NOW"
+],
+"t212": [
+"NOW"
+],
+"flags": [],
+"first_seen": "2026-12-28T08:40:28Z"
+},
+{
+"source": "prnewswire",
+"title": "Alignment Healthcare, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - ALHC",
+"url": "https://www.prnewswire.com/news-releases/alignment-healthcare-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--alhc-302975138.html",
+"time": "2026-12-28T08:32:00Z",
+"tickers": [
+"ALHC"
+],
+"t212": [
+"ALHC"
+],
+"flags": [],
+"first_seen": "2026-12-28T08:40:28Z"
+},
+{
+"source": "prnewswire",
+"title": "Caterpillar Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - CAT",
+"url": "https://www.prnewswire.com/news-releases/caterpillar-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--cat-302975137.html",
+"time": "2026-12-28T08:30:00Z",
+"tickers": [
+"CAT"
+],
+"t212": [
+"CAT"
+],
+"flags": [],
+"first_seen": "2026-12-28T08:40:28Z"
+},
+{
+"source": "prnewswire",
+"title": "BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/baba-investors-have-opportunity-to-lead-alibaba-group-holding-limited-securities-fraud-lawsuit-with-sbs-law-302975136.html",
+"time": "2026-12-28T08:29:00Z",
+"tickers": [
+"BABA"
+],
+"t212": [
+"BABA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T08:30:41Z"
+},
+{
+"source": "prnewswire",
+"title": "AADX Investors Have Opportunity to Lead Applied Aerospace & Defense, Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/aadx-investors-have-opportunity-to-lead-applied-aerospace--defense-inc-securities-fraud-lawsuit-with-sbs-law-302975139.html",
+"time": "2026-12-28T08:25:00Z",
+"tickers": [
+"AADX"
+],
+"t212": [
+"AADX"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T08:30:41Z"
+},
+{
+"source": "prnewswire",
+"title": "SYK Investors Have Opportunity to Lead Alignment Stryker Corporation Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/syk-investors-have-opportunity-to-lead-alignment-stryker-corporation-securities-fraud-lawsuit-with-sbs-law-302975135.html",
+"time": "2026-12-28T08:23:00Z",
+"tickers": [
+"SYK"
+],
+"t212": [
+"SYK"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T08:30:41Z"
+},
+{
+"source": "prnewswire",
+"title": "CTVA Investors Have Opportunity to Lead Alignment Corteva, Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/ctva-investors-have-opportunity-to-lead-alignment-corteva-inc-securities-fraud-lawsuit-with-sbs-law-302975133.html",
+"time": "2026-12-28T08:22:00Z",
+"tickers": [
+"CTVA"
+],
+"t212": [
+"CTVA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T08:30:41Z"
+},
+{
+"source": "prnewswire",
+"title": "INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-with-sbs-law-302975122.html",
+"time": "2026-12-28T08:07:00Z",
+"tickers": [
+"INTC"
+],
+"t212": [
+"INTC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T08:10:23Z"
+},
+{
+"source": "prnewswire",
+"title": "PTLO Investors Have Opportunity to Lead Portillo's Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/ptlo-investors-have-opportunity-to-lead-portillos-inc-securities-fraud-lawsuit-with-sbs-law-302975120.html",
+"time": "2026-12-28T08:06:00Z",
+"tickers": [
+"PTLO"
+],
+"t212": [
+"PTLO"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T08:10:23Z"
+},
+{
+"source": "prnewswire",
+"title": "SMR Investors Have Opportunity to Lead NuScale Power Corporation Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/smr-investors-have-opportunity-to-lead-nuscale-power-corporation-securities-fraud-lawsuit-with-sbs-law-302975119.html",
+"time": "2026-12-28T08:04:00Z",
+"tickers": [
+"SMR"
+],
+"t212": [
+"SMR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T08:10:23Z"
+},
+{
+"source": "prnewswire",
+"title": "NVDA Investors Have Opportunity to Lead NVIDIA Corporation Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/nvda-investors-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-with-sbs-law-302975095.html",
+"time": "2026-12-28T07:32:00Z",
+"tickers": [
+"NVDA"
+],
+"t212": [
+"NVDA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T07:40:31Z"
+},
+{
+"source": "prnewswire",
+"title": "NVIDIA Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - NVDA The DJS Law Group reminds investors of a class action lawsuit against NVIDIA Corporation (\"Nvidia\" or \"the Company\") (NASDAQ: NVDA) for violations of ...",
+"url": "https://www.prnewswire.com/news-releases/nvidia-corporation-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--nvda-302975092.html",
+"time": "2026-12-28T07:31:00Z",
+"tickers": [
+"NVDA"
+],
+"t212": [
+"NVDA"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T07:30:35Z"
+},
+{
+"source": "prnewswire",
+"title": "LEN Investors Have Opportunity to Lead Lennar Corporation Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/len-investors-have-opportunity-to-lead-lennar-corporation-securities-fraud-lawsuit-with-sbs-law-302975100.html",
+"time": "2026-12-28T07:31:00Z",
+"tickers": [
+"LEN"
+],
+"t212": [
+"LEN"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T07:40:31Z"
+},
+{
+"source": "prnewswire",
+"title": "ABR Investors Have Opportunity to Lead Arbor Realty Trust, Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/abr-investors-have-opportunity-to-lead-arbor-realty-trust-inc-securities-fraud-lawsuit-with-sbs-law-302975101.html",
+"time": "2026-12-28T07:19:00Z",
+"tickers": [
+"ABR"
+],
+"t212": [
+"ABR"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T07:20:24Z"
+},
+{
+"source": "prnewswire",
+"title": "Kinross Gold Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - KGC",
+"url": "https://www.prnewswire.com/news-releases/kinross-gold-corporation-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--kgc-302975097.html",
+"time": "2026-12-28T07:17:00Z",
+"tickers": [
+"KGC"
+],
+"t212": [
+"KGC"
+],
+"flags": [],
+"first_seen": "2026-12-28T07:20:24Z"
+},
+{
+"source": "prnewswire",
+"title": "KGC Investors Have Opportunity to Lead Kinross Gold Corporation Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-with-sbs-law-302975099.html",
+"time": "2026-12-28T07:17:00Z",
+"tickers": [
+"KGC"
+],
+"t212": [
+"KGC"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T07:20:24Z"
+},
+{
+"source": "prnewswire",
+"title": "lululemon athletica inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - LULU",
+"url": "https://www.prnewswire.com/news-releases/lululemon-athletica-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--lulu-302975091.html",
+"time": "2026-12-28T07:14:00Z",
+"tickers": [
+"LULU"
+],
+"t212": [
+"LULU"
+],
+"flags": [],
+"first_seen": "2026-12-28T07:20:24Z"
+},
+{
+"source": "prnewswire",
+"title": "LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-with-sbs-law-302975094.html",
+"time": "2026-12-28T07:14:00Z",
+"tickers": [
+"LULU"
+],
+"t212": [
+"LULU"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T07:20:24Z"
+},
+{
+"source": "prnewswire",
+"title": "Intel Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - INTC",
+"url": "https://www.prnewswire.com/news-releases/intel-corporation-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--intc-302975118.html",
+"time": "2026-12-28T07:13:00Z",
+"tickers": [
+"INTC"
+],
+"t212": [
+"INTC"
+],
+"flags": [],
+"first_seen": "2026-12-28T07:20:24Z"
+},
+{
+"source": "prnewswire",
+"title": "Tenax Therapeutics, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - TENX",
+"url": "https://www.prnewswire.com/news-releases/tenax-therapeutics-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--tenx-302975093.html",
+"time": "2026-12-28T07:10:00Z",
+"tickers": [
+"TENX"
+],
+"t212": [
+"TENX"
+],
+"flags": [],
+"first_seen": "2026-12-28T07:10:31Z"
+},
+{
+"source": "prnewswire",
+"title": "NuScale Power Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - SMR",
+"url": "https://www.prnewswire.com/news-releases/nuscale-power-corporation-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--smr-302975117.html",
+"time": "2026-12-28T07:10:00Z",
+"tickers": [
+"SMR"
+],
+"t212": [
+"SMR"
+],
+"flags": [],
+"first_seen": "2026-12-28T07:10:31Z"
+},
+{
+"source": "prnewswire",
+"title": "TENX Investors Have Opportunity to Join Tenax Therapeutics, Inc. Fraud Investigation with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/tenx-investors-have-opportunity-to-join-tenax-therapeutics-inc-fraud-investigation-with-sbs-law-302975090.html",
+"time": "2026-12-28T07:09:00Z",
+"tickers": [
+"TENX"
+],
+"t212": [
+"TENX"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T07:10:31Z"
+},
+{
+"source": "prnewswire",
+"title": "O-I Glass, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - OI",
+"url": "https://www.prnewswire.com/news-releases/o-i-glass-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--oi-302975096.html",
+"time": "2026-12-28T07:08:00Z",
+"tickers": [
+"OI"
+],
+"t212": [
+"OI"
+],
+"flags": [],
+"first_seen": "2026-12-28T07:10:31Z"
+},
+{
+"source": "prnewswire",
+"title": "OI Investors Have Opportunity to Lead O-I Glass, Inc. Securities Fraud Lawsuit with SBS Law",
+"url": "https://www.prnewswire.com/news-releases/oi-investors-have-opportunity-to-lead-o-i-glass-inc-securities-fraud-lawsuit-with-sbs-law-302975089.html",
+"time": "2026-12-28T07:08:00Z",
+"tickers": [
+"OI"
+],
+"t212": [
+"OI"
+],
+"flags": [
+"routine"
+],
+"first_seen": "2026-12-28T07:10:31Z"
+},
+{
+"source": "globenewswire",
+"title": "Marex agrees to acquire institutional digital asset platform Laser Digital to expand its prime services offering",
+"url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPc0pRZWdyWWpmQlh1RGk2c2NORFlGOTNNcnJmcnBFTFhCOS1tbUpqQ2xxb1g4d0RjT0R0MTJrbUxSMmJkc3AwejBfUnZYNVNNc1BwRjZyaG5fYWpWUVM1Q1kwdS13S2IxRzZMaDRRU3M0QmJneHRYc19hTjNCYzdtb0dqdlBYNjZkVk1fM011SDlDLXZkNDdZaEV3S2hDUEIyRVdDaTh1LWRDQnN2OThJaDh6dlBXS1BiWFY0bUNtWFBrN2d1dk52UC0tLTdscTRieVJUZjBnWF93Nl9sa3Flajh1RXEzT2x0UGtVUHlEaHBURWVEdEhzamZoZi1MR0pTX3Z6Znhaei16YThQY2NuM2V3?oc=5",
+"time": "2026-12-28T07:00:00Z",
+"via": "google-news",
+"tickers": [
+"MRX"
+],
+"t212": [
+"MRX"
+],
+"flags": [
+"financing"
+],
+"first_seen": "2026-12-28T07:10:31Z"
+},
+{
+"source": "globenewswire",
+"title": "SEALSQ Announces $150 Million Strategic Capital Allocation for 2027 to Accelerate Made in USA Initiative and SEALQuantum Investment Strategy",
+"url": "https://www.globenewswire.com/news-release/2026/12/28/3427582/0/en/sealsq-announces-150-million-strategic-capital-allocation-for-2027-to-accelerate-made-in-usa-initiative-and-sealquantum-investment-strategy.html",
+"time": "2026-12-28T06:30:00Z",
+"tickers": [
+"LAES"
+],
+"t212": [
+"LAES"
+],
+"flags": [],
+"first_seen": "2026-12-28T07:00:44Z"
+},
+{
+"source": "globenewswire",
+"title": "SEALSQ Announces $150 Million Strategic Capital Allocation",
+"url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPT2o2TVRoM3VnSE1LTGNpNE5yQjVQbU8ySUNRS2pObjlxY1dNbXhiOFE3M1BUMFJQX01oNUVEZUMybVhGaGxRRXdGak8yTDlHUE5WZ29mVlFUNk52bWFINkFWMWVxMmt0THpDOTRkWXRwUUM0TVFxYk5BYkJWMTJIYkZsaTUwVi1ZZmNUUkUtaVpRdlhva3RvZldPOVJQS1lzYWJIWDZKRGdBbzQ0NEpkdTcya2tfeXRxeGxWUUswalhlLUxUTkM5UTFWaEM2OTRoR0cyekxIV2dHSHhMX2NNWHhRc1ZtUWt3Z3cwZmxxN3pLbWJoOWJDNDZEWUxEa0pMcjQ0ODN4LWRUQ0lDWWxCQVVuVExlRFNOOG1JNjJraFZEUjN0aW41c2hXV2RUMnRHQmtvckx3?oc=5",
+"time": "2026-12-28T06:30:00Z",
+"via": "google-news",
+"tickers": [
+"LAES"
+],
+"t212": [
+"LAES"
+],
+"flags": [],
+"first_seen": "2026-12-28T07:00:44Z"
+}
+]
+}
